@@ -1,0 +1,1199 @@
+{
+  "id": "silver-seal-shadow-crown",
+  "format": "gamebook",
+  "titleJa": "銀 の しるし と 暗い 王国",
+  "titleFr": "Le Sceau d'Argent et le Royaume d'Ombre",
+  "titleEn": "The Silver Seal and the Shadow Kingdom",
+  "coverImage": "images/silver_seal_citadel.jpg",
+  "synopsisFr": "Une grande aventure médiévale fantastique en niveau JLPT N3 (30 scènes, 3 énigmes et 5 fins différentes). Lorsque le premier fragment du Sceau d'Argent est volé au cœur de la capitale d'Aria, partez à travers les bois brumeux, la forteresse de Kurotani et la caverne du Dragon Ancien pour démasquer le traître avant l'éclipse de la Lune Rouge.",
+  "synopsisEn": "An epic medieval-fantasy interactive gamebook at JLPT N3 level (30 scenes, 3 riddles, and 5 distinct endings). When the first fragment of the Silver Seal is stolen from the capital of Aria, journey through misty woods, Kurotani Fortress, and the Ancient Dragon's cavern to unmask the traitor before the Red Moon rises.",
+  "author": "Nihongo Reader Aventure (N3)",
+  "authorEn": "Nihongo Reader Adventure (N3)",
+  "level": "N3",
+  "category": "Livre-Jeu Médiéval Fantastique",
+  "categoryEn": "Medieval Fantasy Gamebook",
+  "tags": [
+    "Livre-Jeu",
+    "Médiéval Fantastique",
+    "Énigmes",
+    "N3",
+    "Aventure",
+    "Fins multiples"
+  ],
+  "tagsEn": [
+    "Gamebook",
+    "Medieval Fantasy",
+    "Riddles",
+    "N3",
+    "Adventure",
+    "Multiple Endings"
+  ],
+  "startChapterId": "node_01_sanctuary",
+  "chapters": {
+    "node_01_sanctuary": {
+      "id": "node_01_sanctuary",
+      "chapterNumber": 1,
+      "titleJa": "一：われた 銀 の しるし",
+      "titleFr": "Scène 1 : Le Sceau d'Argent brisé",
+      "titleEn": "Scene 1: The Broken Silver Seal",
+      "imageUrl": "images/silver_seal_citadel.jpg",
+      "text": "暗い 夜明け 前、あなた は アリア 王国 の 古い 神社 に よばれ ました。\n石 の テーブル の 上 には、国 を 守る「銀 の しるし」が おいて あります。\n\n昔、この しるし は 三つ に わかれ、一つ は 王 の 町 に、あとの 二つ は 北 の 木々 と 南 の 山 に 守られて きました。\nしかし 今夜、王 の 町 の 銀 が だれか に ぬすまれ、まど から 黒い きり が 流れこんで います。\n\nロラン リーダー は、あなた に 王 の ゆびわ を わたして 言いました。\n「赤い 月 が のぼる まえ に、のこりの 二つ の 銀 を 集め、犯人 を 止めて くれ！ まず 近く の 宿 で、友だち に 会う と いい。」",
+      "translationsFr": [
+        "Avant l'aube encore sombre, vous êtes convoqué(e) dans l'ancien sanctuaire du royaume d'Aria.",
+        "Sur l'autel de pierre repose le « Sceau d'Argent », la relique qui protège tout le pays.",
+        "",
+        "Jadis divisé en trois parts, ce sceau veillait sur le royaume : une part dans la capitale, et les deux autres cachées dans les bois du nord et la montagne du sud.",
+        "Mais cette nuit, le fragment de la capitale a été dérobé, et une brume noire s'infiltre déjà par les hautes fenêtres.",
+        "",
+        "Le capitaine Roland vous remet l'anneau royal et déclare gravement :",
+        "« Avant que la Lune Rouge ne se lève, retrouve les deux autres fragments d'argent et arrête le coupable ! Va d'abord retrouver tes alliés à l'auberge voisine. »"
+      ],
+      "translationsEn": [
+        "Before the dark dawn breaks, you are summoned to the ancient sanctuary of the Kingdom of Aria.",
+        "Upon the stone altar rests the \"Silver Seal,\" the sacred relic that protects the realm.",
+        "",
+        "Long ago divided into three parts, the Seal guarded the land: one piece in the capital, and the other two hidden in the northern woods and southern mountains.",
+        "Tonight, however, the capital's silver piece has been stolen, and dark mist is already creeping through the tall windows.",
+        "",
+        "Captain Roland hands you the royal signet ring and says urgently:",
+        "\"Before the Red Moon rises, gather the other two silver fragments and stop the culprit! Go meet your allies at the nearby inn first.\""
+      ],
+      "choices": [
+        {
+          "id": "c_01_gates",
+          "textJa": "まず 町 の もん へ 行き、人々 の うわさ を 聞く",
+          "textFr": "Passer d'abord par les portes de la ville pour écouter les rumeurs",
+          "textEn": "Stop by the city gates first to hear the townsfolk's rumors",
+          "targetChapterId": "node_02_gates",
+          "hintFr": "Vous pourriez apprendre qui s'est enfui cette nuit",
+          "hintEn": "You may learn who fled the city during the night"
+        },
+        {
+          "id": "c_01_tavern",
+          "textJa": "はやく「金 の ほし」の 宿 へ 行き、友だち に 会う",
+          "textFr": "Filer directement à l'auberge de l'Étoile d'Or retrouver vos alliés",
+          "textEn": "Hurry straight to the Golden Star Inn to meet your allies",
+          "targetChapterId": "node_03_tavern",
+          "hintFr": "Accès direct aux indices de Lyra et de Léon",
+          "hintEn": "Head directly to Lyra and Leon's clues"
+        }
+      ]
+    },
+    "node_02_gates": {
+      "id": "node_02_gates",
+      "chapterNumber": 2,
+      "titleJa": "二：王 の 町 の もん",
+      "titleFr": "Scène 2 : Les portes de la capitale",
+      "titleEn": "Scene 2: Gates of the Capital",
+      "text": "つめたい 風 の 中、王 の 町 の 大きな もん へ 歩いて 行きました。\n心配そう な 町 の 人々 が、ひくい 声 で 話して います。\n\n「昨夜、黒い マント の 男 が 馬 で 南 の くろたに へ 走って 行った そう だ。」\n「ちかく の『金 の ほし』の 宿 には、古い 本 を 読む リラ と、山 から にげて 来た レオン が あなた を 待って いる らしい よ。」\n\nあなた は もん の 前 で とまり、はやく 宿 へ 向かう こと に し ました。",
+      "translationsFr": [
+        "Dans le vent froid du matin, vous marchez jusqu'aux grandes portes de la capitale.",
+        "Des habitants inquiets murmurent à voix basse le long de la place.",
+        "",
+        "« Il paraît qu'hier soir, un homme au manteau noir est parti au galop vers Kurotani au sud. »",
+        "« À l'auberge voisine de l'Étoile d'Or, Lyra, qui lit les grimoires anciens, et Léon, revenu des montagnes, vous attendent déjà. »",
+        "",
+        "Vous marquez une pause devant la porte, puis vous pressez le pas vers l'auberge."
+      ],
+      "translationsEn": [
+        "In the chilly morning breeze, you walk toward the great gates of the capital.",
+        "Worried townsfolk are whispering softly to one another.",
+        "",
+        "\"They say a man in a black cloak rode south toward Kurotani last night.\"",
+        "\"At the nearby Golden Star Inn, Lyra—who reads ancient books—and Leon, who escaped the mountains, are waiting for you.\"",
+        "",
+        "You pause before the gate, then hurry toward the inn."
+      ],
+      "choices": [
+        {
+          "id": "c_02_tavern",
+          "textJa": "「金 の ほし」の 宿 に 入って、リラ と レオン に 会う",
+          "textFr": "Entrer à l'auberge de l'Étoile d'Or pour rencontrer Lyra et Léon",
+          "textEn": "Step into the Golden Star Inn to meet Lyra and Leon",
+          "targetChapterId": "node_03_tavern"
+        }
+      ]
+    },
+    "node_03_tavern": {
+      "id": "node_03_tavern",
+      "chapterNumber": 3,
+      "titleJa": "三：金 の ほし の 宿",
+      "titleFr": "Scène 3 : L'auberge de l'Étoile d'Or",
+      "titleEn": "Scene 3: The Golden Star Inn",
+      "imageUrl": "images/golden_stag_tavern.jpg",
+      "text": "宿 の 中 は あたたかい 火 と ランタン の あかり に つつまれて います。\n木 の テーブル で、みどり の マント を きた 若い 女 の 人 リラ が 青く 光る 古い 本 を 開いて いました。\n\nその となり には、きず の ある 年上 の 男 レオン が、地図 を 指 で たしかめながら 考えこんで います。\nあなた が 王 の ゆびわ を 見せる と、ふたり の 目 が 大きく なりました。\n\n「やはり 銀 の しるし に 何か あった の ですね！」と リラ が 小さな 声 で 言いました。",
+      "translationsFr": [
+        "À l'intérieur de l'auberge règne la douce chaleur du foyer et des lanternes allumées.",
+        "À une table en bois, Lyra, une jeune femme vêtue d'une cape verte, tient ouvert un vieux livre brillant d'une lueur bleutée.",
+        "",
+        "À côté d'elle, Léon, un éclaireur expérimenté au visage marqué, examine attentivement une carte du doigt.",
+        "Lorsque vous leur montrez l'anneau royal, leurs yeux s'écarquillent aussitôt.",
+        "",
+        "« Il est donc bien arrivé quelque chose au Sceau d'Argent ! » murmure Lyra."
+      ],
+      "translationsEn": [
+        "Inside the inn, a warm hearth and glowing lanterns bathe the room in amber light.",
+        "At a sturdy wooden table, a young woman in a green cloak named Lyra holds open an old tome glowing faintly blue.",
+        "",
+        "Beside her, an older scarred scout named Leon traces his finger thoughtfully across a map.",
+        "When you show them the royal ring, both of their eyes widen at once.",
+        "",
+        "\"So something truly happened to the Silver Seal!\" Lyra whispers."
+      ],
+      "choices": [
+        {
+          "id": "c_03_lyra",
+          "textJa": "リラ の 古い 本 で 銀 の しるし の ひみつ を 調べる",
+          "textFr": "Consulter le livre ancien de Lyra sur le secret du Sceau d'Argent",
+          "textEn": "Examine Lyra's old book about the secret of the Silver Seal",
+          "targetChapterId": "node_04_lyra_notes",
+          "hintFr": "Contient un indice précieux pour l'énigme de la forêt",
+          "hintEn": "Holds a vital clue for the forest shrine riddle"
+        },
+        {
+          "id": "c_03_leon",
+          "textJa": "レオン の 地図 を 見て、山 の とりで の 話 を 聞く",
+          "textFr": "Examiner la carte de Léon et l'interroger sur la forteresse",
+          "textEn": "Check Leon's map and ask about the mountain fortress",
+          "targetChapterId": "node_05_leon_map",
+          "hintFr": "Contient un indice sur le traître de Kurotani",
+          "hintEn": "Holds a useful clue about the traitor at Kurotani"
+        },
+        {
+          "id": "c_03_depart",
+          "textJa": "時間 が ない ので、リラ と いっしょに はやく わかれ道 へ 出発 する",
+          "textFr": "Ne pas perdre de temps et partir aussitôt avec Lyra vers le carrefour",
+          "textEn": "Waste no time and set out immediately with Lyra for the crossroads",
+          "targetChapterId": "node_06_crossroads",
+          "hintFr": "Plus rapide, mais vous partez sans leurs précieux indices",
+          "hintEn": "Faster departure, though without reading their clues"
+        }
+      ]
+    },
+    "node_04_lyra_notes": {
+      "id": "node_04_lyra_notes",
+      "chapterNumber": 4,
+      "titleJa": "四：リラ の 古い 本",
+      "titleFr": "Scène 4 : Les runes du livre de Lyra",
+      "titleEn": "Scene 4: Runes in Lyra's Book",
+      "text": "リラ は 古い ページ を めくり、静か に 説明 を はじめ ました。\n「銀 の しるし は、昔 の 王 と 銀 の ドラゴン が いっしょに 作った もの です。」\n\n「北 の 木々 に かくれた 二つ目 の 銀 を 取る ため には、石 の なぞ に ただしく 答え なければ なりません。」\n本 の すみ には、古い うた が 書いて ありました。\n『月 の 夜、銀 を 守る の は 冷たい 水 と やさしい 風。火 と 太陽 は とおく へ おけ。』\n\n「私 も いっしょに 行きましょう。きっと 役 に 立ちます よ。」と リラ は ほほえみ ました。",
+      "translationsFr": [
+        "Lyra tourne les pages jaunies et commence à vous expliquer à voix basse :",
+        "« Le Sceau d'Argent fut jadis forgé ensemble par le premier roi et le Dragon d'Argent. »",
+        "",
+        "« Pour obtenir le deuxième fragment caché dans les bois du nord, il faut répondre sans erreur à l'énigme de l'autel de pierre. »",
+        "Dans la marge du livre figure un ancien verset :",
+        "« Par nuit de lune, ce qui protège l'argent est l'eau fraîche et le vent doux ; que le feu et le soleil restent loin. »",
+        "",
+        "« Je viens avec vous. Je vous serai sûrement utile », sourit Lyra."
+      ],
+      "translationsEn": [
+        "Lyra turns the aged pages and begins explaining quietly:",
+        "\"The Silver Seal was forged long ago by the first king and the Silver Dragon together.\"",
+        "",
+        "\"To claim the second fragment hidden in the northern woods, you must answer the stone altar's riddle correctly.\"",
+        "In the margin of the tome, an ancient verse is written:",
+        "\"Beneath the moon, cool water and gentle wind guard the silver; keep fire and sun far away.\"",
+        "",
+        "\"I will come with you. I'm sure I can help,\" Lyra says with a calm smile."
+      ],
+      "choices": [
+        {
+          "id": "c_04_leon",
+          "textJa": "出発 の まえ に、レオン の 地図 も 見て おく",
+          "textFr": "Consulter aussi la carte de Léon avant de partir",
+          "textEn": "Check Leon's map as well before setting off",
+          "targetChapterId": "node_05_leon_map"
+        },
+        {
+          "id": "c_04_go",
+          "textJa": "リラ と 一緒に、はやく わかれ道 へ 出発 する",
+          "textFr": "Partir aussitôt avec Lyra vers le carrefour",
+          "textEn": "Set out immediately with Lyra for the crossroads",
+          "targetChapterId": "node_06_crossroads"
+        }
+      ]
+    },
+    "node_05_leon_map": {
+      "id": "node_05_leon_map",
+      "chapterNumber": 5,
+      "titleJa": "五：レオン の 地図 と 赤い ゆびわ",
+      "titleFr": "Scène 5 : La carte de Léon et la bague rouge",
+      "titleEn": "Scene 5: Leon's Map and the Red Ring",
+      "text": "レオン は 山 の 地図 を 指 で しめしながら、きびしい 顔 で 話しました。\n「昨日 の 夜、南 の くろたに の とりで で 大変 な こと が あった。」\n\n「中 に いる だれか が もん を あけて、黒い きり の わるい 者 を 入れよう と した の だ。」\n「私 が 見た 男 は、手 に へんな『赤い ゆびわ』を つけて いた。それ は 王 の そば に いる 高い 地位 の 人 だけ が 持つ もの だ。」\n\nレオン は 立ち上がり、「わたし は 山 の 近く で 見はって おく。王 の おしろ で 会おう」と 約束 して くれました。",
+      "translationsFr": [
+        "Tout en pointant la carte des montagnes du doigt, Léon parle d'un air grave :",
+        "« Hier soir, il s'est passé quelque chose de terrible à la forteresse de Kurotani, au sud. »",
+        "",
+        "« Quelqu'un à l'intérieur a tenté d'ouvrir la porte pour laisser entrer les ennemis de la brume noire. »",
+        "« L'homme que j'ai aperçu portait une étrange bague rouge. Seul un haut dignitaire proche du roi possède un tel bijou. »",
+        "",
+        "Léon se lève et vous promet : « Je vais surveiller les abords de la montagne. Retrouvons-nous à la citadelle ! »"
+      ],
+      "translationsEn": [
+        "Pointing at the mountain map, Leon speaks with a grim expression:",
+        "\"Last night, something grave happened at Kurotani Fortress in the south.\"",
+        "",
+        "\"Someone inside tried to open the gate to let in enemies of the dark mist.\"",
+        "\"The man I spotted wore a strange red ring—an emblem held only by high officials close to the king.\"",
+        "",
+        "Leon stands up and promises, \"I'll keep watch near the cliffs. Let's meet again at the citadel!\""
+      ],
+      "choices": [
+        {
+          "id": "c_05_go",
+          "textJa": "レオン に 礼 を 言って、リラ と わかれ道 へ 向かう",
+          "textFr": "Remercier Léon et gagner le carrefour avec Lyra",
+          "textEn": "Thank Leon and head out to the crossroads with Lyra",
+          "targetChapterId": "node_06_crossroads"
+        }
+      ]
+    },
+    "node_06_crossroads": {
+      "id": "node_06_crossroads",
+      "chapterNumber": 6,
+      "titleJa": "六：きり の わかれ道",
+      "titleFr": "Scène 6 : Le carrefour dans la brume",
+      "titleEn": "Scene 6: Crossroads in the Mist",
+      "text": "町 を 出る と、あたり には もう 暗い きり が ひろがって います。\n古い 石 の まえ で、道 は 二つ に わかれて いました。\n\n北 へ 続く 道 は、背 の 高い 銀色 の 木々 が ならぶ 静か な 場所 へ のびて います。そこ には 二つ目 の 銀 が ある はず です。\n南 へ 下る 道 は、あぶない 黒い 山 と くろたに の とりで へ 続いて います。そこ には 三つ目 の 銀 が 守られて います。\n\nどちら の 銀 から さがし に 行きましょう か。",
+      "translationsFr": [
+        "En sortant de la capitale, une brume sombre s'étend déjà sur la plaine.",
+        "Devant une vieille pierre dressée, la route se sépare en deux directions.",
+        "",
+        "Le chemin du nord s'enfonce vers une forêt silencieuse d'arbres aux reflets argentés : c'est là que repose le deuxième fragment.",
+        "La piste du sud descend vers les falaises escarpées de la forteresse de Kurotani, où est gardé le troisième fragment.",
+        "",
+        "Par lequel des deux fragments choisissez-vous de commencer ?"
+      ],
+      "translationsEn": [
+        "Once outside the city, a heavy dark mist already blankets the plains.",
+        "Before an old standing stone, the road splits into two paths.",
+        "",
+        "The northern road leads toward a quiet forest of silver-barked trees, where the second fragment should rest.",
+        "The southern trail descends toward the steep dark cliffs of Kurotani Fortress, where the third fragment is guarded.",
+        "",
+        "Which fragment will you search for first?"
+      ],
+      "choices": [
+        {
+          "id": "c_06_north",
+          "textJa": "北 の 静か な 木々 へ 行き、二つ目 の 銀 を さがす",
+          "textFr": "Prendre la route du nord vers les Bois des Murmures",
+          "textEn": "Take the northern road toward the Whispering Woods",
+          "targetChapterId": "node_07_forest_entry",
+          "hintFr": "Étape nord : sanctuaire oublié et énigme des éléments",
+          "hintEn": "Northern route: sunken forest shrine & elemental riddle"
+        },
+        {
+          "id": "c_06_south",
+          "textJa": "南 の くろたに の とりで へ 行き、三つ目 の 銀 と 犯人 を 追う",
+          "textFr": "Prendre la route du sud vers la forteresse de Kurotani",
+          "textEn": "Take the southern road toward Kurotani Fortress",
+          "targetChapterId": "node_12_valley_road",
+          "hintFr": "Étape sud : forteresse assiégée et enquête sur le traître",
+          "hintEn": "Southern route: border fortress & traitor investigation"
+        }
+      ]
+    },
+    "node_07_forest_entry": {
+      "id": "node_07_forest_entry",
+      "chapterNumber": 7,
+      "titleJa": "七：静か な 木々 の 入口",
+      "titleFr": "Scène 7 : L'entrée des Bois des Murmures",
+      "titleEn": "Scene 7: Entrance to the Whispering Woods",
+      "text": "高い 木々 の 下 は 昼 で も うす暗く、かれ葉 を ふむ 音 だけ が しずか に 聞こえます。\nふと 見ると、木々 の 間 に 青い 小さな 光 が いくつ も ゆれて いました。\n\n右側 には きれいな 小川 に そった ほそい 道 が あり、古い 石 の はし へ 続いて います。\n左側 には、太い 木 の 下 を 通る 暗い 近道 が あります が、中 から 動物 の ひくい 声 が 聞こえ ました。",
+      "translationsFr": [
+        "Sous la voûte des grands arbres, la pénombre règne même en plein jour, et seul le bruit de vos pas sur les feuilles mortes se fait entendre.",
+        "Soudain, plusieurs petites lueurs bleues se mettent à danser doucement entre les troncs.",
+        "",
+        "Sur la droite, un étroit sentier longe un ruisseau limpide jusqu'à un vieux pont de pierre.",
+        "À gauche, un raccourci sombre passe sous de grands arbres, d'où s'élève un grondement sourd."
+      ],
+      "translationsEn": [
+        "Beneath the towering trees it is dim even by day, with only the rustle of dry leaves beneath your boots.",
+        "Suddenly, tiny pale-blue lights begin drifting gently between the trunks.",
+        "",
+        "To the right, a narrow path follows a clear stream toward an old stone bridge.",
+        "To the left, a dark shortcut winds beneath massive trees, from which a low growl echoes."
+      ],
+      "choices": [
+        {
+          "id": "c_07_stream",
+          "textJa": "右 の 小川 に そって、石 の はし へ 進む",
+          "textFr": "Suivre le ruisseau à droite vers le pont de pierre",
+          "textEn": "Follow the stream on the right toward the stone bridge",
+          "targetChapterId": "node_08_spirit_bridge"
+        },
+        {
+          "id": "c_07_shortcut",
+          "textJa": "時間 が ない ため、左 の 暗い 近道 へ 入る",
+          "textFr": "Couper par le raccourci sombre à gauche pour gagner du temps",
+          "textEn": "Cut through the dark shortcut on the left to save time",
+          "targetChapterId": "node_10_forest_ambush"
+        }
+      ]
+    },
+    "node_08_spirit_bridge": {
+      "id": "node_08_spirit_bridge",
+      "chapterNumber": 8,
+      "titleJa": "八：はし の 上 の 銀 の きつね",
+      "titleFr": "Scène 8 : Le pont de mousse et le renard d'argent",
+      "titleEn": "Scene 8: The Mossy Bridge and Silver Fox",
+      "text": "古い 石 の はし の まんなか に、美しい 銀色 の きつね が すわって いました。\nきつね は 人 の ような しずか な 声 で、あなた の 心 を 試す ように 問いかけます。\n\n「旅人 よ。なぜ こんな 暗い きり の 中、古い 神社 へ むかう の か。」\n「力 を じぶん の もの に する ため か、それとも 国 の 人々 を 守る ため か。」",
+      "translationsFr": [
+        "Au milieu du vieux pont de pierre couvert de mousse est assis un splendide renard au pelage argenté.",
+        "D'une voix calme et humaine, la créature vous interroge comme pour sonder votre cœur :",
+        "",
+        "« Voyageur, pourquoi avances-tu ainsi dans cette brume sombre vers le sanctuaire ancien ?",
+        "Est-ce pour t'emparer de son pouvoir, ou pour protéger les habitants du royaume ? »"
+      ],
+      "translationsEn": [
+        "At the center of the mossy stone bridge sits a majestic silver-furred fox.",
+        "In a calm, human voice, the creature speaks as if testing your heart:",
+        "",
+        "\"Traveler, why do you journey toward the ancient shrine through such dark mist?",
+        "Is it to seize power for yourself, or to protect the people of this kingdom?\""
+      ],
+      "choices": [
+        {
+          "id": "c_08_humble",
+          "textJa": "王 の ゆびわ を 見せ、「人々 を 守る ため です」と ていねい に 答える",
+          "textFr": "Montrer l'anneau royal et répondre avec respect que vous venez protéger le peuple",
+          "textEn": "Show the royal ring and answer respectfully that you come to protect the people",
+          "targetChapterId": "node_09_forest_shrine"
+        },
+        {
+          "id": "c_08_push",
+          "textJa": "答え ず に、きつね の 横 を 急いで 通りぬけよう と する",
+          "textFr": "Ignorer la question et forcer le passage sur le pont",
+          "textEn": "Ignore the question and try to push past across the bridge",
+          "targetChapterId": "node_10_forest_ambush"
+        }
+      ]
+    },
+    "node_09_forest_shrine": {
+      "id": "node_09_forest_shrine",
+      "chapterNumber": 9,
+      "titleJa": "九：水 と 月 の 神社（なぞ 一）",
+      "titleFr": "Scène 9 : Le Sanctuaire des Bois & Énigme 1",
+      "titleEn": "Scene 9: The Forest Shrine & Riddle 1",
+      "imageUrl": "images/whispering_forest_shrine.jpg",
+      "text": "きつね が 静か に 消える と、木々 の おく に きれい な いずみ と 小さな 石 の 神社 が あらわれました。\n月 の 形 を した 石 の 上 に、二つ目 の「銀 の しるし」が 美しく 光って います！\n\nしかし 見えない かべ が 手 を 止めます。石 の まえ には 三つ の 絵 が かいて ありました。\n『銀 の 光 を 開く カギ を 選べ』：\n①「水 と 風」　②「火 と 太陽」　③「金 と けん」\n\nリラ の 本 や 神社 の いずみ を 思い出しながら、どれ を 押し ましょう か。",
+      "translationsFr": [
+        "Lorsque le renard s'efface en silence, une source limpide et un petit sanctuaire de pierre apparaissent au cœur des arbres.",
+        "Au-dessus d'un autel sculpté en croissant de lune flotte le deuxième fragment du Sceau d'Argent, brillant d'une douce lueur !",
+        "",
+        "Mais une barrière invisible arrête votre main. Devant la pierre sont gravés trois symboles :",
+        "« Choisis la clé qui ouvre la lumière d'argent » :",
+        "① « Eau et Vent »   ② « Feu et Soleil »   ③ « Or et Épée »",
+        "",
+        "En repensant au livre de Lyra et à la source qui coule devant vous, sur quel symbole appuyez-vous ?"
+      ],
+      "translationsEn": [
+        "As the fox quietly vanishes, a clear spring and a small moss-covered stone shrine appear deep among the trees.",
+        "Hovering above a stone altar carved like a crescent moon shines the second fragment of the Silver Seal!",
+        "",
+        "Yet an unseen ward stops your hand. Before the stone, three paired symbols are carved:",
+        "\"Choose the key that opens the silver light\":",
+        "① \"Water & Wind\"   ② \"Fire & Sun\"   ③ \"Gold & Sword\"",
+        "",
+        "Recalling Lyra's book and the spring flowing beside the altar, which symbol do you press?"
+      ],
+      "choices": [
+        {
+          "id": "c_09_water_wind",
+          "textJa": "①「水 と 風」の 絵 を 静か に 押す",
+          "textFr": "Appuyer doucement sur ① « Eau et Vent »",
+          "textEn": "Gently press ① \"Water & Wind\"",
+          "targetChapterId": "node_11_forest_blessing",
+          "hintFr": "Souvenez-vous de l'inscription ancienne ou observez la source",
+          "hintEn": "Remember the ancient verse and the crystal spring"
+        },
+        {
+          "id": "c_09_wrong",
+          "textJa": "②「火 と 太陽」または ③「金 と けん」を 押して みる",
+          "textFr": "Essayer ② « Feu et Soleil » ou ③ « Or et Épée »",
+          "textEn": "Try ② \"Fire & Sun\" or ③ \"Gold & Sword\"",
+          "targetChapterId": "node_10_forest_ambush"
+        }
+      ]
+    },
+    "node_10_forest_ambush": {
+      "id": "node_10_forest_ambush",
+      "chapterNumber": 10,
+      "titleJa": "十：きり の 中 の たたかい",
+      "titleFr": "Scène 10 : L'embuscade dans la brume",
+      "titleEn": "Scene 10: Ambush in the Mist",
+      "text": "とつぜん、暗い きり が 大きく うごき、赤く 光る 目 を もつ 黒い けもの たち が とびかかって 来ました！\n木々 の 神社 の 守り も 消え、あなた は 二つ目 の 銀 を 取る こと が できません でした。\n\nかた に 少し けが を しながら も、やっと の 思い で 木々 の 外 へ にげ出します。\n「このまま で は おわれない！」と 思い、急いで 南 の とりで で 三つ目 の 銀 を さがす こと に し ました。",
+      "translationsFr": [
+        "Soudain, la brume sombre s'agite violemment et des bêtes noires aux yeux rouges surgissent pour vous attaquer !",
+        "La protection du sanctuaire sylvestre se referme aussitôt : vous n'avez pas pu obtenir le deuxième fragment d'argent.",
+        "",
+        "Légèrement blessé(e) à l'épaule, vous parvenez tout de même à fuir hors des bois à bout de souffle.",
+        "« Je ne peux pas en rester là ! » pensez-vous en filant aussitôt vers le sud pour sauver le troisième fragment à Kurotani."
+      ],
+      "translationsEn": [
+        "Suddenly, the dark mist churns violently and shadow beasts with glowing red eyes lunge out at you!",
+        "The forest shrine's ward slams shut—you failed to claim the second silver fragment.",
+        "",
+        "With a bruised shoulder, you barely manage to escape out from under the dark trees.",
+        "\"It can't end like this!\" you tell yourself, hurrying south toward Kurotani Fortress to claim the third fragment."
+      ],
+      "choices": [
+        {
+          "id": "c_10_south",
+          "textJa": "南 の くろたに の とりで へ 行き、三つ目 の 銀 を さがす",
+          "textFr": "Partir au sud vers la forteresse de Kurotani pour le 3e fragment",
+          "textEn": "Head south to Kurotani Fortress for the third fragment",
+          "targetChapterId": "node_12_valley_road"
+        }
+      ]
+    },
+    "node_11_forest_blessing": {
+      "id": "node_11_forest_blessing",
+      "chapterNumber": 11,
+      "titleJa": "十一：木々 の 銀 を 手 に 入れる",
+      "titleFr": "Scène 11 : Le Fragment de la Forêt",
+      "titleEn": "Scene 11: The Forest Fragment",
+      "text": "「水 と 風」を 押す と、見えない かべ が 音 も なく 開き、あたたかい 銀色 の 光 が ひろがり ました。\n手 の 中 に、二つ目 の「銀 の しるし」が 静か に おりて 来ます！\n\nすると 遠く 南 の 空 から、くろたに の とりで の かね が 鳴る の が 聞こえました。\n「もう 一つ の 銀 も 集めれば、しるし の 力 は さらに 強く なる はず です。」と リラ が 静か に 言います。",
+      "translationsFr": [
+        "À peine appuyez-vous sur « Eau et Vent » que la barrière invisible s'efface sans bruit dans un flot de lumière argentée.",
+        "Le deuxième fragment du Sceau d'Argent vient se poser doucement dans votre paume !",
+        "",
+        "Au même instant, venant du ciel lointain au sud, résonne le son grave du tocsin de la forteresse de Kurotani.",
+        "« Si nous récupérons aussi le troisième fragment, le pouvoir du Sceau sera d'autant plus fort », murmure Lyra."
+      ],
+      "translationsEn": [
+        "The moment you press \"Water & Wind,\" the unseen barrier melts away in a soft wave of silver light.",
+        "The second fragment of the Silver Seal settles gently into your palm!",
+        "",
+        "Just then, from the distant southern sky, the warning bell of Kurotani Fortress rings out.",
+        "\"If we gather the third fragment too, the Silver Seal's power will grow even stronger,\" Lyra says softly."
+      ],
+      "choices": [
+        {
+          "id": "c_11_south",
+          "textJa": "三つ目 の 銀 を 集める ため、南 の くろたに の とりで へ 向かう",
+          "textFr": "Mettre le cap au sud vers Kurotani pour le troisième fragment",
+          "textEn": "Head south to Kurotani to gather the third fragment",
+          "targetChapterId": "node_12_valley_road"
+        },
+        {
+          "id": "c_11_citadel",
+          "textJa": "この 銀 を 持って、はやく 東 の 黒い おしろ へ 急ぐ",
+          "textFr": "Filer directement à l'est vers la Citadelle Noire avec ce fragment",
+          "textEn": "Hurry straight east to the Black Citadel with this fragment",
+          "targetChapterId": "node_17_black_bridge"
+        }
+      ]
+    },
+    "node_12_valley_road": {
+      "id": "node_12_valley_road",
+      "chapterNumber": 12,
+      "titleJa": "十二：くろたに へ の あぶない 道",
+      "titleFr": "Scène 12 : La route de la Vallée Sombre",
+      "titleEn": "Scene 12: Road to Dark Valley",
+      "text": "高い 山 の 間 を 下って いく と、くろたに の とりで から あがって いる 黒い けむり が 見えました。\n途中 で あった むら の 人 は、「とりで の もん は 今 しまって いる けれど、下 の 水路 から 入れる かも しれない」と こわそうな 声 で 教えて くれました。\n\n石 の もん で 王 の ゆびわ を 見せて まえ から 入る か、だれ に も 見つからない よう に 暗い 水路 を 進む か、決める 時 です。",
+      "translationsFr": [
+        "En descendant entre les hautes falaises rocheuses, vous apercevez une colonne de fumée sombre s'élevant de la forteresse de Kurotani.",
+        "Un villageois croisé en chemin vous murmure d'une voix effrayée : « La grande porte est fermée, mais on peut peut-être entrer par le canal souterrain en bas. »",
+        "",
+        "Il faut choisir : montrer l'anneau royal devant la porte principale ou vous glisser discrètement dans les conduits sombres."
+      ],
+      "translationsEn": [
+        "Descending between steep mountain cliffs, you spot dark smoke rising from Kurotani Fortress.",
+        "A passing villager whispers fearfully, \"The main gate is shut tight, though you might slip in through the lower drainage tunnel.\"",
+        "",
+        "Now you must decide: approach the main gate openly with the royal ring, or sneak through the dark lower tunnel."
+      ],
+      "choices": [
+        {
+          "id": "c_12_gate",
+          "textJa": "王 の ゆびわ を 持って、とりで の まえ の もん へ まっすぐ 行く",
+          "textFr": "Vous présenter devant la grande porte avec l'anneau royal",
+          "textEn": "Approach the main gate openly bearing the royal ring",
+          "targetChapterId": "node_13_fortress_gate"
+        },
+        {
+          "id": "c_12_tunnel",
+          "textJa": "見はり に 見つからない よう に、暗い 水路 から 中 へ 入る",
+          "textFr": "Vous faufiler par le tunnel souterrain pour éviter les gardes",
+          "textEn": "Sneak through the dark drainage tunnel to bypass the guards",
+          "targetChapterId": "node_15_sewers_trap"
+        }
+      ]
+    },
+    "node_13_fortress_gate": {
+      "id": "node_13_fortress_gate",
+      "chapterNumber": 13,
+      "titleJa": "十三：くろたに の とりで",
+      "titleFr": "Scène 13 : Les remparts de Kurotani",
+      "titleEn": "Scene 13: Ramparts of Kurotani",
+      "imageUrl": "images/val_sombre_fortress.jpg",
+      "text": "暗い 空 の 下、高い 石 の かべ の 上 で ナイト たち が 火 を もって 見はって います。\n王 の ゆびわ を 確認 した とりで の リーダー は、おもい もん を 開けて あなた を 中 へ 通しました。\n\n「よく 来て くれた！ 三つ目 の 銀 の しるし は まだ きんこ に ある。」\n「だが 昨夜、中 に いる うらぎり者 が そっと もん の カギ を 開けよう と した の だ。今、二人 の 容疑者（ようぎしゃ）を しらべて いる ところ だ！」",
+      "translationsFr": [
+        "Sous un ciel d'orage, des chevaliers patrouillent torches à la main le long des hauts remparts de pierre.",
+        "Après avoir vérifié votre anneau royal, le commandant de la forteresse fait ouvrir la lourde porte et vous laisse entrer.",
+        "",
+        "« Heureux de te voir ! Le troisième fragment du Sceau d'Argent est encore en sécurité dans le coffre. »",
+        "« Mais la nuit dernière, un traître parmi nous a tenté d'ouvrir secrètement la porte ! Je suis justement en train d'interroger deux suspects. »"
+      ],
+      "translationsEn": [
+        "Beneath stormy dusk skies, knights patrol with glowing torches atop the steep stone battlements.",
+        "After checking your royal ring, the fortress commander opens the heavy iron gate to let you inside.",
+        "",
+        "\"Thank goodness you're here! The third Silver Seal fragment is still locked safely inside our vault.\"",
+        "\"Yet last night, a traitor within tried to unlock the gate in secret! Right now I'm questioning two suspects.\""
+      ],
+      "choices": [
+        {
+          "id": "c_13_investigate",
+          "textJa": "二人 の 話 を よく 聞いて、うそ を ついて いる 犯人 を 見ぬく",
+          "textFr": "Écouter les deux témoignages et démasquer le menteur",
+          "textEn": "Listen to both witnesses and unmask the liar",
+          "targetChapterId": "node_14_spy_investigation"
+        }
+      ]
+    },
+    "node_14_spy_investigation": {
+      "id": "node_14_spy_investigation",
+      "chapterNumber": 14,
+      "titleJa": "十四：うらぎり者 は だれ か（なぞ 二）",
+      "titleFr": "Scène 14 : L'énigme du traître (Énigme 2)",
+      "titleEn": "Scene 14: Unmasking the Spy (Riddle 2)",
+      "text": "とりで の リーダー が 小さな 声 で 教えて くれました。\n「昨夜 は 夜中 から 朝 まで ずっと 強い 雨 と 暗い くも で、月 も ほし も まったく 見えなかった の だ。」\n\nその あと、二人 が ひとり ずつ 話しました。\n・見はり A：「夜 十二時 ごろ、かかり の B が 黒い ランタン を 持って もん の ほう へ 歩く の を 見ました。」\n・かかり の B：「うそ だ！ わたし は 一晩中 地下 で 米 を 数えて いた。それに 昨夜 は 明るい まるい 月 だった から、だれ も ランタン など いらなかった はず だ！」\n\nうそ を ついて いる の は どちら でしょう か。",
+      "translationsFr": [
+        "Le commandant de la forteresse vous glisse d'abord un détail capital à voix basse :",
+        "« La nuit dernière, de minuit jusqu'à l'aube, une pluie battante et d'épais nuages noirs ont caché complètement la lune et les étoiles. »",
+        "",
+        "Puis les deux suspects parlent tour à tour :",
+        "• Guetteur A : « Vers minuit, j'ai vu l'intendant B marcher vers la porte avec une lanterne sombre. »",
+        "• Intendant B : « Mensonge ! J'ai passé toute la nuit au sous-sol à compter les sacs de riz. Et puis hier soir, il y avait une pleine lune éclatante, donc personne n'avait besoin de lanterne ! »",
+        "",
+        "Lequel des deux ment manifestement ?"
+      ],
+      "translationsEn": [
+        "First, the fortress commander whispers a key fact to you:",
+        "\"Last night, from midnight until dawn, heavy rain and thick black clouds hid the moon and stars completely.\"",
+        "",
+        "Next, the two suspects speak one by one:",
+        "• Sentry A: \"Around midnight, I saw Clerk B walking toward the gate carrying a dark lantern.\"",
+        "• Clerk B: \"That's a lie! I spent all night in the cellar counting grain—besides, there was a bright full moon last night, so nobody needed a lantern!\"",
+        "",
+        "Which of the two is clearly lying?"
+      ],
+      "choices": [
+        {
+          "id": "c_14_accuse_b",
+          "textJa": "「明るい まるい 月 だった」と うそ を 言った かかり の B を えらぶ",
+          "textFr": "Désigner l'intendant B, qui a menti sur la « pleine lune éclatante »",
+          "textEn": "Choose Clerk B, who lied about the \"bright full moon\"",
+          "targetChapterId": "node_16_mountain_vault",
+          "hintFr": "Comparez son alibi avec la météo réelle de la nuit dernière",
+          "hintEn": "Compare his alibi against last night's true weather"
+        },
+        {
+          "id": "c_14_accuse_a",
+          "textJa": "夜中 に 起きて いた 見はり A を うたがう",
+          "textFr": "Accuser le guetteur A parce qu'il était éveillé à minuit",
+          "textEn": "Accuse Sentry A for being awake at midnight",
+          "targetChapterId": "node_15_sewers_trap"
+        }
+      ]
+    },
+    "node_15_sewers_trap": {
+      "id": "node_15_sewers_trap",
+      "chapterNumber": 15,
+      "titleJa": "十五：地下 水路 の わな",
+      "titleFr": "Scène 15 : Le piège des souterrains",
+      "titleEn": "Scene 15: Trap in the Sewers",
+      "text": "暗い 地下 の ろうか に 入った とたん、重い てつ の 音 が 聞こえ、冷たい 水 が 一気 に 流れこんで 来ました！\nうらぎり者 の つくった わな に かかって しまった の です。\n\n息 を きらし ながら 高い まど から やっと 外 へ 出 ました が、山 の 銀 も おしろ の ひみつ の ことば も 手 に 入り ません でした。\nしかも 遠く の 山 の かげ から、黒い きり の ナイト たち が こちら に 気づき 始めて います。",
+      "translationsFr": [
+        "À peine engagé(e) dans les galeries souterraines, un lourd claquement de fer retentit et des flots d'eau glacée se déversent d'un coup !",
+        "Vous venez de tomber dans un piège tendu par le traître.",
+        "",
+        "À bout de souffle, vous parvenez à vous hisser hors d'une grille haute, trempé(e), sans le fragment de la montagne ni le mot de passe.",
+        "Pire encore, sur les crêtes voisines, des patrouilles de la brume noire commencent déjà à repérer votre présence."
+      ],
+      "translationsEn": [
+        "No sooner do you enter the dark underground passage than a heavy iron clang echoes and icy water rushes in!",
+        "You have fallen straight into a trap set by the traitor.",
+        "",
+        "Gasping for breath, you barely claw your way out through a high iron grate—drenched, without the mountain fragment or secret password.",
+        "Worse still, along the nearby ridges, dark-mist patrols are already spotting your trail."
+      ],
+      "choices": [
+        {
+          "id": "c_15_bridge",
+          "textJa": "追われる まえ に、東 の 黒い おしろ の はし へ 急ぐ",
+          "textFr": "Foncer vers le pont de la Citadelle Noire avant d'être encerclé(e)",
+          "textEn": "Sprint toward the Black Citadel bridge before being surrounded",
+          "targetChapterId": "node_17_black_bridge"
+        },
+        {
+          "id": "c_15_hide",
+          "textJa": "近くの 古い 地下室 に かくれよう と する",
+          "textFr": "Tenter de vous cacher dans un ancien cachot voisin",
+          "textEn": "Try hiding inside an old cellar nearby",
+          "targetChapterId": "node_25_prison_ambush"
+        }
+      ]
+    },
+    "node_16_mountain_vault": {
+      "id": "node_16_mountain_vault",
+      "chapterNumber": 16,
+      "titleJa": "十六：山 の 銀 と ひみつ の ことば",
+      "titleFr": "Scène 16 : Le Fragment de la Montagne et le mot de passe",
+      "titleEn": "Scene 16: The Mountain Fragment & Watchword",
+      "text": "かかり の B の ポケット から、王 の そば に いる マラコル の「赤い ゆびわ」が 見つかり ました！\nつかまった B は 本当 の こと を すべて 話します。\n\n「王 の 町 の 一つ目 の 銀 を ぬすんだ の は マラコル だ！ 今夜 赤い 月 が 出る とき、東 の 黒い おしろ で 眠る 銀 の ドラゴン を 力 で 動かす 計画 だ！」\n\nとりで の リーダー は 礼 を 言い、三つ目 の「銀 の しるし」と、黒い おしろ へ そっと 入る ひみつ の ことば「銀 の 光 は もどる」を 教えて くれました。",
+      "translationsFr": [
+        "Dans la poche de l'intendant B, on découvre la bague rouge appartenant au Grand Chancelier Malakor !",
+        "Pris sur le fait, B avoue toute la vérité :",
+        "",
+        "« C'est Malakor qui a volé le premier fragment dans la capitale ! Ce soir sous la Lune Rouge, depuis la Citadelle Noire à l'est, il compte soumettre par la force le Dragon d'Argent endormi ! »",
+        "",
+        "Reconnaissant, le commandant vous remercie, vous confie le troisième fragment du Sceau d'Argent et vous révèle le mot de passe secret pour franchir la porte dérobée : « La lumière d'argent revient »."
+      ],
+      "translationsEn": [
+        "Inside Clerk B's pocket, guards uncover the red ring belonging to High Chancellor Malakor!",
+        "Caught red-handed, Clerk B confesses everything:",
+        "",
+        "\"Malakor stole the first fragment from the capital! Tonight under the Red Moon at the eastern Black Citadel, he plans to bend the sleeping Silver Dragon to his will by force!\"",
+        "",
+        "Grateful for your deduction, the commander thanks you, entrusts you with the third Silver Seal fragment, and shares the secret watchword for the side gate: \"The silver light returns.\""
+      ],
+      "choices": [
+        {
+          "id": "c_16_bridge",
+          "textJa": "手 に 入れた 銀 と ひみつ の ことば を 持って、黒い おしろ へ 向かう",
+          "textFr": "Partir sans tarder vers la Citadelle Noire avec le fragment et le mot de passe",
+          "textEn": "Ride swiftly toward the Black Citadel with the fragment and watchword",
+          "targetChapterId": "node_17_black_bridge"
+        }
+      ]
+    },
+    "node_17_black_bridge": {
+      "id": "node_17_black_bridge",
+      "chapterNumber": 17,
+      "titleJa": "十七：黒い おしろ の 石 の はし",
+      "titleFr": "Scène 17 : Le pont devant la Citadelle Noire",
+      "titleEn": "Scene 17: Stone Bridge at the Black Citadel",
+      "text": "空 が 赤く なる 夕方、あなた と リラ は 東 の 山 に 立つ 古い「黒い おしろ」の 石 の はし に 着き ました。\n大きな もん の まえ には、黒い よろい を きた ナイト たち が ならんで います。\n\nはし の 横 には 川 へ 下りる ほそい かいだん が あり、古い 小さな と が 少し 見えます。\nひみつ の ことば や リラ の まほう を つかって そっと 入る か、まえ の はし から すすむ か、ここ が 大きな わかれ道 です。",
+      "translationsFr": [
+        "Alors que le ciel rougit au crépuscule, Lyra et vous atteignez enfin le pont de pierre de l'antique Citadelle Noire, dressée sur la montagne à l'est.",
+        "Devant le grand portail montent la garde des chevaliers en armure noire.",
+        "",
+        "Sur le côté du pont, un escalier étroit descend vers la rivière jusqu'à une vieille petite porte dérobée.",
+        "Utiliser discrètement cette poterne grâce au mot de passe ou à la magie de Lyra, ou charger de front sur le pont : le choix est décisif."
+      ],
+      "translationsEn": [
+        "As the evening sky turns crimson, you and Lyra arrive at the stone bridge before the ancient Black Citadel atop the eastern mountain.",
+        "At the main gate stand dark-armored knights.",
+        "",
+        "Beside the bridge, narrow steps wind down toward the river to a weathered side door.",
+        "Slip quietly through the side gate using the watchword or Lyra's magic, or charge straight across the bridge."
+      ],
+      "choices": [
+        {
+          "id": "c_17_postern",
+          "textJa": "ひみつ の ことば や リラ の まほう で、川 の 小さな と へ 下りる",
+          "textFr": "Descendre vers la petite porte secrète grâce au mot de passe ou à Lyra",
+          "textEn": "Descend to the hidden side door using the watchword or Lyra's magic",
+          "targetChapterId": "node_18_secret_passage",
+          "hintFr": "Approche discrète menant aux archives secrètes",
+          "hintEn": "Stealth approach leading to the underground archives"
+        },
+        {
+          "id": "c_17_charge",
+          "textJa": "まえ の 大きな はし を わたり、もん の ナイト に 立ち向かう",
+          "textFr": "Charger droit devant sur le pont principal face aux gardes",
+          "textEn": "Charge boldly across the main bridge to confront the gate guards",
+          "targetChapterId": "node_19_shadow_duel",
+          "hintFr": "Passage risqué face au capitaine de l'ombre",
+          "hintEn": "Risky clash against the shadow captain"
+        }
+      ]
+    },
+    "node_18_secret_passage": {
+      "id": "node_18_secret_passage",
+      "chapterNumber": 18,
+      "titleJa": "十八：ひみつ の 小さな と",
+      "titleFr": "Scène 18 : La poterne secrète",
+      "titleEn": "Scene 18: The Secret Postern Gate",
+      "text": "川 の そば の 古い 小さな と に 行き、ちいさな 声 で「銀 の 光 は もどる」と つたえ ました。\nすると 見はり は おどろいて 頭 を さげ、はやく みち を 開けて くれ ます。\n\n（ひみつ の ことば が ない とき は、リラ が 青い 光 の きり を つくって 見はり の 目 を かくし ました。）\nだれ に も 気づかれず、あなた たち は おしろ の 地下 に ある 古い 図書室 へ たどり着き ました。",
+      "translationsFr": [
+        "En approchant de la vieille poterne près de la rivière, vous murmurez à voix basse : « La lumière d'argent revient. »",
+        "Surpris, le veilleur incline aussitôt la tête et vous ouvre le passage sans tarder.",
+        "",
+        "(Si vous n'aviez pas le mot de passe, Lyra tisse un voile de brume bleue qui dérobe votre passage aux yeux du guetteur.)",
+        "Sans alerter personne, vous atteignez tous deux les vieilles archives souterraines du château."
+      ],
+      "translationsEn": [
+        "Approaching the weathered side door beside the river, you softly speak the words: \"The silver light returns.\"",
+        "Startled, the gatekeeper bows his head and quickly unlocks the passage.",
+        "",
+        "(If you lacked the watchword, Lyra weaves a veil of blue mist to hide you from the sentry's sight.)",
+        "Completely undetected, the two of you slip into the old underground library beneath the castle."
+      ],
+      "choices": [
+        {
+          "id": "c_18_library",
+          "textJa": "地下 の 古い 図書室 で、マラコル の 計画 を 調べる",
+          "textFr": "Fouiller les archives souterraines pour découvrir le plan de Malakor",
+          "textEn": "Search the underground archives for Malakor's true plan",
+          "targetChapterId": "node_20_library_truth"
+        }
+      ]
+    },
+    "node_19_shadow_duel": {
+      "id": "node_19_shadow_duel",
+      "chapterNumber": 19,
+      "titleJa": "十九：はし の 上 の たたかい",
+      "titleFr": "Scène 19 : Duel sur le pont de pierre",
+      "titleEn": "Scene 19: Clash on the Stone Bridge",
+      "text": "はし の まんなか で、黒く 光る けん を もった 強い たいちょう が 道 を とめ ました。\n「ここ から 先 は 通さぬ！」\n\n冷たい 風 と きり の 中、あなた は 体 を ひくく して はげしい こうげき を よけます。\nこのまま 横 の 地下室 へ おりて すりぬける か、まえ から けん で たたかう か、はやく 決め なければ なりません。",
+      "translationsFr": [
+        "Au milieu du pont, un redoutable capitaine armé d'une épée noire vous barre la route :",
+        "« Personne ne passera au-delà de cette arche ! »",
+        "",
+        "Dans le vent glacé et la brume, vous vous baissez de justesse pour esquiver une attaque fulgurante.",
+        "Plonger vers un escalier latéral menant aux archives, ou continuer le duel de front : vous devez décider en un éclair."
+      ],
+      "translationsEn": [
+        "At the center of the bridge, a fierce captain wielding a dark-gleaming sword blocks your path:",
+        "\"None shall pass beyond this arch!\"",
+        "",
+        "Amid icy wind and swirling mist, you duck low just in time to dodge a sweeping strike.",
+        "Slip down a side stairway toward the archives, or duel him head-on—you must decide immediately."
+      ],
+      "choices": [
+        {
+          "id": "c_19_slip",
+          "textJa": "王 の ゆびわ の 光 で 目 を くらませ、横 の 地下 図書室 へ おちて はいる",
+          "textFr": "L'éblouir d'un éclat argenté et plonger vers les archives souterraines",
+          "textEn": "Dazzle him with a flash of silver and slip into the lower archives",
+          "targetChapterId": "node_20_library_truth"
+        },
+        {
+          "id": "c_19_fight",
+          "textJa": "一歩 も ひかず、まえ から けん で たたかう",
+          "textFr": "Ne pas reculer et croiser le fer de front",
+          "textEn": "Stand your ground and duel him head-on",
+          "targetChapterId": "node_25_prison_ambush"
+        }
+      ]
+    },
+    "node_20_library_truth": {
+      "id": "node_20_library_truth",
+      "chapterNumber": 20,
+      "titleJa": "二十：地下 図書室 と しんじつ",
+      "titleFr": "Scène 20 : La vérité dans les archives oubliées",
+      "titleEn": "Scene 20: Truth in the Forgotten Archives",
+      "text": "暗い 図書室 の つくえ の 上 に、マラコル の ノート が 開いた まま おいて あり ました。\nそこ には おそろしい しんじつ が 書いて あります。\n\n『王 の 町 の 銀 を 黒い 力 で かえれば、赤い 月 の 夜、山 の 下 で 眠る 銀 の ドラゴン を 思いのまま に できる。』\n部屋 の おく には 二つ の かいだん が あり ます。\n下 へ 続く 青く 光る かいだん は、ドラゴン が 眠る 地下 の みずうみ へ 続いて い ます。上 へ のぼる かいだん は、マラコル が 待つ 王 の 部屋 へ 続いて い ます。",
+      "translationsFr": [
+        "Sur une table poussiéreuse de la bibliothèque souterraine repose le journal ouvert de Malakor.",
+        "Les lignes tracées à l'encre noire révèlent toute l'étendue de son plan :",
+        "",
+        "« Si je corromps le fragment de la capitale sous la Lune Rouge, je pourrai soumettre à ma volonté le Dragon d'Argent endormi sous cette montagne. »",
+        "Au fond de la salle s'ouvrent deux escaliers :",
+        "L'escalier descendant, baigné d'une lueur bleue, mène au lac souterrain du Dragon ; l'escalier montant conduit tout droit à la salle du trône où vous attend Malakor."
+      ],
+      "translationsEn": [
+        "Upon a dusty table inside the underground archive lies Malakor's open journal.",
+        "The dark ink reveals his terrifying true scheme:",
+        "",
+        "\"If I corrupt the capital's silver fragment beneath the Red Moon, I will bend the Silver Dragon sleeping beneath this mountain to my will.\"",
+        "At the back of the hall wait two staircases:",
+        "Steps descending into a soft blue glow lead to the Dragon's subterranean lake; steps spiraling upward lead straight to the throne room where Malakor awaits."
+      ],
+      "choices": [
+        {
+          "id": "c_20_dragon",
+          "textJa": "下 の 青い かいだん を おりて、まず 銀 の ドラゴン に 会う",
+          "textFr": "Descendre l'escalier bleu pour rencontrer d'abord le Dragon d'Argent",
+          "textEn": "Descend the blue stairway to meet the Silver Dragon first",
+          "targetChapterId": "node_21_dragon_cavern",
+          "hintFr": "Permet de découvrir l'énigme finale du Dragon",
+          "hintEn": "Leads to the Dragon's final trial"
+        },
+        {
+          "id": "c_20_stairs",
+          "textJa": "はやく 上 の かいだん を のぼり、マラコル の 計画 を 止める",
+          "textFr": "Grimper aussitôt l'escalier supérieur pour arrêter Malakor",
+          "textEn": "Climb the upper staircase right away to stop Malakor",
+          "targetChapterId": "node_23_stairway_eclipse"
+        }
+      ]
+    },
+    "node_21_dragon_cavern": {
+      "id": "node_21_dragon_cavern",
+      "chapterNumber": 21,
+      "titleJa": "二十一：銀 の ドラゴン と 最後 の なぞ（なぞ 三）",
+      "titleFr": "Scène 21 : La Caverne du Dragon & Énigme 3",
+      "titleEn": "Scene 21: The Dragon's Cavern & Riddle 3",
+      "imageUrl": "images/dragon_cavern_seal.jpg",
+      "text": "青い 石 が 光る 広い 地下 の みずうみ の まんなか に、大きな 銀色 の ドラゴン が 静か に 目 を 開け ました。\n古い ドラゴン の 声 が、水 の 上 に しずか に 聞こえ ます。\n\n「マラコル は きょうふ と 力 で 私 を 動かそう と して いる。だが 銀 の しるし を 持つ 者 よ、おまえ に 聞こう。」\n『本当 に 国 と 人 を 守る 力 とは、何 か？』\n\nドラゴン の 大きな 金色 の 目 が、あなた の 答え を まっすぐ に 待って い ます。",
+      "translationsFr": [
+        "Au centre d'un vaste lac souterrain illuminé de cristaux bleus, un immense Dragon d'Argent ouvre lentement les yeux.",
+        "Sa voix ancienne résonne doucement à la surface de l'eau calme :",
+        "",
+        "« Malakor prétend me commander par la peur et la contrainte. Mais toi qui portes la marque du Sceau d'Argent, réponds-moi :",
+        "Quelle est la véritable force qui protège durablement un royaume et son peuple ? »",
+        "",
+        "Les grands yeux dorés du Dragon attendent votre réponse avec gravité."
+      ],
+      "translationsEn": [
+        "In the center of a vast underground lake lit by pale blue crystals, a great Silver Dragon slowly opens its eyes.",
+        "Its ancient voice echoes gently across the still water:",
+        "",
+        "\"Malakor seeks to bind me with fear and brute force. Yet you who carry the Silver Seal, answer me:",
+        "What is the true power that keeps a kingdom and its people safe?\"",
+        "",
+        "The Dragon's wise amber eyes look straight at you, awaiting your answer."
+      ],
+      "choices": [
+        {
+          "id": "c_21_trust",
+          "textJa": "「力 や きょうふ で は なく、人々 を 信じる 心 と 約束 です」と 答える",
+          "textFr": "Répondre : « Ce n'est ni la peur ni la force, mais la confiance et les promesses partagées. »",
+          "textEn": "Answer: \"Not fear or brute force, but trust and shared promises among people.\"",
+          "targetChapterId": "node_22_dragon_blessing",
+          "hintFr": "Sagesse en harmonie avec le pacte originel du Sceau d'Argent",
+          "hintEn": "Wisdom in harmony with the Silver Seal's original pact"
+        },
+        {
+          "id": "c_21_force",
+          "textJa": "「だれ も さからえない 強い けん と きびしい きまり です」と 答える",
+          "textFr": "Répondre : « Des armes invincibles et des lois implacables que nul n'ose défier. »",
+          "textEn": "Answer: \"Invincible weapons and strict laws that none dare oppose.\"",
+          "targetChapterId": "node_23_stairway_eclipse"
+        },
+        {
+          "id": "c_21_seize",
+          "textJa": "答え ず に、みずうみ の 光る 青い 石 を 力 で うばおう と する",
+          "textFr": "Tenter de vous emparer par la force du cristal près du Dragon",
+          "textEn": "Try to seize the glowing crystal beside the Dragon by force",
+          "targetChapterId": "node_30_ending_bad_ashes"
+        }
+      ]
+    },
+    "node_22_dragon_blessing": {
+      "id": "node_22_dragon_blessing",
+      "chapterNumber": 22,
+      "titleJa": "二十二：古い ドラゴン の 約束",
+      "titleFr": "Scène 22 : Le serment du Dragon Ancien",
+      "titleEn": "Scene 22: Oath of the Ancient Dragon",
+      "text": "ドラゴン は 満足 そう に 大きな 頭 を さげ、やさしい 銀色 の 光 を あなた に わたし ました。\n「よく 言った。その 心 が ある かぎり、銀 の しるし は 決して 暗く ならぬ。」\n\n「さあ、上 の 王 の 部屋 へ 行き なさい。危ない とき、私の 名 を よぶ が よい。」\nみずうみ の そば の 見えない 銀 の かいだん が 音 も なく 開き、あなた は 王 の 部屋 の まえ まで のぼり ました。",
+      "translationsFr": [
+        "Satisfait, le Dragon incline sa noble tête et vous confie une douce lueur argentée.",
+        "« Bien dit. Tant qu'un tel cœur existera, le Sceau d'Argent ne sombrera jamais dans les ténèbres. »",
+        "",
+        "« Maintenant, monte vers la salle du trône tout en haut. À l'heure du péril, appelle mon nom. »",
+        "Un escalier d'argent dissimulé près du lac s'ouvre sans bruit, et vous grimpez jusqu'au seuil de la salle du trône."
+      ],
+      "translationsEn": [
+        "Pleased, the Dragon bows its great horned head and entrusts a gentle silver glow to you.",
+        "\"Well spoken. As long as such a heart endures, the Silver Seal shall never fall to darkness.\"",
+        "",
+        "\"Now ascend to the throne room above. When danger strikes, call out my name.\"",
+        "A hidden silver stairway opens silently beside the lake, and you climb right up to the threshold of the throne hall."
+      ],
+      "choices": [
+        {
+          "id": "c_22_call_dragon",
+          "textJa": "「銀 の ドラゴン よ、約束 を！」と よび、ドラゴン と 王 の 部屋 へ 入る",
+          "textFr": "Invoquer aussitôt le Dragon d'Argent selon son serment devant la porte du trône",
+          "textEn": "Call upon the Silver Dragon's oath right before entering the throne hall",
+          "targetChapterId": "node_27_ending_good_dragon",
+          "hintFr": "Bonne Fin Secrète grâce au serment du Dragon",
+          "hintEn": "Secret Good Ending earned through the Dragon's oath"
+        },
+        {
+          "id": "c_22_throne",
+          "textJa": "ドラゴン の 約束 を むね に、まず じぶん たち の 力 で 王 の 部屋 へ 入る",
+          "textFr": "Garder ce serment en réserve et entrer affronter Malakor avec Lyra",
+          "textEn": "Hold the oath in reserve and enter to confront Malakor with Lyra",
+          "targetChapterId": "node_24_throne_hall"
+        }
+      ]
+    },
+    "node_23_stairway_eclipse": {
+      "id": "node_23_stairway_eclipse",
+      "chapterNumber": 23,
+      "titleJa": "二十三：赤い 月 の かいだん",
+      "titleFr": "Scène 23 : L'escalier sous l'éclipse",
+      "titleEn": "Scene 23: Stairway Beneath the Eclipse",
+      "text": "赤い 月 の 光 が さしこむ 高い かいだん を のぼる と、まんなか に 黒い かがみ の ような まぼろし が あらわれました。\nそこ には 二つ の と が 見えます。左 の と から は 静か な 音楽 が、右 の と から は マラコル の ひくい 声 が 聞こえ ます。\n\nどちら が 本物 の 王 の 部屋 へ 続く と か、よく 考え なければ なり ません。",
+      "translationsFr": [
+        "Tandis que vous gravissez les marches baignées de lumière écarlate, une illusion semblable à un miroir noir se dresse au milieu du palier.",
+        "Deux portes apparaissent : derrière celle de gauche résonne une douce musique ; derrière celle de droite s'élève la voix grave de Malakor.",
+        "",
+        "Vous devez discerner sans vous tromper quelle porte mène véritablement à la salle du trône."
+      ],
+      "translationsEn": [
+        "As you race up the steps bathed in crimson moonlight, a dark mirror-like illusion rises in the middle of the landing.",
+        "Two doors appear: behind the left door floats gentle music; behind the right door echoes Malakor's deep voice.",
+        "",
+        "You must judge carefully which door truly leads to the throne room."
+      ],
+      "choices": [
+        {
+          "id": "c_23_right",
+          "textJa": "まぼろし に まよわず、マラコル の 声 が する 右 の と を 開けて 入る",
+          "textFr": "Ignorer l'illusion et franchir la porte de droite d'où vient la voix de Malakor",
+          "textEn": "Ignore the illusion and burst through the right door toward Malakor's voice",
+          "targetChapterId": "node_24_throne_hall"
+        },
+        {
+          "id": "c_23_left",
+          "textJa": "静か な 音楽 が 聞こえる 左 の と を 開けて みる",
+          "textFr": "Ouvrir prudemment la porte de gauche d'où vient la douce musique",
+          "textEn": "Open the left door where the soothing music plays",
+          "targetChapterId": "node_25_prison_ambush"
+        }
+      ]
+    },
+    "node_24_throne_hall": {
+      "id": "node_24_throne_hall",
+      "chapterNumber": 24,
+      "titleJa": "二十四：赤い 月 の 王 の 部屋",
+      "titleFr": "Scène 24 : La Salle du Trône sous la Lune Rouge",
+      "titleEn": "Scene 24: Throne Hall Beneath the Red Moon",
+      "imageUrl": "images/eclipse_throne_hall.jpg",
+      "text": "われた 大きな まど から 赤い 月 の 光 が 流れこむ 王 の 部屋！\nかいだん の 上 で、黒い 服 の マラコル が 黒い ステッキ を あげ、ぬすんだ 一つ目 の「銀 の しるし」を 暗い けむり で おおおう と して い ます。\n\n「おそかった な、若い ナイト よ！ この 銀 は もう わし の もの だ！」\n集めた 銀 や リラ と の きょうりょく を つかう、最後 の 大事 な 時 です！",
+      "translationsFr": [
+        "La lumière écarlate de la Lune Rouge inonde la grande salle du trône en ruine par les hautes verrières brisées !",
+        "En haut des marches, le Chancelier Malakor lève son bâton ténébreux pour corrompre le premier fragment volé du Sceau d'Argent au cœur d'une fumée noire.",
+        "",
+        "« Tu arrives trop tard, jeune chevalier ! Ce sceau m'appartient désormais ! »",
+        "Voici l'instant décisif où vos fragments d'argent et l'aide de Lyra vont sceller le destin du royaume !"
+      ],
+      "translationsEn": [
+        "Crimson light from the Red Moon floods through tall shattered windows into the ruined royal throne hall!",
+        "At the top of the stone steps, Chancellor Malakor raises his dark staff, shrouding the stolen first fragment of the Silver Seal in swirling black smoke.",
+        "",
+        "\"You are too late, young knight! The Seal is mine!\"",
+        "Now comes your final, decisive choice—using the silver light you gathered and Lyra's aid!"
+      ],
+      "choices": [
+        {
+          "id": "c_24_seal_dawn",
+          "textJa": "王 の ゆびわ と 銀 の しるし を 高く あげ、リラ の 光 の 歌 で しるし を 元 に もどす",
+          "textFr": "Brandir l'anneau et les fragments d'argent pour restaurer le Sceau avec le chant de Lyra",
+          "textEn": "Raise the royal ring and silver fragments to restore the Seal with Lyra's spell-song",
+          "targetChapterId": "node_26_ending_good_dawn",
+          "hintFr": "Bonne Fin 1 : restauration du Sceau d'Argent",
+          "hintEn": "Good Ending 1: restoration of the Silver Seal"
+        },
+        {
+          "id": "c_24_sacrifice",
+          "textJa": "ひとり で まえ に 飛び出し、じぶん の 体 を たて に して 黒い ステッキ を こわす",
+          "textFr": "Bondir seul(e) pour briser son bâton au péril de votre propre sort",
+          "textEn": "Leap forward alone to shatter his dark staff at heavy personal cost",
+          "targetChapterId": "node_28_ending_neutral_guardian",
+          "hintFr": "Fin Neutre : défense héroïque mais Sceau incomplet",
+          "hintEn": "Neutral Ending: costly defense leaving the Seal incomplete"
+        },
+        {
+          "id": "c_24_reckless",
+          "textJa": "しるし も 友だち も 考えず、おこった まま まっすぐ けん で きりかかる",
+          "textFr": "Charger droit sur lui aveuglé(e) par la colère et sans aucune protection",
+          "textEn": "Charge blindly at him in sheer anger without any protection",
+          "targetChapterId": "node_30_ending_bad_ashes",
+          "hintFr": "Mauvaise Fin : assaut téméraire sans la protection du Sceau",
+          "hintEn": "Bad Ending: reckless assault without protection"
+        }
+      ]
+    },
+    "node_25_prison_ambush": {
+      "id": "node_25_prison_ambush",
+      "chapterNumber": 25,
+      "titleJa": "二十五：暗い 地下 の ろうや",
+      "titleFr": "Scène 25 : Les cachots de l'ombre",
+      "titleEn": "Scene 25: The Shadow Dungeons",
+      "text": "わな に おちて しまい、冷たい てつ の ろうや に とじこめられ ました。\nまど の 外 で、赤い 月 が どんどん 高く のぼって いき ます。\n\nその とき、ろうや の 外 から 小さな くちぶえ が 聞こえ ました。約束 どおり かけつけた レオン が カギ を 開けよう と して い ます！\nしかし かいだん の 上 から、重い よろい の 音 も ちかく へ おりて き ました。",
+      "translationsFr": [
+        "Pris(e) au piège, vous vous réveillez enfermé(e) derrière de froids barreaux de fer dans les cachots du château.",
+        "Par l'étroite lucarne, la Lune Rouge grimpe implacablement dans le ciel.",
+        "",
+        "Soudain, un léger sifflement retentit dehors : fidèle à sa promesse, Léon tente de crocheter la serrure !",
+        "Mais dans l'escalier au-dessus, le martèlement lourd de bottes en armure descend déjà vers vous."
+      ],
+      "translationsEn": [
+        "Caught in the trap, you find yourself locked behind cold iron bars deep inside the castle dungeons.",
+        "Through the narrow window, the Red Moon climbs steadily higher into the night sky.",
+        "",
+        "Suddenly, a soft whistle echoes outside—true to his promise, Leon is trying to pick the lock!",
+        "Yet from the stairs above, heavy armored footsteps are already marching down toward you."
+      ],
+      "choices": [
+        {
+          "id": "c_25_escape",
+          "textJa": "レオン の 手 を 取って 外 の きり へ にげ、町 の もん を 守る",
+          "textFr": "Saisir la main de Léon pour fuir et protéger les portes de la capitale",
+          "textEn": "Take Leon's hand, escape outside, and defend the capital gates",
+          "targetChapterId": "node_28_ending_neutral_guardian"
+        },
+        {
+          "id": "c_25_force",
+          "textJa": "大きな 音 を 出して てつ の と を 力いっぱい たたく",
+          "textFr": "Donner de grands coups bruyants dans la grille de fer pour tenter de la forcer",
+          "textEn": "Hammer loudly at the iron gate to try breaking out by force",
+          "targetChapterId": "node_29_ending_bad_mist"
+        }
+      ]
+    },
+    "node_26_ending_good_dawn": {
+      "id": "node_26_ending_good_dawn",
+      "chapterNumber": 26,
+      "titleJa": "おわり：アリア の 新しい 朝（よい おわり 一）",
+      "titleFr": "Bonne Fin 1 : L'Aube d'Aria et le Sceau restauré",
+      "titleEn": "Good Ending 1: Dawn Over Aria & The Restored Seal",
+      "isEnding": true,
+      "endingType": "victory",
+      "endingBadge": "Bonne Fin 1 · Lumière du Royaume (王国の夜明け)",
+      "endingBadgeFr": "Bonne Fin 1 · Lumière du Royaume",
+      "endingBadgeEn": "Good Ending 1 · Dawn of the Kingdom",
+      "endingSummaryFr": "Grâce à votre bravoure et à l'aide de Lyra, vous brisez le sortilège de Malakor et réunissez les trois parts du Sceau d'Argent sur Aria.",
+      "endingSummaryEn": "With your courage and Lyra's magic, you shatter Malakor's dark ritual and reunite all three fragments of the Silver Seal over Aria forever.",
+      "text": "あなた が 王 の ゆびわ と 銀 の しるし を 高く あげる と、台 の 上 の 一つ目 の 銀 と つよく 引き合い ました！\nリラ の やさしい まほう の 歌 が 聞こえ、遠く の 銀 の 光 も あつまって、三つ の しるし は 一つ の あかるい「銀 の しるし」に もどり ます。\n\nマラコル の 黒い ステッキ は 光 に つつまれて こわれ、赤い 月 の きり も 朝 の 空 へ 消えて いき ました。\n新しい 朝 の 日 の 光 が 王国 中 を あかるく し、あなた は 友だち と とも に 笑顔 で 帰り道 を 歩き ました。",
+      "choices": [],
+      "translationsFr": [
+        "Lorsque vous levez bien haut l'anneau royal et la lumière d'argent réunie, le fragment posé sur l'autel s'arrache aussitôt à la fumée noire pour répondre à votre appel !",
+        "Le chant lumineux de Lyra résonne dans toute la salle, attirant les lueurs lointaines jusqu'à refondre les trois parts en un seul Sceau d'Argent éblouissant.",
+        "",
+        "Le bâton ténébreux de Malakor vole en éclats dans la clarté, et la brume de la Lune Rouge s'évapore dans le ciel du matin.",
+        "Une aube nouvelle illumine tout le royaume d'Aria, tandis que vous reprenez le chemin du retour le sourire aux lèvres avec vos compagnons."
+      ],
+      "translationsEn": [
+        "As you raise the royal ring and gathered silver light high, the stolen capital piece tears free from the dark smoke to answer them!",
+        "Lyra's clear spell-song echoes through the hall, drawing the distant silver lights together until all three parts fuse into one radiant Silver Seal.",
+        "",
+        "Malakor's dark staff shatters in the burst of light, and the Red Moon mist melts away into the morning sky.",
+        "Warm sunrise bathes the entire Kingdom of Aria as you walk home smiling beside your allies."
+      ]
+    },
+    "node_27_ending_good_dragon": {
+      "id": "node_27_ending_good_dragon",
+      "chapterNumber": 27,
+      "titleJa": "おわり：古い ドラゴン と の 約束（よい おわり 二）",
+      "titleFr": "Bonne Fin 2 : Le Pacte du Dragon d'Argent",
+      "titleEn": "Good Ending 2: Pact of the Silver Dragon",
+      "isEnding": true,
+      "endingType": "victory",
+      "endingBadge": "Bonne Fin 2 · Élu du Dragon Ancien (銀龍の友)",
+      "endingBadgeFr": "Bonne Fin 2 · Élu du Dragon Ancien",
+      "endingBadgeEn": "Good Ending 2 · Chosen of the Ancient Dragon",
+      "endingSummaryFr": "Fin secrète ! Ayant réussi l'épreuve du cœur dans la caverne, vous invoquez le Dragon d'Argent qui balaie Malakor sans violence inutile et scelle la paix pour mille ans.",
+      "endingSummaryEn": "Secret Ending! Having passed the cavern trial of heart, you summon the Silver Dragon, who banishes Malakor's shadow and renews the ancient peace for a thousand years.",
+      "text": "あなた の よぶ 声 に 答えて、足もと の ゆか を やぶり 大きな 銀 の ドラゴン が 空 へ とびあがり ました！\nその すばらしい すがた に、マラコル は きょうふ で 動けなく なり ます。\n\nドラゴン の 静か な 銀 の 風 が、黒い きり と ステッキ を 一気 に 消し去り、われた「銀 の しるし」を 昔 の よう に 直し ました。\n「人 と ドラゴン が 信じる かぎり、アリア は 平和 で ある。」\n月 は やさしい 銀色 に もどり、あなた の 名 は 王国 の 歌 に 残る こと に なり ました。",
+      "choices": [],
+      "translationsFr": [
+        "En réponse à votre appel, le grand Dragon d'Argent surgit des profondeurs et déploie ses ailes majestueuses sous les voûtes !",
+        "Devant cette apparition souveraine, Malakor reste pétrifié d'effroi.",
+        "",
+        "D'un souffle paisible d'argent pur, le Dragon dissipe aussitôt la brume noire et reforme intégralement le Sceau d'Argent originel.",
+        "« Aussi longtemps que les humains et les dragons se feront confiance, Aria connaîtra la paix. »",
+        "La lune retrouve sa douce lueur argentée, et votre nom demeurera à jamais dans les chants du royaume."
+      ],
+      "translationsEn": [
+        "Answering your call, the great Silver Dragon rises from the depths below and spreads its majestic wings beneath the broken vaults!",
+        "At the sight of the ancient guardian, Malakor freezes in sheer terror.",
+        "",
+        "With one calm wind of pure silver light, the Dragon sweeps away the dark mist and restores the Silver Seal to its true ancient form.",
+        "\"So long as humankind and dragons trust one another, Aria shall dwell in peace.\"",
+        "The moon returns to a gentle silver glow, and your name lives on forever in the songs of the kingdom."
+      ]
+    },
+    "node_28_ending_neutral_guardian": {
+      "id": "node_28_ending_neutral_guardian",
+      "chapterNumber": 28,
+      "titleJa": "おわり：ひとり の 守り手（ふつう の おわり）",
+      "titleFr": "Fin Neutre : Le Gardien Solitaire",
+      "titleEn": "Neutral Ending: The Solitary Guardian",
+      "isEnding": true,
+      "endingType": "neutral",
+      "endingBadge": "Fin Neutre · Veilleur de l'Ombre (静かな守り手)",
+      "endingBadgeFr": "Fin Neutre · Veilleur de l'Ombre",
+      "endingBadgeEn": "Neutral Ending · Quiet Sentinel",
+      "endingSummaryFr": "Vous avez empêché la chute du royaume au prix d'un lourd sacrifice : le Sceau reste incomplet et vous veillez désormais dans l'ombre à la frontière des brumes.",
+      "endingSummaryEn": "You saved the kingdom from total ruin at a heavy cost: the Seal remains incomplete, and you now watch alone over the misty borderlands.",
+      "text": "あなた と 友だち の ゆうき で マラコル の 計画 は 止まり、王 の 町 の 人々 は 助けられ ました。\nしかし「銀 の しるし」は まだ 三つ ぜんぶ あつまる こと が でき ず、町 の 外 には すこし だけ 暗い きり が 残り ました。\n\n春 が 来る まで、あなた は ひとり とりで に 残り、町 を 守る 静か な 見はり に なる こと を 選び ました。\n遠い ほし を 見上げながら、いつ か また 完全 な 銀 の 光 が もどる 日 を 信じ て い ます。",
+      "choices": [],
+      "translationsFr": [
+        "Grâce à votre courage et à celui de vos compagnons, le plan de Malakor échoue et les habitants de la capitale sont saufs.",
+        "Cependant, le Sceau d'Argent demeure encore incomplet, et une mince brume grise continue de rôder hors des remparts.",
+        "",
+        "Jusqu'au retour du printemps, vous choisissez de rester seul(e) en sentinelle aux frontières pour protéger la ville en silence.",
+        "En levant les yeux vers les étoiles lointaines, vous gardez l'espoir qu'un jour la lumière d'argent brillera de nouveau tout entière."
+      ],
+      "translationsEn": [
+        "Through your courage and your allies' effort, Malakor's plot is halted and the citizens of the capital are spared.",
+        "Yet the Silver Seal remains incomplete, and a thin shroud of dark mist still lingers beyond the city walls.",
+        "",
+        "Until spring returns, you choose to remain alone at the border fortress as a quiet sentinel guarding the realm.",
+        "Gazing up at the distant stars, you trust that one day the full silver light will shine once more."
+      ]
+    },
+    "node_29_ending_bad_mist": {
+      "id": "node_29_ending_bad_mist",
+      "chapterNumber": 29,
+      "titleJa": "おわり：明けない 夜（わるい おわり 一）",
+      "titleFr": "Mauvaise Fin 1 : La Nuit sans Fin",
+      "titleEn": "Bad Ending 1: The Endless Night",
+      "isEnding": true,
+      "endingType": "defeat",
+      "endingBadge": "Mauvaise Fin 1 · Prisonnier des Brumes (ろうやの夜)",
+      "endingBadgeFr": "Mauvaise Fin 1 · Prisonnier des Brumes",
+      "endingBadgeEn": "Bad Ending 1 · Prisoner of the Mist",
+      "endingSummaryFr": "Repéré(e) dans les cachots, vous n'atteignez jamais la salle du trône : à minuit, Malakor achève son sort et Aria disparaît sous une brume éternelle.",
+      "endingSummaryEn": "Caught in the dungeons, you never reach the throne room: at midnight Malakor completes his dark spell and Aria vanishes beneath eternal mist.",
+      "text": "大きい 音 を 聞きつけた 暗い よろい の ナイト たち が 一気 に あつまり、あなた も レオン も つかまって しまい ました。\n冷たい 地下 で、時計 が 夜 十二時 を しらせる 音 が 遠く で 鳴り ます。\n\nもうすぐ 上 の 部屋 から おそろしい 音 が 聞こえ、まど の 外 は こい 黒い きり に つつまれ ました。\n銀 の しるし は もう 光らず、アリア 王国 は 長い 明けない 夜 の 中 へ しずんで いき ました。",
+      "choices": [],
+      "translationsFr": [
+        "Alertés par le vacarme, les chevaliers en armure noire accourent en masse et vous capturent ainsi que Léon.",
+        "Au fond du cachot glacé résonne au loin la cloche sonnant minuit.",
+        "",
+        "Aussitôt, un grondement sinistre retentit dans la salle du trône au-dessus, et une épaisse brume noire engloutit la lucarne.",
+        "Le Sceau d'Argent ne brille plus, et le royaume d'Aria sombre dans une longue nuit sans aube."
+      ],
+      "translationsEn": [
+        "Alerted by the clanging noise, dark-armored knights swarm the corridor and capture both you and Leon.",
+        "Down in the cold dungeon, the distant bell tolls midnight.",
+        "",
+        "Moments later a grim roar echoes from the throne hall above, and thick black mist swallows the narrow window.",
+        "The Silver Seal shines no more, and the Kingdom of Aria sinks into an endless night."
+      ]
+    },
+    "node_30_ending_bad_ashes": {
+      "id": "node_30_ending_bad_ashes",
+      "chapterNumber": 30,
+      "titleJa": "おわり：はい の 目覚め（わるい おわり 二）",
+      "titleFr": "Mauvaise Fin 2 : L'Éveil des Cendres",
+      "titleEn": "Bad Ending 2: Awakening of Ashes",
+      "isEnding": true,
+      "endingType": "defeat",
+      "endingBadge": "Mauvaise Fin 2 · Colère du Dragon (はいの終わり)",
+      "endingBadgeFr": "Mauvaise Fin 2 · Colère du Dragon",
+      "endingBadgeEn": "Bad Ending 2 · Wrath of Ashes",
+      "endingSummaryFr": "En attaquant sans la protection du Sceau d'Argent ou en trahissant le Dragon, vous laissez Malakor libérer un feu incontrôlable qui réduit la citadelle en cendres.",
+      "endingSummaryEn": "Attacking recklessly without the Silver Seal's protection or betraying the Dragon allows Malakor to unleash uncontrollable fire that reduces the citadel to ashes.",
+      "text": "守り の 銀 の 光 が ない まま 飛び出した あなた を、マラコル の 黒い ステッキ が やすやす と はね返し ました！\n「ばか な 者 よ！ もう だれ も わし を 止められぬ！」\n\nこわされた 銀 の しるし が 黒く なり、山 の 下 から おこった ドラゴン の 赤い 火 が 部屋 いっぱい に あがり ます。\n高い 石 の 建物 も 王 の 部屋 も 火 と はい に つつまれ、あなた の 旅 は 悲しい おわり を むかえ ました。",
+      "choices": [],
+      "translationsFr": [
+        "En chargeant sans la protection de la lumière d'argent, vous êtes aussitôt repoussé(e) par le bâton ténébreux de Malakor !",
+        "« Pauvre insensé(e) ! Plus personne ne peut m'arrêter désormais ! »",
+        "",
+        "Le fragment corrompu du Sceau d'Argent noircit d'un coup, et depuis les profondeurs jaillit le feu rouge d'un dragon furieux qui envahit la salle.",
+        "Les hautes tours de pierre comme la salle du trône s'effondrent dans les flammes et les cendres, scellant la fin tragique de votre quête."
+      ],
+      "translationsEn": [
+        "Charging forward without the Silver Seal's protective light, you are effortlessly hurled back by Malakor's dark staff!",
+        "\"Foolish knight! None can stop me now!\"",
+        "",
+        "The corrupted Silver Seal turns pitch black, and from beneath the mountain erupts the crimson fire of an enraged dragon, filling the hall.",
+        "Both the high stone towers and the throne room vanish into flames and ash, bringing your journey to a tragic end."
+      ]
+    }
+  }
+}
