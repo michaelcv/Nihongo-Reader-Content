@@ -25,6 +25,126 @@
   "descriptionFr": "Une situation essentielle au quotidien et en voyage : interpeller poliment un passant, demander où se trouve la gare (Doko desu ka) et comprendre les directions simples en niveau N5 strict.",
   "descriptionEn": "An essential everyday and travel scenario: politely asking a passerby where the station is (Doko desu ka) and following simple directions using strict JLPT N5 kanji and vocabulary.",
   "imageUrl": "images/tokyo_station_directions_1794688736254.jpg",
+  "vocabulary": [
+    {
+      "word": "トム",
+      "basicForm": "トム",
+      "reading": "とむ",
+      "pos": "Nom propre",
+      "meaningFr": ["Tom (prénom masculin)"],
+      "meaningEn": ["Tom (male given name)"]
+    },
+    {
+      "word": "かど",
+      "basicForm": "角",
+      "kanji": "角",
+      "reading": "かど",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": ["coin", "angle (de rue)"],
+      "meaningEn": ["corner (of a street)"],
+      "notes": "Ici 角 (coin : こうえん の かど, おみせ の かど), et non 過度 (excès)."
+    },
+    {
+      "word": "こうえん",
+      "basicForm": "公園",
+      "kanji": "公園",
+      "reading": "こうえん",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": ["parc", "jardin public"],
+      "meaningEn": ["park"],
+      "notes": "Ici 公園 (parc), et non 後援 (parrainage / appui)."
+    },
+    {
+      "word": "おみせ",
+      "basicForm": "お店",
+      "kanji": "お店",
+      "reading": "おみせ",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": ["magasin", "boutique"],
+      "meaningEn": ["shop", "store"]
+    },
+    {
+      "word": "この",
+      "basicForm": "この",
+      "reading": "この",
+      "pos": "Déterminant",
+      "jlpt": "N5",
+      "meaningFr": ["ce", "cette (devant un nom, ex. この みち = cette rue)"],
+      "meaningEn": ["this (before a noun, e.g., kono michi = this street)"]
+    },
+    {
+      "word": "おおきい",
+      "basicForm": "大きい",
+      "kanji": "大きい",
+      "reading": "おおきい",
+      "pos": "Adjectif -i",
+      "jlpt": "N5",
+      "meaningFr": ["grand", "gros"],
+      "meaningEn": ["big", "large"]
+    },
+    {
+      "word": "お",
+      "basicForm": "お",
+      "reading": "お",
+      "pos": "Préfixe",
+      "jlpt": "N5",
+      "meaningFr": ["préfixe de politesse / honorifique (ex. おげんき で = bonne santé / prenez soin de vous)"],
+      "meaningEn": ["polite / honorific prefix (e.g., ogenki de)"],
+      "notes": "Ici préfixe honorifique お/御, et non 緒 (cordon / sangle)."
+    },
+    {
+      "word": "えき",
+      "basicForm": "駅",
+      "kanji": "駅",
+      "reading": "えき",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": ["gare"],
+      "meaningEn": ["train station"],
+      "notes": "Ici 駅 (gare), et non 液 (liquide)."
+    },
+    {
+      "word": "いい",
+      "basicForm": "いい",
+      "reading": "いい",
+      "pos": "Adjectif -i",
+      "jlpt": "N5",
+      "meaningFr": ["bon", "bien", "permis (dans 〜てもいいですか « puis-je... ? »)"],
+      "meaningEn": ["good", "fine", "allowed (in -te mo ii desu ka)"]
+    },
+    {
+      "word": "きく",
+      "basicForm": "聞く",
+      "kanji": "聞く",
+      "reading": "きく",
+      "pos": "Verbe godan",
+      "jlpt": "N5",
+      "meaningFr": ["demander", "poser une question", "écouter"],
+      "meaningEn": ["to ask", "to listen", "to hear"],
+      "notes": "Ici 聞く (demander : きいて も いい ですか), et non 効く (être efficace)."
+    },
+    {
+      "word": "ござる",
+      "basicForm": "ござる",
+      "reading": "ござる",
+      "pos": "Verbe",
+      "jlpt": "N5",
+      "meaningFr": ["être, y avoir (verbe très poli, utilisé dans ありがとう ございます)"],
+      "meaningEn": ["to be, to exist (polite verb used in arigatō gozaimasu)"]
+    },
+    {
+      "word": "て",
+      "basicForm": "て",
+      "reading": "て",
+      "pos": "Particule",
+      "jlpt": "N5",
+      "meaningFr": ["particule de liaison verbale (forme en -te, ex. きいて も, あるいて ください, 行って ください)"],
+      "meaningEn": ["conjunctive particle (-te form linking verbs)"]
+    }
+  ],
   "text": "トム：あのう、すみません。ちょっと きいて も いい ですか。\n\n女の人：はい、何 ですか。\n\nトム：みち が わかりません。電車の えき は どこ に あります か。\n\n女の人：ああ、電車の えき ですね。ここ から あるいて 五ふん ぐらい ですよ。\n\nトム：ほんとう ですか！どう やって 行きます か。\n\n女の人：この みち を まっすぐ あるいて ください。おおきい こうえん が あります。\n\nトム：はい、まっすぐ ですね。\n\n女の人：こうえん の かど に おみせ が あります。その かど を 右 へ 行って ください。\n\nトム：おみせ の かど を 右 ですね。\n\n女の人：はい。右 へ 行くと、左 に あおい たてもの が あります。そこ が えき です。\n\nトム：よく わかりました。どうも ありがとう ございます！\n\n女の人：いいえ。おげんき で！",
   "translationsFr": [
     "Tom : « Excusez-moi... Puis-je vous poser une question ? »",
