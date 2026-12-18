@@ -11,6 +11,8 @@ on:
       - 'gamebooks/**'
       - 'rpg-gamebooks/**'
       - 'images/**'
+      - 'vocabulary.json'
+      - 'vocabulary/**'
       - 'scripts/build-manifest.mjs'
   workflow_dispatch:
 
@@ -32,12 +34,12 @@ jobs:
       - name: Validate content & regenerate manifest.json
         run: node scripts/build-manifest.mjs
 
-      - name: Commit updated manifest.json if changed
+      - name: Commit updated manifest.json or vocabulary.json if changed
         run: |
-          if [ -n "$(git status --porcelain manifest.json)" ]; then
+          if [ -n "$(git status --porcelain manifest.json vocabulary.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add manifest.json
-            git commit -m "chore: update catalog manifest.json"
+            git add manifest.json vocabulary.json
+            git commit -m "chore: update catalog manifest and vocabulary"
             git push
           fi

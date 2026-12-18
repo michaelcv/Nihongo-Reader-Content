@@ -171,9 +171,170 @@ const rpgGamebooks = readJsonFiles('rpg-gamebooks').map(({ data, mtimeMs }) => {
   };
 });
 
+const ALLOWED_POS = new Set([
+  'Nom',
+  'Nom, Verbe suru',
+  'Verbe Godan',
+  'Verbe Ichidan',
+  'Verbe irrégulier',
+  'Verbe',
+  'Adjectif en -i',
+  'Adjectif en -na',
+  'Adverbe',
+  'Particule',
+  'Conjonction',
+  'Pronom',
+  'Copule',
+  'Expression',
+]);
+
+const ALLOWED_JLPT = new Set(['N5', 'N4', 'N3', 'N2', 'N1', 'Autre']);
+const JLPT_ORDER = { N5: 1, N4: 2, N3: 3, N2: 4, N1: 5, Autre: 6 };
+
+function normalizeVocabularyEntry(raw, sourceLabel) {
+  if (!raw || typeof raw !== 'object') {
+    throw new Error(`Invalid vocabulary entry in ${sourceLabel}: expected object`);
+  }
+  const word = typeof raw.word === 'string' ? raw.word.trim() : '';
+  const reading = typeof raw.reading === 'string' ? raw.reading.trim() : '';
+  const pos = typeof raw.pos === 'string' ? raw.pos.trim() : '';
+  const jlpt = typeof raw.jlpt === 'string' ? raw.jlpt.trim() : '';
+
+  if (!word) throw new Error(`Missing "word" in ${sourceLabel}`);
+  if (!reading) throw new Error(`Missing "reading" for "${word}" in ${sourceLabel}`);
+  if (!ALLOWED_POS.has(pos)) {
+    throw new Error(`Invalid "pos" "${pos}" for "${word}" in ${sourceLabel}`);
+  }
+  if (!ALLOWED_JLPT.has(jlpt)) {
+    throw new Error(`Invalid "jlpt" "${jlpt}" for "${word}" in ${sourceLabel}`);
+  }
+
+  const meaningFr = Array.isArray(raw.meaningFr)
+    ? raw.meaningFr.map((m) => String(m).trim()).filter(Boolean)
+    : [];
+  const meaningEn = Array.isArray(raw.meaningEn)
+    ? raw.meaningEn.map((m) => String(m).trim()).filter(Boolean)
+    : [];
+  if (meaningFr.length === 0) {
+    throw new Error(`Missing non-empty "meaningFr" array for "${word}" in ${sourceLabel}`);
+  }
+  if (meaningEn.length === 0) {
+    throw new Error(`Missing non-empty "meaningEn" array for "${word}" in ${sourceLabel}`);
+  }
+
+  const entry = {
+    word,
+    basicForm: typeof raw.basicForm === 'string' && raw.basicForm.trim() ? raw.basicForm.trim() : word,
+  };
+  if (typeof raw.kanji === 'string' && raw.kanji.trim()) {
+    entry.kanji = raw.kanji.trim();
+  }
+  entry.reading = reading;
+  if (typeof raw.romaji === 'string' && raw.romaji.trim()) {
+    entry.romaji = raw.romaji.trim();
+  }
+  if (Array.isArray(raw.aliases)) {
+    const cleanedAliases = [...new Set(raw.aliases.map((a) => String(a).trim()).filter((a) => a && a !== word))];
+    if (cleanedAliases.length > 0) {
+      entry.aliases = cleanedAliases;
+    }
+  }
+  entry.pos = pos;
+  entry.jlpt = jlpt;
+  entry.meaningFr = meaningFr;
+  entry.meaningEn = meaningEn;
+  if (typeof raw.notes === 'string' && raw.notes.trim()) {
+    entry.notes = raw.notes.trim();
+  }
+  return entry;
+}
+
+function buildVocabulary() {
+  const vocabDir = path.join(rootDir, 'vocabulary');
+  const rootVocabPath = path.join(rootDir, 'vocabulary.json');
+  const vocabFiles = fs.existsSync(vocabDir)
+    ? fs.readdirSync(vocabDir).filter((f) => f.endsWith('.json')).sort()
+    : [];
+
+  let version = 1;
+  if (fs.existsSync(rootVocabPath)) {
+    try {
+      const existingRoot = JSON.parse(fs.readFileSync(rootVocabPath, 'utf8'));
+      if (Number.isInteger(existingRoot?.version) && existingRoot.version >= 1) {
+        version = existingRoot.version;
+      }
+    } catch (err) {
+      if (vocabFiles.length === 0) {
+        throw new Error(`Invalid JSON in vocabulary.json: ${err.message}`);
+      }
+    }
+  }
+
+  const byWord = new Map();
+  const addEntries = (list, sourceLabel) => {
+    for (const raw of list) {
+      const normalized = normalizeVocabularyEntry(raw, sourceLabel);
+      if (byWord.has(normalized.word)) {
+        const existing = byWord.get(normalized.word);
+        if (normalized.aliases?.length) {
+          const mergedAliases = [...new Set([...(existing.aliases || []), ...normalized.aliases])].filter(
+            (a) => a !== existing.word
+          );
+          if (mergedAliases.length > 0) existing.aliases = mergedAliases;
+        }
+        console.warn(`[Vocabulary] Deduplicated "${normalized.word}" from ${sourceLabel}`);
+      } else {
+        byWord.set(normalized.word, normalized);
+      }
+    }
+  };
+
+  if (vocabFiles.length > 0) {
+    for (const file of vocabFiles) {
+      const fullPath = path.join(vocabDir, file);
+      const parsed = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+      const list = Array.isArray(parsed) ? parsed : parsed?.words;
+      if (!Array.isArray(list)) {
+        throw new Error(`Invalid vocabulary file vocabulary/${file}: expected { words: [...] } or array`);
+      }
+      if (Number.isInteger(parsed?.version) && parsed.version > version) {
+        version = parsed.version;
+      }
+      addEntries(list, `vocabulary/${file}`);
+    }
+  } else if (fs.existsSync(rootVocabPath)) {
+    const parsed = JSON.parse(fs.readFileSync(rootVocabPath, 'utf8'));
+    if (!Array.isArray(parsed?.words)) {
+      throw new Error('Invalid vocabulary.json: expected { version, words: [...] }');
+    }
+    addEntries(parsed.words, 'vocabulary.json');
+  } else {
+    throw new Error('Missing vocabulary.json and vocabulary/*.json');
+  }
+
+  const words = [...byWord.values()].sort((a, b) => {
+    const levelDiff = (JLPT_ORDER[a.jlpt] || 99) - (JLPT_ORDER[b.jlpt] || 99);
+    if (levelDiff !== 0) return levelDiff;
+    const readingDiff = a.reading.localeCompare(b.reading, 'ja');
+    if (readingDiff !== 0) return readingDiff;
+    return a.word.localeCompare(b.word, 'ja');
+  });
+
+  const payload = { version, words };
+  const serialized = JSON.stringify(payload, null, 2) + '\n';
+  if (vocabFiles.length > 0 || !fs.existsSync(rootVocabPath) || fs.readFileSync(rootVocabPath, 'utf8') !== serialized) {
+    fs.writeFileSync(rootVocabPath, serialized, 'utf8');
+  }
+  return payload;
+}
+
+const vocabulary = buildVocabulary();
+
 const manifest = {
   version: Date.now(),
   generatedAt: new Date().toISOString(),
+  vocabularyVersion: vocabulary.version,
+  vocabularyCount: vocabulary.words.length,
   texts,
   books,
   gamebooks,
@@ -182,5 +343,5 @@ const manifest = {
 
 fs.writeFileSync(path.join(rootDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf8');
 console.log(
-  `[Manifest] Built manifest.json: ${texts.length} texts, ${books.length} books, ${gamebooks.length} gamebooks, ${rpgGamebooks.length} rpg-gamebooks.`
+  `[Manifest] Built manifest.json: ${texts.length} texts, ${books.length} books, ${gamebooks.length} gamebooks, ${rpgGamebooks.length} rpg-gamebooks, ${vocabulary.words.length} vocabulary words (v${vocabulary.version}).`
 );
