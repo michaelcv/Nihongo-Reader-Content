@@ -2036,8 +2036,8 @@
       "romaji": "bakari",
       "pos": "Particule",
       "jlpt": "N3",
-      "meaningFr": ["seulement", "ne faire que", "environ"],
-      "meaningEn": ["only", "nothing but", "about"]
+      "meaningFr": ["particule de restriction ou d'approximation (« seulement », « ne faire que », « environ »)"],
+      "meaningEn": ["restriction or approximation particle (only, nothing but, about)"]
     },
     {
       "word": "ほど",
@@ -2046,8 +2046,8 @@
       "romaji": "hodo",
       "pos": "Particule",
       "jlpt": "N3",
-      "meaningFr": ["environ", "à tel point que", "autant que"],
-      "meaningEn": ["extent", "about", "as much as"]
+      "meaningFr": ["particule de degré ou d'approximation (« environ », « à tel point que », « autant que »)"],
+      "meaningEn": ["degree or approximation particle (about, to the extent of, as much as)"]
     },
     {
       "word": "こそ",
@@ -2056,8 +2056,8 @@
       "romaji": "koso",
       "pos": "Particule",
       "jlpt": "N3",
-      "meaningFr": ["précisément", "justement (emphase)"],
-      "meaningEn": ["for sure", "precisely (emphasis)"]
+      "meaningFr": ["particule d'emphase forte (« précisément », « justement »)"],
+      "meaningEn": ["strong emphasis particle (precisely, for sure)"]
     }
   ]
 }

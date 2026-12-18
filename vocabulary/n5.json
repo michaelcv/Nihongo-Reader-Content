@@ -3612,7 +3612,7 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": ["particule de thème (sujet principal ou contraste)"],
-      "meaningEn": ["topic marker particle"]
+      "meaningEn": ["topic marker particle (main subject or contrast)"]
     },
     {
       "word": "が",
@@ -3621,8 +3621,8 @@
       "romaji": "ga",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["particule de sujet grammatical", "mais"],
-      "meaningEn": ["subject marker particle", "but"]
+      "meaningFr": ["particule de sujet grammatical (ou « mais »)"],
+      "meaningEn": ["subject marker particle (or \"but\")"]
     },
     {
       "word": "を",
@@ -3641,8 +3641,8 @@
       "romaji": "ni",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["à", "dans", "vers (destination, temps, lieu d'existence)"],
-      "meaningEn": ["at", "in", "to (destination, time, location)"]
+      "meaningFr": ["particule de lieu, destination ou temps (« à », « dans »)"],
+      "meaningEn": ["location, destination, or time particle (at, in, to)"]
     },
     {
       "word": "で",
@@ -3651,8 +3651,8 @@
       "romaji": "de",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["à (lieu d'action)", "avec", "en (moyen)"],
-      "meaningEn": ["at (place of action)", "by", "with"]
+      "meaningFr": ["particule de lieu d'action ou de moyen (« à », « en », « avec »)"],
+      "meaningEn": ["place of action or means particle (at, by, with)"]
     },
     {
       "word": "へ",
@@ -3661,8 +3661,8 @@
       "romaji": "e",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["vers (direction)"],
-      "meaningEn": ["toward", "to (direction)"]
+      "meaningFr": ["particule de direction (« vers », « en direction de »)"],
+      "meaningEn": ["direction particle (toward, to)"]
     },
     {
       "word": "と",
@@ -3671,8 +3671,8 @@
       "romaji": "to",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["avec", "et", "particule de citation"],
-      "meaningEn": ["with", "and", "quotation particle"]
+      "meaningFr": ["particule d'accompagnement, de liste ou de citation (« avec », « et »)"],
+      "meaningEn": ["accompaniment, listing, or quotation particle (with, and)"]
     },
     {
       "word": "も",
@@ -3681,8 +3681,8 @@
       "romaji": "mo",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["aussi", "également"],
-      "meaningEn": ["also", "too"]
+      "meaningFr": ["particule d'inclusion (« aussi », « également »)"],
+      "meaningEn": ["inclusive particle (also, too)"]
     },
     {
       "word": "の",
@@ -3691,8 +3691,8 @@
       "romaji": "no",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["de (possession, lien entre noms)"],
-      "meaningEn": ["possessive/linking particle"]
+      "meaningFr": ["particule de possession ou de lien entre noms (« de »)"],
+      "meaningEn": ["possessive or noun-linking particle (of, 's)"]
     },
     {
       "word": "から",
@@ -3701,8 +3701,8 @@
       "romaji": "kara",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["de", "depuis", "parce que"],
-      "meaningEn": ["from", "since", "because"]
+      "meaningFr": ["particule d'origine ou de cause (« de », « depuis », « parce que »)"],
+      "meaningEn": ["starting point or reason particle (from, since, because)"]
     },
     {
       "word": "まで",
@@ -3711,8 +3711,8 @@
       "romaji": "made",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["jusqu'à"],
-      "meaningEn": ["until", "up to"]
+      "meaningFr": ["particule de limite spatiale ou temporelle (« jusqu'à »)"],
+      "meaningEn": ["limit particle (until, up to)"]
     },
     {
       "word": "や",
@@ -3721,8 +3721,8 @@
       "romaji": "ya",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["et (liste non exhaustive)"],
-      "meaningEn": ["and (non-exhaustive)"]
+      "meaningFr": ["particule d'énumération non exhaustive (« et », « entre autres »)"],
+      "meaningEn": ["non-exhaustive listing particle (and, such as)"]
     },
     {
       "word": "か",
@@ -3731,8 +3731,8 @@
       "romaji": "ka",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["particule interrogative", "ou bien"],
-      "meaningEn": ["question marker", "or"]
+      "meaningFr": ["particule interrogative ou d'alternative (« est-ce que ? », « ou bien »)"],
+      "meaningEn": ["question marker or alternative particle (or)"]
     },
     {
       "word": "ね",
@@ -3741,8 +3741,8 @@
       "romaji": "ne",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["n'est-ce pas ?", "hein ? (confirmation)"],
-      "meaningEn": ["isn't it?, right?"]
+      "meaningFr": ["particule finale de confirmation (« n'est-ce pas ? », « hein ? »)"],
+      "meaningEn": ["sentence-ending confirmation particle (isn't it?, right?)"]
     },
     {
       "word": "よ",
@@ -3751,8 +3751,8 @@
       "romaji": "yo",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["tu sais (insistance, information nouvelle)"],
-      "meaningEn": ["sentence-ending emphasis particle"]
+      "meaningFr": ["particule finale d'insistance (« tu sais », information nouvelle)"],
+      "meaningEn": ["sentence-ending emphasis particle (you know)"]
     },
     {
       "word": "より",
@@ -3761,8 +3761,8 @@
       "romaji": "yori",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["que (comparatif)", "de la part de"],
-      "meaningEn": ["than", "from"]
+      "meaningFr": ["particule de comparaison ou d'origine (« que », « de la part de »)"],
+      "meaningEn": ["comparison or origin particle (than, from)"]
     },
     {
       "word": "そして",

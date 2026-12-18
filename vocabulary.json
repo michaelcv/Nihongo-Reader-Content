@@ -1583,12 +1583,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "particule interrogative",
-        "ou bien"
+        "particule interrogative ou d'alternative (« est-ce que ? », « ou bien »)"
       ],
       "meaningEn": [
-        "question marker",
-        "or"
+        "question marker or alternative particle (or)"
       ]
     },
     {
@@ -1599,12 +1597,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "particule de sujet grammatical",
-        "mais"
+        "particule de sujet grammatical (ou « mais »)"
       ],
       "meaningEn": [
-        "subject marker particle",
-        "but"
+        "subject marker particle (or \"but\")"
       ]
     },
     {
@@ -1895,14 +1891,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "de",
-        "depuis",
-        "parce que"
+        "particule d'origine ou de cause (« de », « depuis », « parce que »)"
       ],
       "meaningEn": [
-        "from",
-        "since",
-        "because"
+        "starting point or reason particle (from, since, because)"
       ]
     },
     {
@@ -3941,14 +3933,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "à (lieu d'action)",
-        "avec",
-        "en (moyen)"
+        "particule de lieu d'action ou de moyen (« à », « en », « avec »)"
       ],
       "meaningEn": [
-        "at (place of action)",
-        "by",
-        "with"
+        "place of action or means particle (at, by, with)"
       ]
     },
     {
@@ -4210,14 +4198,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "avec",
-        "et",
-        "particule de citation"
+        "particule d'accompagnement, de liste ou de citation (« avec », « et »)"
       ],
       "meaningEn": [
-        "with",
-        "and",
-        "quotation particle"
+        "accompaniment, listing, or quotation particle (with, and)"
       ]
     },
     {
@@ -4606,14 +4590,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "à",
-        "dans",
-        "vers (destination, temps, lieu d'existence)"
+        "particule de lieu, destination ou temps (« à », « dans »)"
       ],
       "meaningEn": [
-        "at",
-        "in",
-        "to (destination, time, location)"
+        "location, destination, or time particle (at, in, to)"
       ]
     },
     {
@@ -4693,11 +4673,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "n'est-ce pas ?",
-        "hein ? (confirmation)"
+        "particule finale de confirmation (« n'est-ce pas ? », « hein ? »)"
       ],
       "meaningEn": [
-        "isn't it?, right?"
+        "sentence-ending confirmation particle (isn't it?, right?)"
       ]
     },
     {
@@ -4746,10 +4725,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "de (possession, lien entre noms)"
+        "particule de possession ou de lien entre noms (« de »)"
       ],
       "meaningEn": [
-        "possessive/linking particle"
+        "possessive or noun-linking particle (of, 's)"
       ]
     },
     {
@@ -4815,7 +4794,7 @@
         "particule de thème (sujet principal ou contraste)"
       ],
       "meaningEn": [
-        "topic marker particle"
+        "topic marker particle (main subject or contrast)"
       ]
     },
     {
@@ -5351,11 +5330,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "vers (direction)"
+        "particule de direction (« vers », « en direction de »)"
       ],
       "meaningEn": [
-        "toward",
-        "to (direction)"
+        "direction particle (toward, to)"
       ]
     },
     {
@@ -5670,11 +5648,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "jusqu'à"
+        "particule de limite spatiale ou temporelle (« jusqu'à »)"
       ],
       "meaningEn": [
-        "until",
-        "up to"
+        "limit particle (until, up to)"
       ]
     },
     {
@@ -5928,12 +5905,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "aussi",
-        "également"
+        "particule d'inclusion (« aussi », « également »)"
       ],
       "meaningEn": [
-        "also",
-        "too"
+        "inclusive particle (also, too)"
       ]
     },
     {
@@ -6018,10 +5993,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "et (liste non exhaustive)"
+        "particule d'énumération non exhaustive (« et », « entre autres »)"
       ],
       "meaningEn": [
-        "and (non-exhaustive)"
+        "non-exhaustive listing particle (and, such as)"
       ]
     },
     {
@@ -6181,10 +6156,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "tu sais (insistance, information nouvelle)"
+        "particule finale d'insistance (« tu sais », information nouvelle)"
       ],
       "meaningEn": [
-        "sentence-ending emphasis particle"
+        "sentence-ending emphasis particle (you know)"
       ]
     },
     {
@@ -6229,12 +6204,10 @@
       "pos": "Particule",
       "jlpt": "N5",
       "meaningFr": [
-        "que (comparatif)",
-        "de la part de"
+        "particule de comparaison ou d'origine (« que », « de la part de »)"
       ],
       "meaningEn": [
-        "than",
-        "from"
+        "comparison or origin particle (than, from)"
       ]
     },
     {
@@ -11825,12 +11798,10 @@
       "pos": "Particule",
       "jlpt": "N3",
       "meaningFr": [
-        "précisément",
-        "justement (emphase)"
+        "particule d'emphase forte (« précisément », « justement »)"
       ],
       "meaningEn": [
-        "for sure",
-        "precisely (emphasis)"
+        "strong emphasis particle (precisely, for sure)"
       ]
     },
     {
@@ -13179,14 +13150,10 @@
       "pos": "Particule",
       "jlpt": "N3",
       "meaningFr": [
-        "seulement",
-        "ne faire que",
-        "environ"
+        "particule de restriction ou d'approximation (« seulement », « ne faire que », « environ »)"
       ],
       "meaningEn": [
-        "only",
-        "nothing but",
-        "about"
+        "restriction or approximation particle (only, nothing but, about)"
       ]
     },
     {
@@ -13596,14 +13563,10 @@
       "pos": "Particule",
       "jlpt": "N3",
       "meaningFr": [
-        "environ",
-        "à tel point que",
-        "autant que"
+        "particule de degré ou d'approximation (« environ », « à tel point que », « autant que »)"
       ],
       "meaningEn": [
-        "extent",
-        "about",
-        "as much as"
+        "degree or approximation particle (about, to the extent of, as much as)"
       ]
     },
     {
