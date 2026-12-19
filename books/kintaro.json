@@ -38,7 +38,7 @@
       "summaryFr": "Au cœur de la montagne vit Kintarō, un petit garçon plein d'énergie qui pousse les grands arbres avec aisance et joue avec joie.",
       "summaryEn": "Deep in the mountain lives Kintarō, an energetic little boy who easily pushes giant trees and plays joyfully every day.",
       "imageUrl": "images/kintaro_cover_1794954930844.jpg",
-      "text": "むかし、山の 中に、「きんたろう」と いう 男の子が いました。\nきんたろうは お母さんと ふたりで、山の 小さな いえに すんで いました。\n\nきんたろうは いつも あかい ふくを きて、とても げんきな 男の子です。\n毎日 外で たくさん あそびますから、からだも とても じょうぶです。\n\n大きい 木を かるく おしたり、山のみちを はやく はしったり します。\nとても つよいですが、きんたろうは みんなと 毎日 たのしく あそんで いました。",
+      "text": "むかし、{山|やま}の {中|なか}に、「きんたろう」と いう {男|おとこ}の{子|こ}が いました。\nきんたろうは お{母|かあ}さんと ふたりで、{山|やま}の {小|ちい}さな いえに すんで いました。\n\nきんたろうは いつも あかい ふくを きて、とても げんきな {男|おとこ}の{子|こ}です。\n{毎日|まいにち} {外|そと}で たくさん あそびますから、からだも とても じょうぶです。\n\n{大|おお}きい {木|き}を かるく おしたり、{山|やま}のみちを はやく はしったり します。\nとても つよいですが、きんたろうは みんなと {毎日|まいにち} たのしく あそんで いました。",
       "translationsFr": [
         "Il y a bien longtemps, dans la montagne, vivait un petit garçon nommé « Kintarō ».",
         "Kintarō habitait avec sa mère, tous les deux dans une petite maison de la montagne.",
@@ -69,7 +69,7 @@
       "summaryFr": "Kintarō retrouve chaque jour ses amis de la forêt — un grand ours, un chien adorable et de petits oiseaux — pour courir, nager et chanter.",
       "summaryEn": "Every day Kintarō meets his forest friends—a big bear, a cute dog, and little birds—to run, swim, and sing together.",
       "imageUrl": "images/kintaro_friends_1794954931913.jpg",
-      "text": "きんたろうには、山の ともだちが たくさん いました。\n大きなくまや、かわいい いぬや、小さな とりも みんな ともだちです。\n\n毎日 いえの 外で あうと、みんなで いっしょに あそびます。\n「きょうは 何を しましょうか。」\n「あちらの 川へ 行きましょう。そして、およぎましょう！」\n\nとりが 木の上で きれいな うたを うたいます。\nくまや いぬも、きんたろうと はしったり およいだり して、とても たのしいです。",
+      "text": "きんたろうには、{山|やま}の ともだちが たくさん いました。\n{大|おお}きなくまや、かわいい いぬや、{小|ちい}さな とりも みんな ともだちです。\n\n{毎日|まいにち} いえの {外|そと}で あうと、みんなで いっしょに あそびます。\n「きょうは {何|なに}を しましょうか。」\n「あちらの {川|かわ}へ {行|い}きましょう。そして、およぎましょう！」\n\nとりが {木|き}の{上|うえ}で きれいな うたを うたいます。\nくまや いぬも、きんたろうと はしったり およいだり して、とても たのしいです。",
       "translationsFr": [
         "Kintarō avait de nombreux amis dans la montagne.",
         "Un grand ours, un gentil chien et de petits oiseaux étaient tous ses amis.",
@@ -102,7 +102,7 @@
       "summaryFr": "Après une forte pluie qui a emporté le pont, Kintarō pousse un tronc épais par-dessus la rivière pour aider ses amis à traverser.",
       "summaryEn": "After heavy rain washes away the bridge, Kintarō pushes a heavy tree trunk across the river so his friends can cross safely.",
       "imageUrl": "images/kintaro_bridge_1794954932625.jpg",
-      "text": "ある日、みんなで 川の そばを あるいて いました。\nしかし、きのうの つよい 雨で、川の はしが ありませんでした。\n川の水も はやくて、とても あぶないです。いぬも とりも たいへん こまって いました。\n\n「だいじょうぶですよ。わたしが はしを つくります。」\nきんたろうは 川の そばの おもくて ふとい 木を 見ました。\n\nそして、つよい てで、その 大きな 木を おしました。\n木が 川の 上に のって、りっぱな はしに なりました。\nみんな あたらしい 木のはしを わたって、あちらへ 行きました。",
+      "text": "ある{日|ひ}、みんなで {川|かわ}の そばを あるいて いました。\nしかし、きのうの つよい {雨|あめ}で、{川|かわ}の はしが ありませんでした。\n{川|かわ}の{水|みず}も はやくて、とても あぶないです。いぬも とりも たいへん こまって いました。\n\n「だいじょうぶですよ。わたしが はしを つくります。」\nきんたろうは {川|かわ}の そばの おもくて ふとい {木|き}を {見|み}ました。\n\nそして、つよい てで、その {大|おお}きな {木|き}を おしました。\n{木|き}が {川|かわ}の {上|うえ}に のって、りっぱな はしに なりました。\nみんな あたらしい {木|き}のはしを わたって、あちらへ {行|い}きました。",
       "translationsFr": [
         "Un jour, ils marchaient tous ensemble le long de la rivière.",
         "Cependant, à cause de la forte pluie de la veille, il n'y avait plus de pont.",
@@ -137,7 +137,7 @@
       "summaryFr": "Un voyageur venu de la grande ville, Yorimitsu, observe la force de Kintarō près du pont et l'invite à le suivre.",
       "summaryEn": "A traveler from the big town named Yorimitsu witnesses Kintarō's strength by the bridge and invites him to come along.",
       "imageUrl": "images/kintaro_traveler_1794954933832.jpg",
-      "text": "その 時、川の ちかくを あるいて いた 男の人が いました。\n名前は「よりみつ」と いいます。大きな まちから 来た りっぱな 人です。\n男の人は、きんたろうが ふとい 木で はしを つくるのを 見ました。\n\n「とても つよい 男の子ですね！あなたの 名前は 何ですか。」\n「わたしの 名前は きんたろうです。」\n\n男の人は きんたろうと いっしょに、いろいろ 話しました。\n「おもしろい はなしですね。いっしょに 大きな まちへ 行きませんか。」",
+      "text": "その {時|とき}、{川|かわ}の ちかくを あるいて いた {男|おとこ}の{人|ひと}が いました。\n{名前|なまえ}は「よりみつ」と いいます。{大|おお}きな まちから {来|き}た りっぱな {人|ひと}です。\n{男|おとこ}の{人|ひと}は、きんたろうが ふとい {木|き}で はしを つくるのを {見|み}ました。\n\n「とても つよい {男|おとこ}の{子|こ}ですね！あなたの {名前|なまえ}は {何|なん}ですか。」\n「わたしの {名前|なまえ}は きんたろうです。」\n\n{男|おとこ}の{人|ひと}は きんたろうと いっしょに、いろいろ {話|はな}しました。\n「おもしろい はなしですね。いっしょに {大|おお}きな まちへ {行|い}きませんか。」",
       "translationsFr": [
         "À ce moment-là, un homme marchait près de la rivière.",
         "Il s'appelait « Yorimitsu ». C'était un homme distingué venu d'une grande ville.",
@@ -170,7 +170,7 @@
       "summaryFr": "Avec la bénédiction de sa mère, Kintarō dit au revoir à ses amis de la montagne et part vers la grande ville.",
       "summaryEn": "With his mother's blessing, Kintarō bids farewell to his mountain friends and sets off for the big town.",
       "imageUrl": "images/kintaro_departure_1794954933837.jpg",
-      "text": "きんたろうは いえへ かえりました。そして、お母さんに 話しました。\n「お母さん、あの 男の人と いっしょに まちへ 行きます。まちで もっと りっぱな 人に なりたいです。」\n\nお母さんは すこし こまりましたが、あかるく いいました。\n「そうですか。あなたは もう とても りっぱですね。まちでも げんきで いて ください。」\n\nつぎの 日の 午前、きんたろうは お母さんと ともだちに「さようなら」と いいました。\nみんなに てを あげて、きんたろうの あたらしい 毎日が はじまりました。",
+      "text": "きんたろうは いえへ かえりました。そして、お{母|かあ}さんに {話|はな}しました。\n「お{母|かあ}さん、あの {男|おとこ}の{人|ひと}と いっしょに まちへ {行|い}きます。まちで もっと りっぱな {人|ひと}に なりたいです。」\n\nお{母|かあ}さんは すこし こまりましたが、あかるく いいました。\n「そうですか。あなたは もう とても りっぱですね。まちでも げんきで いて ください。」\n\nつぎの {日|ひ}の {午前|ごぜん}、きんたろうは お{母|かあ}さんと ともだちに「さようなら」と いいました。\nみんなに てを あげて、きんたろうの あたらしい {毎日|まいにち}が はじまりました。",
       "translationsFr": [
         "Kintarō rentra à la maison et parla à sa mère :",
         "« Maman, je vais partir en ville avec cet homme. Là-bas, je veux devenir une personne encore plus accomplie. »",

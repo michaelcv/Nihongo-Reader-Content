@@ -35,7 +35,7 @@
       "titleFr": "Chapitre 1 : Le Torii au crépuscule",
       "titleEn": "Chapter 1: The Torii Gate at Twilight",
       "imageUrl": "images/gamebook_shrine_cover_1793565592568.jpg",
-      "text": "夕方、あなたは しずかな 古い もりの 中で 道が わからなく なりました。\nつめたい 風が ふいて、木の えだが ゆれて います。\n\n上を 見ると、あかい とりいが しずかに たって います。\nとりいの まわりには、あおい 小さな ひかりが たくさん とんで います。\n\nその 先には いしの 道が つづいて、小さな 木の じんじゃが 見えます。\nでも、右の 方には、古い いしの じぞうが ならぶ ほそい 道も あります。\nどちらへ すすみますか？",
+      "text": "{夕方|ゆうがた}、あなたは しずかな {古|ふる}い もりの {中|なか}で {道|みち}が わからなく なりました。\nつめたい {風|かぜ}が ふいて、{木|き}の えだが ゆれて います。\n\n{上|うえ}を {見|み}ると、あかい とりいが しずかに たって います。\nとりいの まわりには、あおい {小|ちい}さな ひかりが たくさん とんで います。\n\nその {先|さき}には いしの {道|みち}が つづいて、{小|ちい}さな {木|き}の じんじゃが {見|み}えます。\nでも、{右|みぎ}の {方|ほう}には、{古|ふる}い いしの じぞうが ならぶ ほそい {道|みち}も あります。\nどちらへ すすみますか？",
       "choices": [
         {
           "id": "c1",
@@ -88,7 +88,7 @@
       "titleFr": "Chapitre 2 : Le sentier de la forêt et le renard",
       "titleEn": "Chapter 2: The Forest Path and the Fox",
       "imageUrl": "images/gamebook_forest_path_1793565607371.jpg",
-      "text": "いしの かいだんを のぼると、たくさんの じぞうが やさしく あなたを 見て います。\nもりの 中から、すずの きれいな 音が きこえて きました。\n\n前の 広い ところには あかるい 火が ついて いて、白い きつねが しずかに すわって います。\nきつねの 目は とても きれいで、あなたを よく 見て います。\n\nきつねの 足の そばには、古い 本と ひかる まがたまが おいて あります。",
+      "text": "いしの かいだんを のぼると、たくさんの じぞうが やさしく あなたを {見|み}て います。\nもりの {中|なか}から、すずの きれいな {音|おと}が きこえて きました。\n\n{前|まえ}の {広|ひろ}い ところには あかるい {火|ひ}が ついて いて、{白|しろ}い きつねが しずかに すわって います。\nきつねの {目|め}は とても きれいで、あなたを よく {見|み}て います。\n\nきつねの {足|あし}の そばには、{古|ふる}い {本|ほん}と ひかる まがたまが おいて あります。",
       "choices": [
         {
           "id": "c3",
@@ -137,7 +137,7 @@
       "titleFr": "Chapitre 3 : Le renard blanc et la précieuse magatama",
       "titleEn": "Chapter 3: The White Fox and the Precious Magatama",
       "imageUrl": "images/gamebook_fox_spirit_1793565607826.jpg",
-      "text": "あなたが ていねいに「こんばんは」と あいさつを すると、白い きつねは やさしく こたえました。\n\n「ていねいな とても いい 人ですね。\nこの 先の じんじゃには、むかしから 大切な かたなが おいて あります。\nわるい 心の 人には きけんですが、きれいな 心の 人には かならず 力を かしますよ。」\n\nきつねは あしで みどりの まがたまを あなたの そばへ だしました。\nまがたまに さわると、あたたかい 力が 体に いっぱいに なりました。",
+      "text": "あなたが ていねいに「こんばんは」と あいさつを すると、{白|しろ}い きつねは やさしく こたえました。\n\n「ていねいな とても いい {人|ひと}ですね。\nこの {先|さき}の じんじゃには、むかしから {大切|たいせつ}な かたなが おいて あります。\nわるい {心|こころ}の {人|ひと}には きけんですが、きれいな {心|こころ}の {人|ひと}には かならず {力|ちから}を かしますよ。」\n\nきつねは あしで みどりの まがたまを あなたの そばへ だしました。\nまがたまに さわると、あたたかい {力|ちから}が {体|からだ}に いっぱいに なりました。",
       "choices": [
         {
           "id": "c5",
@@ -178,7 +178,7 @@
       "titleFr": "Chapitre 4 : Les marches du sanctuaire et le coffre",
       "titleEn": "Chapter 4: The Shrine Steps and Offering Box",
       "imageUrl": "images/gamebook_shrine_cover_1793565592568.jpg",
-      "text": "道を すすむと、大きな じんじゃの かいだんの 前に つきました。\nかいだんの 上には、お金を 入れる はこと、古い 木の とが あります。\n\nまわりの 空気は とても しずかで、特別な 気持ちに なります。\nとの あいだからは、きいろい ひかりが すこし 見えます。\n\nあなたは じんじゃの ただしい しかたを 思いだして、どうしますか？",
+      "text": "{道|みち}を すすむと、{大|おお}きな じんじゃの かいだんの {前|まえ}に つきました。\nかいだんの {上|うえ}には、お{金|かね}を {入|い}れる はこと、{古|ふる}い {木|き}の とが あります。\n\nまわりの {空気|くうき}は とても しずかで、{特別|とくべつ}な {気持|きも}ちに なります。\nとの あいだからは、きいろい ひかりが すこし {見|み}えます。\n\nあなたは じんじゃの ただしい しかたを {思|おも}いだして、どうしますか？",
       "choices": [
         {
           "id": "c6",
@@ -234,7 +234,7 @@
       "endingBadgeEn": "Perfect Victory · Guardian of Spirits (やさしい 心の 人)",
       "endingSummaryFr": "Félicitations ! Grâce à votre respect des traditions et à l'aide du renard blanc, le sabre sacré vous reconnaît et vous protège.",
       "endingSummaryEn": "Congratulations! By honoring traditions and earning the white fox's help, the sacred blade embraces and protects you.",
-      "text": "じんじゃの とを あけると、そこは とても 広い きれいな へやでした。\nまんなかの いしの 上には、うつくしく ひかる かたなが おいて あります。\n\nあなたが まがたまを もって しずかに あるくと、かたなから きれいな ひかりが 出ました。\nもりの くらい くもは なくなり、あかるい 月の ひかりが 空から 入って きます。\n\n「やさしい 心の 人よ、あなたに よい ことと 安心を あげよう。」\n風の 中で、やさしい こえが きこえました。\nあなたは もりを 出て、大事な 力と 元気を もらいました。",
+      "text": "じんじゃの とを あけると、そこは とても {広|ひろ}い きれいな へやでした。\nまんなかの いしの {上|うえ}には、うつくしく ひかる かたなが おいて あります。\n\nあなたが まがたまを もって しずかに あるくと、かたなから きれいな ひかりが {出|で}ました。\nもりの くらい くもは なくなり、あかるい {月|つき}の ひかりが {空|そら}から {入|はい}って きます。\n\n「やさしい {心|こころ}の {人|ひと}よ、あなたに よい ことと {安心|あんしん}を あげよう。」\n{風|かぜ}の {中|なか}で、やさしい こえが きこえました。\nあなたは もりを {出|で}て、{大事|だいじ}な {力|ちから}と {元気|げんき}を もらいました。",
       "choices": [],
       "translationsFr": [
         "En ouvrant la porte du sanctuaire, vous découvrez une très vaste et belle pièce.",
@@ -273,7 +273,7 @@
       "endingBadgeEn": "Happy Ending · Inner Peace (心の 安心)",
       "endingSummaryFr": "En observant le rituel avec humilité, le sanctuaire vous accueille en paix et la forêt vous guide vers votre chemin de retour.",
       "endingSummaryEn": "By praying with humility and proper manners, the shrine grants you peace of mind and guides you safely home.",
-      "text": "あなたが はこに お金を 入れて、ていねいに いのると、じんじゃの すずが きれいな 音を だしました。\nとが しずかに ひらいて、あたたかい ひかりが あなたを つつみます。\n\nなかの いしの 上には 大切な かたなが あって、あなたの 心から しんぱいが きえて 行きました。\nかたなには さわらないで、ていねいに「ありがとう」と いいました。\n\nじんじゃを 出ると、もりの 木の あいだに まちの 火が 見えて、道に こまらず いえへ かえる ことが できました。",
+      "text": "あなたが はこに お{金|かね}を {入|い}れて、ていねいに いのると、じんじゃの すずが きれいな {音|おと}を だしました。\nとが しずかに ひらいて、あたたかい ひかりが あなたを つつみます。\n\nなかの いしの {上|うえ}には {大切|たいせつ}な かたなが あって、あなたの {心|こころ}から しんぱいが きえて {行|い}きました。\nかたなには さわらないで、ていねいに「ありがとう」と いいました。\n\nじんじゃを {出|で}ると、もりの {木|き}の あいだに まちの {火|ひ}が {見|み}えて、{道|みち}に こまらず いえへ かえる ことが できました。",
       "choices": [],
       "translationsFr": [
         "Lorsque vous mettez une pièce dans le coffre et priez poliment, la cloche du sanctuaire produit un joli son.",
@@ -308,7 +308,7 @@
       "endingBadgeEn": "Difficult Lesson · Important Teaching (大切な こと)",
       "endingSummaryFr": "En pénétrant dans le lieu saint sans le moindre respect ni prière, un vent violent vous repousse hors du sanctuaire.",
       "endingSummaryEn": "Entering the holy sanctum carelessly without prayer stirs up a harsh wind that pushes you outside the shrine.",
-      "text": "あなたが いのらないで とを つよく あけた 時、なかから つめたい つよい 風が ふいて きました！\n火が ぜんぶ きえて、じんじゃが 大きく ゆれます。\n\n「ていねいに しない 人は、ここは 大切な ところです。」\nきびしい こえと いっしょに、あなたは 見えない 力で とりいの 外まで おされました。\n\n気が つくと、あなたは もりの 入口の 道に たおれて いました。けがは ありませんでしたが、この くにの 古い 大切な ことを よく おぼえました。",
+      "text": "あなたが いのらないで とを つよく あけた {時|とき}、なかから つめたい つよい {風|かぜ}が ふいて きました！\n{火|ひ}が ぜんぶ きえて、じんじゃが {大|おお}きく ゆれます。\n\n「ていねいに しない {人|ひと}は、ここは {大切|たいせつ}な ところです。」\nきびしい こえと いっしょに、あなたは {見|み}えない {力|ちから}で とりいの {外|そと}まで おされました。\n\n{気|き}が つくと、あなたは もりの {入口|いりぐち}の {道|みち}に たおれて いました。けがは ありませんでしたが、この くにの {古|ふる}い {大切|たいせつ}な ことを よく おぼえました。",
       "choices": [],
       "translationsFr": [
         "Au moment où vous ouvrez brusquement la porte sans prier, un vent froid et violent souffle de l'intérieur !",

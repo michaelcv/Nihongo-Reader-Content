@@ -38,7 +38,7 @@
       "summaryFr": "Par une soirée d'hiver enneigée à Sapporo, la voyageuse se réchauffe devant un grand bol fumant de ramen au miso garni de maïs doux et de beurre fondant.",
       "summaryEn": "On a snowy winter evening in Sapporo, the traveler warms up with a steaming bowl of rich miso ramen topped with sweet corn and melting butter.",
       "imageUrl": "images/gourmet_hokkaido_ramen.jpg",
-      "text": "冬 の 夜、私 は 北海道 の 札幌 に つきました。\n外 では 白い ゆき が しずか に ふって いて、とても さむい です。\n\nあたたかい ごはん を 食べる ため に、小さな ラーメン の 店 に 入りました。\n木 の テーブル の 前 に すわる と、いい におい が して きました。\n\nテーブル の 上 に、大きな みそ の ラーメン が 来ました。\n上 には やわらかい 肉 と、あまい きいろい コーン、それ に バター も はいって います。\n\nあたたかい みそ の 味 と バター が いっしょに なって、体 が ぽかぽか に なりました。\nさむい ゆき の 日 に 食べる ラーメン は、わすれられない とても いい 味 でした。",
+      "text": "{冬|ふゆ} の {夜|よる}、{私|わたし} は {北海道|ほっかいどう} の {札幌|さっぽろ} に つきました。\n{外|そと} では {白|しろ}い ゆき が しずか に ふって いて、とても さむい です。\n\nあたたかい ごはん を {食|た}べる ため に、{小|ちい}さな ラーメン の {店|みせ} に {入|はい}りました。\n{木|き} の テーブル の {前|まえ} に すわる と、いい におい が して きました。\n\nテーブル の {上|うえ} に、{大|おお}きな みそ の ラーメン が {来|き}ました。\n{上|うえ} には やわらかい {肉|にく} と、あまい きいろい コーン、それ に バター も はいって います。\n\nあたたかい みそ の {味|あじ} と バター が いっしょに なって、{体|からだ} が ぽかぽか に なりました。\nさむい ゆき の {日|ひ} に {食|た}べる ラーメン は、わすれられない とても いい {味|あじ} でした。",
       "translationsFr": [
         "Par une nuit d'hiver, je suis arrivée à Sapporo, sur l'île d'Hokkaidō.",
         "Dehors, la neige blanche tombe silencieusement et il fait très froid.",
@@ -75,7 +75,7 @@
       "summaryFr": "Tôt le matin sous le soleil de Tokyo, elle prend place au comptoir en bois d'un maître sushi pour déguster nigiris de poisson frais et thé vert chaud.",
       "summaryEn": "Early on a sunny Tokyo morning, she sits at a wooden sushi counter to savor fresh fish nigiri and hot green tea.",
       "imageUrl": "images/gourmet_tokyo_sushi.jpg",
-      "text": "つぎ の 朝、私 は 東京 の はやい 町 を 歩きました。\n明るい 朝 の 日 が、きれい な すし の 店 に 入って きます。\n\n店 の 人 は、朝 とった ばかり の 新しい 魚 を じょうず に 切って います。\n私 の 前 の 木 の 上 に、あかい 魚 の すし が きれい に ならびました。\n\nあたたかい お茶 を 飲んで から、すし を 一つ 食べました。\nとても 新しくて やわらかく、くち の 中で とても おいしい 味 が しました。\n\n東京 の 朝 に 食べた すし は、とても ていねい で すばらしい 料理 でした。",
+      "text": "つぎ の {朝|あさ}、{私|わたし} は {東京|とうきょう} の はやい {町|まち} を {歩|ある}きました。\n{明|あか}るい {朝|あさ} の {日|ひ} が、きれい な すし の {店|みせ} に {入|はい}って きます。\n\n{店|みせ} の {人|ひと} は、{朝|あさ} とった ばかり の {新|あたら}しい {魚|さかな} を じょうず に {切|き}って います。\n{私|わたし} の {前|まえ} の {木|き} の {上|うえ} に、あかい {魚|さかな} の すし が きれい に ならびました。\n\nあたたかい お{茶|ちゃ} を {飲|の}んで から、すし を {一|ひと}つ {食|た}べました。\nとても {新|あたら}しくて やわらかく、くち の {中|なか}で とても おいしい {味|あじ} が しました。\n\n{東京|とうきょう} の {朝|あさ} に {食|た}べた すし は、とても ていねい で すばらしい {料理|りょうり} でした。",
       "translationsFr": [
         "Le matin suivant, j'ai marché dans les rues matinales de Tokyo.",
         "La lumière claire du matin pénètre dans un joli restaurant de sushis.",
@@ -110,7 +110,7 @@
       "summaryFr": "L'après-midi à Kyoto, face à un jardin paisible de verdure, elle savoure un bol de thé vert accompagné d'une délicate pâtisserie en fleur de cerisier.",
       "summaryEn": "On a quiet afternoon in Kyoto facing a peaceful green garden, she enjoys a bowl of green tea alongside a delicate flower-shaped sweet.",
       "imageUrl": "images/gourmet_kyoto_matcha.jpg",
-      "text": "午後 に は、古い 建物 が たくさん ある 京都 へ 来ました。\nたくさん 歩いて すこし つかれた ので、しずか な 茶屋 に 入りました。\n\n木 の 上 に すわる と、まえ に みどり の きれいな こうえん の ような ところ が 見えます。\n風 が ふく と、みどり の 木 が やさしく ゆれて、とても いい 気持ち です。\n\n店 の 人 が、黒くて まるい カップ に 入った みどり の お茶 を もって 来ました。\nとなり には、うすい あかい 花 の かたち を した かわいい おかし も あります。\n\nお茶 は すこし にがい です が、あまい おかし と いっしょに 食べる と、ちょうど よく なります。\n京都 の しずか な 時間 は、とても たのしかった です。",
+      "text": "{午後|ごご} に は、{古|ふる}い {建物|たてもの} が たくさん ある {京都|きょうと} へ {来|き}ました。\nたくさん {歩|ある}いて すこし つかれた ので、しずか な {茶屋|ちゃや} に {入|はい}りました。\n\n{木|き} の {上|うえ} に すわる と、まえ に みどり の きれいな こうえん の ような ところ が {見|み}えます。\n{風|かぜ} が ふく と、みどり の {木|き} が やさしく ゆれて、とても いい {気持|きも}ち です。\n\n{店|みせ} の {人|ひと} が、{黒|くろ}くて まるい カップ に {入|はい}った みどり の お{茶|ちゃ} を もって {来|き}ました。\nとなり には、うすい あかい {花|はな} の かたち を した かわいい おかし も あります。\n\nお{茶|ちゃ} は すこし にがい です が、あまい おかし と いっしょに {食|た}べる と、ちょうど よく なります。\n{京都|きょうと} の しずか な {時間|じかん} は、とても たのしかった です。",
       "translationsFr": [
         "L'après-midi, je suis arrivée à Kyoto, où se trouvent tant d'édifices anciens.",
         "Comme j'avais beaucoup marché et que j'étais un peu fatiguée, je suis entrée dans un salon de thé tranquille.",
@@ -147,7 +147,7 @@
       "summaryFr": "À la tombée du jour à Osaka, sous les lanternes chaleureuses d'une rue gourmande, elle déguste des takoyaki dorés et croustillants servis brûlants.",
       "summaryEn": "At twilight in Osaka under glowing food-stall lanterns, she savors piping-hot golden takoyaki along a bustling street.",
       "imageUrl": "images/gourmet_osaka_takoyaki.jpg",
-      "text": "夕方、私 は にぎやか な 大阪 の 町 へ やって 来ました。\n道 の そば には あたたかい 色 の 電気 が ついて、たくさん の 人 が 楽しく 話して います。\n\n元気 な 店 の 人 が、「いらっしゃいませ！」と 言いました。\nまるい たこやき が、店 の まえ で たくさん やかれて いきます。\n\n小さな 木 の 上 に ならんだ たこやき は、外 が かるくて、中 が やわらかくて とても あつい です。\nあまい しょうゆ の 味 が よく あって、私 は わらって「おいしい！」と 言いました。\n\nみんな の 楽しい お話 が 聞こえる 大阪 の 夜 は、食べ物 も 人 も とても 元気 が ありました。",
+      "text": "{夕方|ゆうがた}、{私|わたし} は にぎやか な {大阪|おおさか} の {町|まち} へ やって {来|き}ました。\n{道|みち} の そば には あたたかい {色|いろ} の {電気|でんき} が ついて、たくさん の {人|ひと} が {楽|たの}しく {話|はな}して います。\n\n{元気|げんき} な {店|みせ} の {人|ひと} が、「いらっしゃいませ！」と {言|い}いました。\nまるい たこやき が、{店|みせ} の まえ で たくさん やかれて いきます。\n\n{小|ちい}さな {木|き} の {上|うえ} に ならんだ たこやき は、{外|そと} が かるくて、{中|なか} が やわらかくて とても あつい です。\nあまい しょうゆ の {味|あじ} が よく あって、{私|わたし} は わらって「おいしい！」と {言|い}いました。\n\nみんな の {楽|たの}しい お{話|はなし} が {聞|き}こえる {大阪|おおさか} の {夜|よる} は、{食|た}べ{物|もの} も {人|ひと} も とても {元気|げんき} が ありました。",
       "translationsFr": [
         "En fin d'après-midi, je suis arrivée dans la ville animée d'Osaka.",
         "Au bord de la rue brillent des lanternes aux couleurs chaudes, et beaucoup de gens discutent joyeusement.",
@@ -182,7 +182,7 @@
       "summaryFr": "Dans une petite échoppe chaleureuse d'Hiroshima, elle regarde le cuisinier superposer chou, nouilles et sauce sur la plaque brûlante.",
       "summaryEn": "In a cozy Hiroshima shop, she watches the cook layer cabbage, noodles, and savory sauce right on the sizzling hot griddle.",
       "imageUrl": "images/gourmet_hiroshima_okonomiyaki.jpg",
-      "text": "つぎ の 日 は、広島 に ある 小さな お好み焼き の 店 に 行きました。\n大きな あつい テーブル の 前 に すわる と、もう おなか が すいて きました。\n\n店 の 人 は、たくさん の キャベツ と 肉 と そば を いっしょに やきます。\nいい 音 が して、店 の 中 は とても いい におい に なります。\n\nつぎ に あまい しょうゆ と みどり の 食べ物 を うえ に おくと、おいしそう な 料理 が できます。\nつめたい お茶 を 飲みながら、あたたかい お好み焼き を 小さく 切って 食べました。\n\nキャベツ の あまい 味 と そば の 味 が よく あって、おなか も 心 も いっぱい に なりました。",
+      "text": "つぎ の {日|ひ} は、{広島|ひろしま} に ある {小|ちい}さな お{好|この}み{焼|や}き の {店|みせ} に {行|い}きました。\n{大|おお}きな あつい テーブル の {前|まえ} に すわる と、もう おなか が すいて きました。\n\n{店|みせ} の {人|ひと} は、たくさん の キャベツ と {肉|にく} と そば を いっしょに やきます。\nいい {音|おと} が して、{店|みせ} の {中|なか} は とても いい におい に なります。\n\nつぎ に あまい しょうゆ と みどり の {食|た}べ{物|もの} を うえ に おくと、おいしそう な {料理|りょうり} が できます。\nつめたい お{茶|ちゃ} を {飲|の}みながら、あたたかい お{好|この}み{焼|や}き を {小|ちい}さく {切|き}って {食|た}べました。\n\nキャベツ の あまい {味|あじ} と そば の {味|あじ} が よく あって、おなか も {心|こころ} も いっぱい に なりました。",
       "translationsFr": [
         "Le jour suivant, je suis allée dans un petit restaurant d'okonomiyaki à Hiroshima.",
         "À peine assise devant la grande plaque brûlante, j'ai senti la faim arriver.",
@@ -217,7 +217,7 @@
       "summaryFr": "Pour la dernière étape sous le soleil d'Okinawa face à la mer éclatante, elle savoure un bol d'Okinawa soba garni de porc fondant et range son carnet.",
       "summaryEn": "For the final stop under Okinawa's bright sun overlooking the sparkling sea, she enjoys a bowl of Okinawa soba with tender pork and packs away her notebook.",
       "imageUrl": "images/gourmet_okinawa_soba.jpg",
-      "text": "つぎ に、あたたかい 南 の 沖縄 へ 来ました。\nさむい 北海道 と ちがって、空 も 海 も とても 青く、あかい 花 が きれいに さいて います。\n\n海 が よく 見える あかい やね の 店 で、沖縄 の そば を たのみました。\nふとい そば と、やわらかく 作った ぶた の 肉 が、あたたかい だし の 中 に 入って います。\n\nだし の 味 は とても やさしくて、海 の 風 と いっしょに 体 が 元気 に なりました。\n\n北 から 南 まで、日本 には その 町 だけ の おいしい 食べ物 が たくさん あります。\n私 は ノート を かばん に いれて、「また つぎ の 旅行 も おいしい 食べ物 を 食べよう！」 と 思いました。",
+      "text": "つぎ に、あたたかい {南|みなみ} の {沖縄|おきなわ} へ {来|き}ました。\nさむい {北海道|ほっかいどう} と ちがって、{空|そら} も {海|うみ} も とても {青|あお}く、あかい {花|はな} が きれいに さいて います。\n\n{海|うみ} が よく {見|み}える あかい やね の {店|みせ} で、{沖縄|おきなわ} の そば を たのみました。\nふとい そば と、やわらかく {作|つく}った ぶた の {肉|にく} が、あたたかい だし の {中|なか} に {入|はい}って います。\n\nだし の {味|あじ} は とても やさしくて、{海|うみ} の {風|かぜ} と いっしょに {体|からだ} が {元気|げんき} に なりました。\n\n{北|きた} から {南|みなみ} まで、{日本|にほん} には その {町|まち} だけ の おいしい {食|た}べ{物|もの} が たくさん あります。\n{私|わたし} は ノート を かばん に いれて、「また つぎ の {旅行|りょこう} も おいしい {食|た}べ{物|もの} を {食|た}べよう！」 と {思|おも}いました。",
       "translationsFr": [
         "Ensuite, je suis arrivée dans le sud chaleureux, à Okinawa.",
         "Contrairement au froid d'Hokkaidō, le ciel comme la mer y sont d'un bleu éclatant, et des fleurs rouges s'y épanouissent.",

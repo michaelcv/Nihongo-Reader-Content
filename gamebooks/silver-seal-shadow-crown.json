@@ -37,7 +37,7 @@
       "titleFr": "Scène 1 : Le Sceau d'Argent brisé",
       "titleEn": "Scene 1: The Broken Silver Seal",
       "imageUrl": "images/silver_seal_citadel.jpg",
-      "text": "暗い 夜明け 前、あなた は アリア 王国 の 古い 神社 に よばれ ました。\n石 の テーブル の 上 には、国 を 守る「銀 の しるし」が おいて あります。\n\n昔、この しるし は 三つ に わかれ、一つ は 王 の 町 に、あとの 二つ は 北 の 木々 と 南 の 山 に 守られて きました。\nしかし 今夜、王 の 町 の 銀 が だれか に ぬすまれ、まど から 黒い きり が 流れこんで います。\n\nロラン リーダー は、あなた に 王 の ゆびわ を わたして 言いました。\n「赤い 月 が のぼる まえ に、のこりの 二つ の 銀 を 集め、犯人 を 止めて くれ！ まず 近く の 宿 で、友だち に 会う と いい。」",
+      "text": "{暗|くら}い {夜明|よあ}け {前|まえ}、あなた は アリア {王国|おうこく} の {古|ふる}い {神社|じんじゃ} に よばれ ました。\n{石|いし} の テーブル の {上|うえ} には、{国|くに} を {守|まも}る「{銀|ぎん} の しるし」が おいて あります。\n\n{昔|むかし}、この しるし は {三|みっ}つ に わかれ、{一|ひと}つ は {王|おう} の {町|まち} に、あとの {二|ふた}つ は {北|きた} の {木々|きぎ} と {南|みなみ} の {山|やま} に {守|まも}られて きました。\nしかし {今夜|こんや}、{王|おう} の {町|まち} の {銀|ぎん} が だれか に ぬすまれ、まど から {黒|くろ}い きり が {流|なが}れこんで います。\n\nロラン リーダー は、あなた に {王|おう} の ゆびわ を わたして {言|い}いました。\n「{赤|あか}い {月|つき} が のぼる まえ に、のこりの {二|ふた}つ の {銀|ぎん} を {集|あつ}め、{犯人|はんにん} を {止|と}めて くれ！ まず {近|ちか}く の {宿|やど} で、{友|とも}だち に {会|あ}う と いい。」",
       "translationsFr": [
         "Avant l'aube encore sombre, vous êtes convoqué(e) dans l'ancien sanctuaire du royaume d'Aria.",
         "Sur l'autel de pierre repose le « Sceau d'Argent », la relique qui protège tout le pays.",
@@ -85,7 +85,7 @@
       "titleJa": "二：王 の 町 の もん",
       "titleFr": "Scène 2 : Les portes de la capitale",
       "titleEn": "Scene 2: Gates of the Capital",
-      "text": "つめたい 風 の 中、王 の 町 の 大きな もん へ 歩いて 行きました。\n心配そう な 町 の 人々 が、ひくい 声 で 話して います。\n\n「昨夜、黒い マント の 男 が 馬 で 南 の くろたに へ 走って 行った そう だ。」\n「ちかく の『金 の ほし』の 宿 には、古い 本 を 読む リラ と、山 から にげて 来た レオン が あなた を 待って いる らしい よ。」\n\nあなた は もん の 前 で とまり、はやく 宿 へ 向かう こと に し ました。",
+      "text": "つめたい {風|かぜ} の {中|なか}、{王|おう} の {町|まち} の {大|おお}きな もん へ {歩|ある}いて {行|い}きました。\n{心配|しんぱい}そう な {町|まち} の {人々|ひとびと} が、ひくい {声|こえ} で {話|はな}して います。\n\n「{昨夜|さくや}、{黒|くろ}い マント の {男|おとこ} が {馬|うま} で {南|みなみ} の くろたに へ {走|はし}って {行|い}った そう だ。」\n「ちかく の『{金|きん} の ほし』の {宿|やど} には、{古|ふる}い {本|ほん} を {読|よ}む リラ と、{山|やま} から にげて {来|き}た レオン が あなた を {待|ま}って いる らしい よ。」\n\nあなた は もん の {前|まえ} で とまり、はやく {宿|やど} へ {向|む}かう こと に し ました。",
       "translationsFr": [
         "Dans le vent froid du matin, vous marchez jusqu'aux grandes portes de la capitale.",
         "Des habitants inquiets murmurent à voix basse le long de la place.",
@@ -121,7 +121,7 @@
       "titleFr": "Scène 3 : L'auberge de l'Étoile d'Or",
       "titleEn": "Scene 3: The Golden Star Inn",
       "imageUrl": "images/golden_stag_tavern.jpg",
-      "text": "宿 の 中 は あたたかい 火 と ランタン の あかり に つつまれて います。\n木 の テーブル で、みどり の マント を きた 若い 女 の 人 リラ が 青く 光る 古い 本 を 開いて いました。\n\nその となり には、きず の ある 年上 の 男 レオン が、地図 を 指 で たしかめながら 考えこんで います。\nあなた が 王 の ゆびわ を 見せる と、ふたり の 目 が 大きく なりました。\n\n「やはり 銀 の しるし に 何か あった の ですね！」と リラ が 小さな 声 で 言いました。",
+      "text": "{宿|やど} の {中|なか} は あたたかい {火|ひ} と ランタン の あかり に つつまれて います。\n{木|き} の テーブル で、みどり の マント を きた {若|わか}い {女|おんな} の {人|ひと} リラ が {青|あお}く {光|ひか}る {古|ふる}い {本|ほん} を {開|ひら}いて いました。\n\nその となり には、きず の ある {年上|としうえ} の {男|おとこ} レオン が、{地図|ちず} を {指|ゆび} で たしかめながら {考|かんが}えこんで います。\nあなた が {王|おう} の ゆびわ を {見|み}せる と、ふたり の {目|め} が {大|おお}きく なりました。\n\n「やはり {銀|ぎん} の しるし に {何|なに}か あった の ですね！」と リラ が {小|ちい}さな {声|こえ} で {言|い}いました。",
       "translationsFr": [
         "À l'intérieur de l'auberge règne la douce chaleur du foyer et des lanternes allumées.",
         "À une table en bois, Lyra, une jeune femme vêtue d'une cape verte, tient ouvert un vieux livre brillant d'une lueur bleutée.",
@@ -176,7 +176,7 @@
       "titleJa": "四：リラ の 古い 本",
       "titleFr": "Scène 4 : Les runes du livre de Lyra",
       "titleEn": "Scene 4: Runes in Lyra's Book",
-      "text": "リラ は 古い ページ を めくり、静か に 説明 を はじめ ました。\n「銀 の しるし は、昔 の 王 と 銀 の ドラゴン が いっしょに 作った もの です。」\n\n「北 の 木々 に かくれた 二つ目 の 銀 を 取る ため には、石 の なぞ に ただしく 答え なければ なりません。」\n本 の すみ には、古い うた が 書いて ありました。\n『月 の 夜、銀 を 守る の は 冷たい 水 と やさしい 風。火 と 太陽 は とおく へ おけ。』\n\n「私 も いっしょに 行きましょう。きっと 役 に 立ちます よ。」と リラ は ほほえみ ました。",
+      "text": "リラ は {古|ふる}い ページ を めくり、{静|しず}か に {説明|せつめい} を はじめ ました。\n「{銀|ぎん} の しるし は、{昔|むかし} の {王|おう} と {銀|ぎん} の ドラゴン が いっしょに {作|つく}った もの です。」\n\n「{北|きた} の {木々|きぎ} に かくれた {二|ふた}つ{目|め} の {銀|ぎん} を {取|と}る ため には、{石|いし} の なぞ に ただしく {答|こた}え なければ なりません。」\n{本|ほん} の すみ には、{古|ふる}い うた が {書|か}いて ありました。\n『{月|つき} の {夜|よる}、{銀|ぎん} を {守|まも}る の は {冷|つめ}たい {水|みず} と やさしい {風|かぜ}。{火|ひ} と {太陽|たいよう} は とおく へ おけ。』\n\n「{私|わたし} も いっしょに {行|い}きましょう。きっと {役|やく} に {立|た}ちます よ。」と リラ は ほほえみ ました。",
       "translationsFr": [
         "Lyra tourne les pages jaunies et commence à vous expliquer à voix basse :",
         "« Le Sceau d'Argent fut jadis forgé ensemble par le premier roi et le Dragon d'Argent. »",
@@ -220,7 +220,7 @@
       "titleJa": "五：レオン の 地図 と 赤い ゆびわ",
       "titleFr": "Scène 5 : La carte de Léon et la bague rouge",
       "titleEn": "Scene 5: Leon's Map and the Red Ring",
-      "text": "レオン は 山 の 地図 を 指 で しめしながら、きびしい 顔 で 話しました。\n「昨日 の 夜、南 の くろたに の とりで で 大変 な こと が あった。」\n\n「中 に いる だれか が もん を あけて、黒い きり の わるい 者 を 入れよう と した の だ。」\n「私 が 見た 男 は、手 に へんな『赤い ゆびわ』を つけて いた。それ は 王 の そば に いる 高い 地位 の 人 だけ が 持つ もの だ。」\n\nレオン は 立ち上がり、「わたし は 山 の 近く で 見はって おく。王 の おしろ で 会おう」と 約束 して くれました。",
+      "text": "レオン は {山|やま} の {地図|ちず} を {指|ゆび} で しめしながら、きびしい {顔|かお} で {話|はな}しました。\n「{昨日|きのう} の {夜|よる}、{南|みなみ} の くろたに の とりで で {大変|たいへん} な こと が あった。」\n\n「{中|なか} に いる だれか が もん を あけて、{黒|くろ}い きり の わるい {者|もの} を {入|い}れよう と した の だ。」\n「{私|わたし} が {見|み}た {男|おとこ} は、{手|て} に へんな『{赤|あか}い ゆびわ』を つけて いた。それ は {王|おう} の そば に いる {高|たか}い {地位|ちい} の {人|ひと} だけ が {持|も}つ もの だ。」\n\nレオン は {立|た}ち{上|あ}がり、「わたし は {山|やま} の {近|ちか}く で {見|み}はって おく。{王|おう} の おしろ で {会|あ}おう」と {約束|やくそく} して くれました。",
       "translationsFr": [
         "Tout en pointant la carte des montagnes du doigt, Léon parle d'un air grave :",
         "« Hier soir, il s'est passé quelque chose de terrible à la forteresse de Kurotani, au sud. »",
@@ -255,7 +255,7 @@
       "titleJa": "六：きり の わかれ道",
       "titleFr": "Scène 6 : Le carrefour dans la brume",
       "titleEn": "Scene 6: Crossroads in the Mist",
-      "text": "町 を 出る と、あたり には もう 暗い きり が ひろがって います。\n古い 石 の まえ で、道 は 二つ に わかれて いました。\n\n北 へ 続く 道 は、背 の 高い 銀色 の 木々 が ならぶ 静か な 場所 へ のびて います。そこ には 二つ目 の 銀 が ある はず です。\n南 へ 下る 道 は、あぶない 黒い 山 と くろたに の とりで へ 続いて います。そこ には 三つ目 の 銀 が 守られて います。\n\nどちら の 銀 から さがし に 行きましょう か。",
+      "text": "{町|まち} を {出|で}る と、あたり には もう {暗|くら}い きり が ひろがって います。\n{古|ふる}い {石|いし} の まえ で、{道|みち} は {二|ふた}つ に わかれて いました。\n\n{北|きた} へ {続|つづ}く {道|みち} は、{背|せ} の {高|たか}い {銀色|ぎんいろ} の {木々|きぎ} が ならぶ {静|しず}か な {場所|ばしょ} へ のびて います。そこ には {二|ふた}つ{目|め} の {銀|ぎん} が ある はず です。\n{南|みなみ} へ {下|くだ}る {道|みち} は、あぶない {黒|くろ}い {山|やま} と くろたに の とりで へ {続|つづ}いて います。そこ には {三|みっ}つ{目|め} の {銀|ぎん} が {守|まも}られて います。\n\nどちら の {銀|ぎん} から さがし に {行|い}きましょう か。",
       "translationsFr": [
         "En sortant de la capitale, une brume sombre s'étend déjà sur la plaine.",
         "Devant une vieille pierre dressée, la route se sépare en deux directions.",
@@ -301,7 +301,7 @@
       "titleJa": "七：静か な 木々 の 入口",
       "titleFr": "Scène 7 : L'entrée des Bois des Murmures",
       "titleEn": "Scene 7: Entrance to the Whispering Woods",
-      "text": "高い 木々 の 下 は 昼 で も うす暗く、かれ葉 を ふむ 音 だけ が しずか に 聞こえます。\nふと 見ると、木々 の 間 に 青い 小さな 光 が いくつ も ゆれて いました。\n\n右側 には きれいな 小川 に そった ほそい 道 が あり、古い 石 の はし へ 続いて います。\n左側 には、太い 木 の 下 を 通る 暗い 近道 が あります が、中 から 動物 の ひくい 声 が 聞こえ ました。",
+      "text": "{高|たか}い {木々|きぎ} の {下|した} は {昼|ひる} で も うす{暗|くら}く、かれ{葉|は} を ふむ {音|おと} だけ が しずか に {聞|き}こえます。\nふと {見|み}ると、{木々|きぎ} の {間|あいだ} に {青|あお}い {小|ちい}さな {光|ひかり} が いくつ も ゆれて いました。\n\n{右側|みぎがわ} には きれいな {小川|おがわ} に そった ほそい {道|みち} が あり、{古|ふる}い {石|いし} の はし へ {続|つづ}いて います。\n{左側|ひだりがわ} には、{太|ふと}い {木|き} の {下|した} を {通|とお}る {暗|くら}い {近道|ちかみち} が あります が、{中|なか} から {動物|どうぶつ} の ひくい {声|こえ} が {聞|き}こえ ました。",
       "translationsFr": [
         "Sous la voûte des grands arbres, la pénombre règne même en plein jour, et seul le bruit de vos pas sur les feuilles mortes se fait entendre.",
         "Soudain, plusieurs petites lueurs bleues se mettent à danser doucement entre les troncs.",
@@ -339,7 +339,7 @@
       "titleJa": "八：はし の 上 の 銀 の きつね",
       "titleFr": "Scène 8 : Le pont de mousse et le renard d'argent",
       "titleEn": "Scene 8: The Mossy Bridge and Silver Fox",
-      "text": "古い 石 の はし の まんなか に、美しい 銀色 の きつね が すわって いました。\nきつね は 人 の ような しずか な 声 で、あなた の 心 を 試す ように 問いかけます。\n\n「旅人 よ。なぜ こんな 暗い きり の 中、古い 神社 へ むかう の か。」\n「力 を じぶん の もの に する ため か、それとも 国 の 人々 を 守る ため か。」",
+      "text": "{古|ふる}い {石|いし} の はし の まんなか に、{美|うつく}しい {銀色|ぎんいろ} の きつね が すわって いました。\nきつね は {人|ひと} の ような しずか な {声|こえ} で、あなた の {心|こころ} を {試|ため}す ように {問|と}いかけます。\n\n「{旅人|たびびと} よ。なぜ こんな {暗|くら}い きり の {中|なか}、{古|ふる}い {神社|じんじゃ} へ むかう の か。」\n「{力|ちから} を じぶん の もの に する ため か、それとも {国|くに} の {人々|ひとびと} を {守|まも}る ため か。」",
       "translationsFr": [
         "Au milieu du vieux pont de pierre couvert de mousse est assis un splendide renard au pelage argenté.",
         "D'une voix calme et humaine, la créature vous interroge comme pour sonder votre cœur :",
@@ -378,7 +378,7 @@
       "titleFr": "Scène 9 : Le Sanctuaire des Bois & Énigme 1",
       "titleEn": "Scene 9: The Forest Shrine & Riddle 1",
       "imageUrl": "images/whispering_forest_shrine.jpg",
-      "text": "きつね が 静か に 消える と、木々 の おく に きれい な いずみ と 小さな 石 の 神社 が あらわれました。\n月 の 形 を した 石 の 上 に、二つ目 の「銀 の しるし」が 美しく 光って います！\n\nしかし 見えない かべ が 手 を 止めます。石 の まえ には 三つ の 絵 が かいて ありました。\n『銀 の 光 を 開く カギ を 選べ』：\n①「水 と 風」　②「火 と 太陽」　③「金 と けん」\n\nリラ の 本 や 神社 の いずみ を 思い出しながら、どれ を 押し ましょう か。",
+      "text": "きつね が {静|しず}か に {消|き}える と、{木々|きぎ} の おく に きれい な いずみ と {小|ちい}さな {石|いし} の {神社|じんじゃ} が あらわれました。\n{月|つき} の {形|かたち} を した {石|いし} の {上|うえ} に、{二|ふた}つ{目|め} の「{銀|ぎん} の しるし」が {美|うつく}しく {光|ひか}って います！\n\nしかし {見|み}えない かべ が {手|て} を {止|と}めます。{石|いし} の まえ には {三|みっ}つ の {絵|え} が かいて ありました。\n『{銀|ぎん} の {光|ひかり} を {開|ひら}く カギ を {選|えら}べ』：\n①「{水|みず} と {風|かぜ}」　②「{火|ひ} と {太陽|たいよう}」　③「{金|きん} と けん」\n\nリラ の {本|ほん} や {神社|じんじゃ} の いずみ を {思|おも}い{出|だ}しながら、どれ を {押|お}し ましょう か。",
       "translationsFr": [
         "Lorsque le renard s'efface en silence, une source limpide et un petit sanctuaire de pierre apparaissent au cœur des arbres.",
         "Au-dessus d'un autel sculpté en croissant de lune flotte le deuxième fragment du Sceau d'Argent, brillant d'une douce lueur !",
@@ -424,7 +424,7 @@
       "titleJa": "十：きり の 中 の たたかい",
       "titleFr": "Scène 10 : L'embuscade dans la brume",
       "titleEn": "Scene 10: Ambush in the Mist",
-      "text": "とつぜん、暗い きり が 大きく うごき、赤く 光る 目 を もつ 黒い けもの たち が とびかかって 来ました！\n木々 の 神社 の 守り も 消え、あなた は 二つ目 の 銀 を 取る こと が できません でした。\n\nかた に 少し けが を しながら も、やっと の 思い で 木々 の 外 へ にげ出します。\n「このまま で は おわれない！」と 思い、急いで 南 の とりで で 三つ目 の 銀 を さがす こと に し ました。",
+      "text": "とつぜん、{暗|くら}い きり が {大|おお}きく うごき、{赤|あか}く {光|ひか}る {目|め} を もつ {黒|くろ}い けもの たち が とびかかって {来|き}ました！\n{木々|きぎ} の {神社|じんじゃ} の {守|まも}り も {消|き}え、あなた は {二|ふた}つ{目|め} の {銀|ぎん} を {取|と}る こと が できません でした。\n\nかた に {少|すこ}し けが を しながら も、やっと の {思|おも}い で {木々|きぎ} の {外|そと} へ にげ{出|だ}します。\n「このまま で は おわれない！」と {思|おも}い、{急|いそ}いで {南|みなみ} の とりで で {三|みっ}つ{目|め} の {銀|ぎん} を さがす こと に し ました。",
       "translationsFr": [
         "Soudain, la brume sombre s'agite violemment et des bêtes noires aux yeux rouges surgissent pour vous attaquer !",
         "La protection du sanctuaire sylvestre se referme aussitôt : vous n'avez pas pu obtenir le deuxième fragment d'argent.",
@@ -455,7 +455,7 @@
       "titleJa": "十一：木々 の 銀 を 手 に 入れる",
       "titleFr": "Scène 11 : Le Fragment de la Forêt",
       "titleEn": "Scene 11: The Forest Fragment",
-      "text": "「水 と 風」を 押す と、見えない かべ が 音 も なく 開き、あたたかい 銀色 の 光 が ひろがり ました。\n手 の 中 に、二つ目 の「銀 の しるし」が 静か に おりて 来ます！\n\nすると 遠く 南 の 空 から、くろたに の とりで の かね が 鳴る の が 聞こえました。\n「もう 一つ の 銀 も 集めれば、しるし の 力 は さらに 強く なる はず です。」と リラ が 静か に 言います。",
+      "text": "「{水|みず} と {風|かぜ}」を {押|お}す と、{見|み}えない かべ が {音|おと} も なく {開|ひら}き、あたたかい {銀色|ぎんいろ} の {光|ひかり} が ひろがり ました。\n{手|て} の {中|なか} に、{二|ふた}つ{目|め} の「{銀|ぎん} の しるし」が {静|しず}か に おりて {来|き}ます！\n\nすると {遠|とお}く {南|みなみ} の {空|そら} から、くろたに の とりで の かね が {鳴|な}る の が {聞|き}こえました。\n「もう {一|ひと}つ の {銀|ぎん} も {集|あつ}めれば、しるし の {力|ちから} は さらに {強|つよ}く なる はず です。」と リラ が {静|しず}か に {言|い}います。",
       "translationsFr": [
         "À peine appuyez-vous sur « Eau et Vent » que la barrière invisible s'efface sans bruit dans un flot de lumière argentée.",
         "Le deuxième fragment du Sceau d'Argent vient se poser doucement dans votre paume !",
@@ -493,7 +493,7 @@
       "titleJa": "十二：くろたに へ の あぶない 道",
       "titleFr": "Scène 12 : La route de la Vallée Sombre",
       "titleEn": "Scene 12: Road to Dark Valley",
-      "text": "高い 山 の 間 を 下って いく と、くろたに の とりで から あがって いる 黒い けむり が 見えました。\n途中 で あった むら の 人 は、「とりで の もん は 今 しまって いる けれど、下 の 水路 から 入れる かも しれない」と こわそうな 声 で 教えて くれました。\n\n石 の もん で 王 の ゆびわ を 見せて まえ から 入る か、だれ に も 見つからない よう に 暗い 水路 を 進む か、決める 時 です。",
+      "text": "{高|たか}い {山|やま} の {間|あいだ} を {下|くだ}って いく と、くろたに の とりで から あがって いる {黒|くろ}い けむり が {見|み}えました。\n{途中|とちゅう} で あった むら の {人|ひと} は、「とりで の もん は {今|いま} しまって いる けれど、{下|した} の {水路|すいろ} から {入|い}れる かも しれない」と こわそうな {声|こえ} で {教|おし}えて くれました。\n\n{石|いし} の もん で {王|おう} の ゆびわ を {見|み}せて まえ から {入|はい}る か、だれ に も {見|み}つからない よう に {暗|くら}い {水路|すいろ} を {進|すす}む か、{決|き}める {時|とき} です。",
       "translationsFr": [
         "En descendant entre les hautes falaises rocheuses, vous apercevez une colonne de fumée sombre s'élevant de la forteresse de Kurotani.",
         "Un villageois croisé en chemin vous murmure d'une voix effrayée : « La grande porte est fermée, mais on peut peut-être entrer par le canal souterrain en bas. »",
@@ -530,7 +530,7 @@
       "titleFr": "Scène 13 : Les remparts de Kurotani",
       "titleEn": "Scene 13: Ramparts of Kurotani",
       "imageUrl": "images/val_sombre_fortress.jpg",
-      "text": "暗い 空 の 下、高い 石 の かべ の 上 で ナイト たち が 火 を もって 見はって います。\n王 の ゆびわ を 確認 した とりで の リーダー は、おもい もん を 開けて あなた を 中 へ 通しました。\n\n「よく 来て くれた！ 三つ目 の 銀 の しるし は まだ きんこ に ある。」\n「だが 昨夜、中 に いる うらぎり者 が そっと もん の カギ を 開けよう と した の だ。今、二人 の 容疑者（ようぎしゃ）を しらべて いる ところ だ！」",
+      "text": "{暗|くら}い {空|そら} の {下|した}、{高|たか}い {石|いし} の かべ の {上|うえ} で ナイト たち が {火|ひ} を もって {見|み}はって います。\n{王|おう} の ゆびわ を {確認|かくにん} した とりで の リーダー は、おもい もん を {開|あ}けて あなた を {中|なか} へ {通|とお}しました。\n\n「よく {来|き}て くれた！ {三|みっ}つ{目|め} の {銀|ぎん} の しるし は まだ きんこ に ある。」\n「だが {昨夜|さくや}、{中|なか} に いる うらぎり{者|もの} が そっと もん の カギ を {開|あ}けよう と した の だ。{今|いま}、{二人|ふたり} の {容疑者|ようぎしゃ}（ようぎしゃ）を しらべて いる ところ だ！」",
       "translationsFr": [
         "Sous un ciel d'orage, des chevaliers patrouillent torches à la main le long des hauts remparts de pierre.",
         "Après avoir vérifié votre anneau royal, le commandant de la forteresse fait ouvrir la lourde porte et vous laisse entrer.",
@@ -561,7 +561,7 @@
       "titleJa": "十四：うらぎり者 は だれ か（なぞ 二）",
       "titleFr": "Scène 14 : L'énigme du traître (Énigme 2)",
       "titleEn": "Scene 14: Unmasking the Spy (Riddle 2)",
-      "text": "とりで の リーダー が 小さな 声 で 教えて くれました。\n「昨夜 は 夜中 から 朝 まで ずっと 強い 雨 と 暗い くも で、月 も ほし も まったく 見えなかった の だ。」\n\nその あと、二人 が ひとり ずつ 話しました。\n・見はり A：「夜 十二時 ごろ、かかり の B が 黒い ランタン を 持って もん の ほう へ 歩く の を 見ました。」\n・かかり の B：「うそ だ！ わたし は 一晩中 地下 で 米 を 数えて いた。それに 昨夜 は 明るい まるい 月 だった から、だれ も ランタン など いらなかった はず だ！」\n\nうそ を ついて いる の は どちら でしょう か。",
+      "text": "とりで の リーダー が {小|ちい}さな {声|こえ} で {教|おし}えて くれました。\n「{昨夜|さくや} は {夜中|よなか} から {朝|あさ} まで ずっと {強|つよ}い {雨|あめ} と {暗|くら}い くも で、{月|つき} も ほし も まったく {見|み}えなかった の だ。」\n\nその あと、{二人|ふたり} が ひとり ずつ {話|はな}しました。\n・{見|み}はり A：「{夜|よる} {十二時|じゅうにじ} ごろ、かかり の B が {黒|くろ}い ランタン を {持|も}って もん の ほう へ {歩|ある}く の を {見|み}ました。」\n・かかり の B：「うそ だ！ わたし は {一晩中|ひとばんじゅう} {地下|ちか} で {米|こめ} を {数|かぞ}えて いた。それに {昨夜|さくや} は {明|あか}るい まるい {月|つき} だった から、だれ も ランタン など いらなかった はず だ！」\n\nうそ を ついて いる の は どちら でしょう か。",
       "translationsFr": [
         "Le commandant de la forteresse vous glisse d'abord un détail capital à voix basse :",
         "« La nuit dernière, de minuit jusqu'à l'aube, une pluie battante et d'épais nuages noirs ont caché complètement la lune et les étoiles. »",
@@ -607,7 +607,7 @@
       "titleJa": "十五：地下 水路 の わな",
       "titleFr": "Scène 15 : Le piège des souterrains",
       "titleEn": "Scene 15: Trap in the Sewers",
-      "text": "暗い 地下 の ろうか に 入った とたん、重い てつ の 音 が 聞こえ、冷たい 水 が 一気 に 流れこんで 来ました！\nうらぎり者 の つくった わな に かかって しまった の です。\n\n息 を きらし ながら 高い まど から やっと 外 へ 出 ました が、山 の 銀 も おしろ の ひみつ の ことば も 手 に 入り ません でした。\nしかも 遠く の 山 の かげ から、黒い きり の ナイト たち が こちら に 気づき 始めて います。",
+      "text": "{暗|くら}い {地下|ちか} の ろうか に {入|はい}った とたん、{重|おも}い てつ の {音|おと} が {聞|き}こえ、{冷|つめ}たい {水|みず} が {一気|いっき} に {流|なが}れこんで {来|き}ました！\nうらぎり{者|もの} の つくった わな に かかって しまった の です。\n\n{息|いき} を きらし ながら {高|たか}い まど から やっと {外|そと} へ {出|で} ました が、{山|やま} の {銀|ぎん} も おしろ の ひみつ の ことば も {手|て} に {入|はい}り ません でした。\nしかも {遠|とお}く の {山|やま} の かげ から、{黒|くろ}い きり の ナイト たち が こちら に {気|き}づき {始|はじ}めて います。",
       "translationsFr": [
         "À peine engagé(e) dans les galeries souterraines, un lourd claquement de fer retentit et des flots d'eau glacée se déversent d'un coup !",
         "Vous venez de tomber dans un piège tendu par le traître.",
@@ -645,7 +645,7 @@
       "titleJa": "十六：山 の 銀 と ひみつ の ことば",
       "titleFr": "Scène 16 : Le Fragment de la Montagne et le mot de passe",
       "titleEn": "Scene 16: The Mountain Fragment & Watchword",
-      "text": "かかり の B の ポケット から、王 の そば に いる マラコル の「赤い ゆびわ」が 見つかり ました！\nつかまった B は 本当 の こと を すべて 話します。\n\n「王 の 町 の 一つ目 の 銀 を ぬすんだ の は マラコル だ！ 今夜 赤い 月 が 出る とき、東 の 黒い おしろ で 眠る 銀 の ドラゴン を 力 で 動かす 計画 だ！」\n\nとりで の リーダー は 礼 を 言い、三つ目 の「銀 の しるし」と、黒い おしろ へ そっと 入る ひみつ の ことば「銀 の 光 は もどる」を 教えて くれました。",
+      "text": "かかり の B の ポケット から、{王|おう} の そば に いる マラコル の「{赤|あか}い ゆびわ」が {見|み}つかり ました！\nつかまった B は {本当|ほんとう} の こと を すべて {話|はな}します。\n\n「{王|おう} の {町|まち} の {一|ひと}つ{目|め} の {銀|ぎん} を ぬすんだ の は マラコル だ！ {今夜|こんや} {赤|あか}い {月|つき} が {出|で}る とき、{東|ひがし} の {黒|くろ}い おしろ で {眠|ねむ}る {銀|ぎん} の ドラゴン を {力|ちから} で {動|うご}かす {計画|けいかく} だ！」\n\nとりで の リーダー は {礼|れい} を {言|い}い、{三|みっ}つ{目|め} の「{銀|ぎん} の しるし」と、{黒|くろ}い おしろ へ そっと {入|はい}る ひみつ の ことば「{銀|ぎん} の {光|ひかり} は もどる」を {教|おし}えて くれました。",
       "translationsFr": [
         "Dans la poche de l'intendant B, on découvre la bague rouge appartenant au Grand Chancelier Malakor !",
         "Pris sur le fait, B avoue toute la vérité :",
@@ -678,7 +678,7 @@
       "titleJa": "十七：黒い おしろ の 石 の はし",
       "titleFr": "Scène 17 : Le pont devant la Citadelle Noire",
       "titleEn": "Scene 17: Stone Bridge at the Black Citadel",
-      "text": "空 が 赤く なる 夕方、あなた と リラ は 東 の 山 に 立つ 古い「黒い おしろ」の 石 の はし に 着き ました。\n大きな もん の まえ には、黒い よろい を きた ナイト たち が ならんで います。\n\nはし の 横 には 川 へ 下りる ほそい かいだん が あり、古い 小さな と が 少し 見えます。\nひみつ の ことば や リラ の まほう を つかって そっと 入る か、まえ の はし から すすむ か、ここ が 大きな わかれ道 です。",
+      "text": "{空|そら} が {赤|あか}く なる {夕方|ゆうがた}、あなた と リラ は {東|ひがし} の {山|やま} に {立|た}つ {古|ふる}い「{黒|くろ}い おしろ」の {石|いし} の はし に {着|つ}き ました。\n{大|おお}きな もん の まえ には、{黒|くろ}い よろい を きた ナイト たち が ならんで います。\n\nはし の {横|よこ} には {川|かわ} へ {下|お}りる ほそい かいだん が あり、{古|ふる}い {小|ちい}さな と が {少|すこ}し {見|み}えます。\nひみつ の ことば や リラ の まほう を つかって そっと {入|はい}る か、まえ の はし から すすむ か、ここ が {大|おお}きな わかれ{道|みち} です。",
       "translationsFr": [
         "Alors que le ciel rougit au crépuscule, Lyra et vous atteignez enfin le pont de pierre de l'antique Citadelle Noire, dressée sur la montagne à l'est.",
         "Devant le grand portail montent la garde des chevaliers en armure noire.",
@@ -720,7 +720,7 @@
       "titleJa": "十八：ひみつ の 小さな と",
       "titleFr": "Scène 18 : La poterne secrète",
       "titleEn": "Scene 18: The Secret Postern Gate",
-      "text": "川 の そば の 古い 小さな と に 行き、ちいさな 声 で「銀 の 光 は もどる」と つたえ ました。\nすると 見はり は おどろいて 頭 を さげ、はやく みち を 開けて くれ ます。\n\n（ひみつ の ことば が ない とき は、リラ が 青い 光 の きり を つくって 見はり の 目 を かくし ました。）\nだれ に も 気づかれず、あなた たち は おしろ の 地下 に ある 古い 図書室 へ たどり着き ました。",
+      "text": "{川|かわ} の そば の {古|ふる}い {小|ちい}さな と に {行|い}き、ちいさな {声|こえ} で「{銀|ぎん} の {光|ひかり} は もどる」と つたえ ました。\nすると {見|み}はり は おどろいて {頭|あたま} を さげ、はやく みち を {開|あ}けて くれ ます。\n\n（ひみつ の ことば が ない とき は、リラ が {青|あお}い {光|ひかり} の きり を つくって {見|み}はり の {目|め} を かくし ました。）\nだれ に も {気|き}づかれず、あなた たち は おしろ の {地下|ちか} に ある {古|ふる}い {図書室|としょしつ} へ たどり{着|つ}き ました。",
       "translationsFr": [
         "En approchant de la vieille poterne près de la rivière, vous murmurez à voix basse : « La lumière d'argent revient. »",
         "Surpris, le veilleur incline aussitôt la tête et vous ouvre le passage sans tarder.",
@@ -751,7 +751,7 @@
       "titleJa": "十九：はし の 上 の たたかい",
       "titleFr": "Scène 19 : Duel sur le pont de pierre",
       "titleEn": "Scene 19: Clash on the Stone Bridge",
-      "text": "はし の まんなか で、黒く 光る けん を もった 強い たいちょう が 道 を とめ ました。\n「ここ から 先 は 通さぬ！」\n\n冷たい 風 と きり の 中、あなた は 体 を ひくく して はげしい こうげき を よけます。\nこのまま 横 の 地下室 へ おりて すりぬける か、まえ から けん で たたかう か、はやく 決め なければ なりません。",
+      "text": "はし の まんなか で、{黒|くろ}く {光|ひか}る けん を もった {強|つよ}い たいちょう が {道|みち} を とめ ました。\n「ここ から {先|さき} は {通|とお}さぬ！」\n\n{冷|つめ}たい {風|かぜ} と きり の {中|なか}、あなた は {体|からだ} を ひくく して はげしい こうげき を よけます。\nこのまま {横|よこ} の {地下室|ちかしつ} へ おりて すりぬける か、まえ から けん で たたかう か、はやく {決|き}め なければ なりません。",
       "translationsFr": [
         "Au milieu du pont, un redoutable capitaine armé d'une épée noire vous barre la route :",
         "« Personne ne passera au-delà de cette arche ! »",
@@ -789,7 +789,7 @@
       "titleJa": "二十：地下 図書室 と しんじつ",
       "titleFr": "Scène 20 : La vérité dans les archives oubliées",
       "titleEn": "Scene 20: Truth in the Forgotten Archives",
-      "text": "暗い 図書室 の つくえ の 上 に、マラコル の ノート が 開いた まま おいて あり ました。\nそこ には おそろしい しんじつ が 書いて あります。\n\n『王 の 町 の 銀 を 黒い 力 で かえれば、赤い 月 の 夜、山 の 下 で 眠る 銀 の ドラゴン を 思いのまま に できる。』\n部屋 の おく には 二つ の かいだん が あり ます。\n下 へ 続く 青く 光る かいだん は、ドラゴン が 眠る 地下 の みずうみ へ 続いて い ます。上 へ のぼる かいだん は、マラコル が 待つ 王 の 部屋 へ 続いて い ます。",
+      "text": "{暗|くら}い {図書室|としょしつ} の つくえ の {上|うえ} に、マラコル の ノート が {開|ひら}いた まま おいて あり ました。\nそこ には おそろしい しんじつ が {書|か}いて あります。\n\n『{王|おう} の {町|まち} の {銀|ぎん} を {黒|くろ}い {力|ちから} で かえれば、{赤|あか}い {月|つき} の {夜|よる}、{山|やま} の {下|した} で {眠|ねむ}る {銀|ぎん} の ドラゴン を {思|おも}いのまま に できる。』\n{部屋|へや} の おく には {二|ふた}つ の かいだん が あり ます。\n{下|した} へ {続|つづ}く {青|あお}く {光|ひか}る かいだん は、ドラゴン が {眠|ねむ}る {地下|ちか} の みずうみ へ {続|つづ}いて い ます。{上|うえ} へ のぼる かいだん は、マラコル が {待|ま}つ {王|おう} の {部屋|へや} へ {続|つづ}いて い ます。",
       "translationsFr": [
         "Sur une table poussiéreuse de la bibliothèque souterraine repose le journal ouvert de Malakor.",
         "Les lignes tracées à l'encre noire révèlent toute l'étendue de son plan :",
@@ -832,7 +832,7 @@
       "titleFr": "Scène 21 : La Caverne du Dragon & Énigme 3",
       "titleEn": "Scene 21: The Dragon's Cavern & Riddle 3",
       "imageUrl": "images/dragon_cavern_seal.jpg",
-      "text": "青い 石 が 光る 広い 地下 の みずうみ の まんなか に、大きな 銀色 の ドラゴン が 静か に 目 を 開け ました。\n古い ドラゴン の 声 が、水 の 上 に しずか に 聞こえ ます。\n\n「マラコル は きょうふ と 力 で 私 を 動かそう と して いる。だが 銀 の しるし を 持つ 者 よ、おまえ に 聞こう。」\n『本当 に 国 と 人 を 守る 力 とは、何 か？』\n\nドラゴン の 大きな 金色 の 目 が、あなた の 答え を まっすぐ に 待って い ます。",
+      "text": "{青|あお}い {石|いし} が {光|ひか}る {広|ひろ}い {地下|ちか} の みずうみ の まんなか に、{大|おお}きな {銀色|ぎんいろ} の ドラゴン が {静|しず}か に {目|め} を {開|あ}け ました。\n{古|ふる}い ドラゴン の {声|こえ} が、{水|みず} の {上|うえ} に しずか に {聞|き}こえ ます。\n\n「マラコル は きょうふ と {力|ちから} で {私|わたし} を {動|うご}かそう と して いる。だが {銀|ぎん} の しるし を {持|も}つ {者|もの} よ、おまえ に {聞|き}こう。」\n『{本当|ほんとう} に {国|くに} と {人|ひと} を {守|まも}る {力|ちから} とは、{何|なに} か？』\n\nドラゴン の {大|おお}きな {金色|きんいろ} の {目|め} が、あなた の {答|こた}え を まっすぐ に {待|ま}って い ます。",
       "translationsFr": [
         "Au centre d'un vaste lac souterrain illuminé de cristaux bleus, un immense Dragon d'Argent ouvre lentement les yeux.",
         "Sa voix ancienne résonne doucement à la surface de l'eau calme :",
@@ -883,7 +883,7 @@
       "titleJa": "二十二：古い ドラゴン の 約束",
       "titleFr": "Scène 22 : Le serment du Dragon Ancien",
       "titleEn": "Scene 22: Oath of the Ancient Dragon",
-      "text": "ドラゴン は 満足 そう に 大きな 頭 を さげ、やさしい 銀色 の 光 を あなた に わたし ました。\n「よく 言った。その 心 が ある かぎり、銀 の しるし は 決して 暗く ならぬ。」\n\n「さあ、上 の 王 の 部屋 へ 行き なさい。危ない とき、私の 名 を よぶ が よい。」\nみずうみ の そば の 見えない 銀 の かいだん が 音 も なく 開き、あなた は 王 の 部屋 の まえ まで のぼり ました。",
+      "text": "ドラゴン は {満足|まんぞく} そう に {大|おお}きな {頭|あたま} を さげ、やさしい {銀色|ぎんいろ} の {光|ひかり} を あなた に わたし ました。\n「よく {言|い}った。その {心|こころ} が ある かぎり、{銀|ぎん} の しるし は {決|けっ}して {暗|くら}く ならぬ。」\n\n「さあ、{上|うえ} の {王|おう} の {部屋|へや} へ {行|い}き なさい。{危|あぶ}ない とき、{私|わたし}の {名|な} を よぶ が よい。」\nみずうみ の そば の {見|み}えない {銀|ぎん} の かいだん が {音|おと} も なく {開|ひら}き、あなた は {王|おう} の {部屋|へや} の まえ まで のぼり ました。",
       "translationsFr": [
         "Satisfait, le Dragon incline sa noble tête et vous confie une douce lueur argentée.",
         "« Bien dit. Tant qu'un tel cœur existera, le Sceau d'Argent ne sombrera jamais dans les ténèbres. »",
@@ -923,7 +923,7 @@
       "titleJa": "二十三：赤い 月 の かいだん",
       "titleFr": "Scène 23 : L'escalier sous l'éclipse",
       "titleEn": "Scene 23: Stairway Beneath the Eclipse",
-      "text": "赤い 月 の 光 が さしこむ 高い かいだん を のぼる と、まんなか に 黒い かがみ の ような まぼろし が あらわれました。\nそこ には 二つ の と が 見えます。左 の と から は 静か な 音楽 が、右 の と から は マラコル の ひくい 声 が 聞こえ ます。\n\nどちら が 本物 の 王 の 部屋 へ 続く と か、よく 考え なければ なり ません。",
+      "text": "{赤|あか}い {月|つき} の {光|ひかり} が さしこむ {高|たか}い かいだん を のぼる と、まんなか に {黒|くろ}い かがみ の ような まぼろし が あらわれました。\nそこ には {二|ふた}つ の と が {見|み}えます。{左|ひだり} の と から は {静|しず}か な {音楽|おんがく} が、{右|みぎ} の と から は マラコル の ひくい {声|こえ} が {聞|き}こえ ます。\n\nどちら が {本物|ほんもの} の {王|おう} の {部屋|へや} へ {続|つづ}く と か、よく {考|かんが}え なければ なり ません。",
       "translationsFr": [
         "Tandis que vous gravissez les marches baignées de lumière écarlate, une illusion semblable à un miroir noir se dresse au milieu du palier.",
         "Deux portes apparaissent : derrière celle de gauche résonne une douce musique ; derrière celle de droite s'élève la voix grave de Malakor.",
@@ -960,7 +960,7 @@
       "titleFr": "Scène 24 : La Salle du Trône sous la Lune Rouge",
       "titleEn": "Scene 24: Throne Hall Beneath the Red Moon",
       "imageUrl": "images/eclipse_throne_hall.jpg",
-      "text": "われた 大きな まど から 赤い 月 の 光 が 流れこむ 王 の 部屋！\nかいだん の 上 で、黒い 服 の マラコル が 黒い ステッキ を あげ、ぬすんだ 一つ目 の「銀 の しるし」を 暗い けむり で おおおう と して い ます。\n\n「おそかった な、若い ナイト よ！ この 銀 は もう わし の もの だ！」\n集めた 銀 や リラ と の きょうりょく を つかう、最後 の 大事 な 時 です！",
+      "text": "われた {大|おお}きな まど から {赤|あか}い {月|つき} の {光|ひかり} が {流|なが}れこむ {王|おう} の {部屋|へや}！\nかいだん の {上|うえ} で、{黒|くろ}い {服|ふく} の マラコル が {黒|くろ}い ステッキ を あげ、ぬすんだ {一|ひと}つ{目|め} の「{銀|ぎん} の しるし」を {暗|くら}い けむり で おおおう と して い ます。\n\n「おそかった な、{若|わか}い ナイト よ！ この {銀|ぎん} は もう わし の もの だ！」\n{集|あつ}めた {銀|ぎん} や リラ と の きょうりょく を つかう、{最後|さいご} の {大事|だいじ} な {時|とき} です！",
       "translationsFr": [
         "La lumière écarlate de la Lune Rouge inonde la grande salle du trône en ruine par les hautes verrières brisées !",
         "En haut des marches, le Chancelier Malakor lève son bâton ténébreux pour corrompre le premier fragment volé du Sceau d'Argent au cœur d'une fumée noire.",
@@ -1011,7 +1011,7 @@
       "titleJa": "二十五：暗い 地下 の ろうや",
       "titleFr": "Scène 25 : Les cachots de l'ombre",
       "titleEn": "Scene 25: The Shadow Dungeons",
-      "text": "わな に おちて しまい、冷たい てつ の ろうや に とじこめられ ました。\nまど の 外 で、赤い 月 が どんどん 高く のぼって いき ます。\n\nその とき、ろうや の 外 から 小さな くちぶえ が 聞こえ ました。約束 どおり かけつけた レオン が カギ を 開けよう と して い ます！\nしかし かいだん の 上 から、重い よろい の 音 も ちかく へ おりて き ました。",
+      "text": "わな に おちて しまい、{冷|つめ}たい てつ の ろうや に とじこめられ ました。\nまど の {外|そと} で、{赤|あか}い {月|つき} が どんどん {高|たか}く のぼって いき ます。\n\nその とき、ろうや の {外|そと} から {小|ちい}さな くちぶえ が {聞|き}こえ ました。{約束|やくそく} どおり かけつけた レオン が カギ を {開|あ}けよう と して い ます！\nしかし かいだん の {上|うえ} から、{重|おも}い よろい の {音|おと} も ちかく へ おりて き ました。",
       "translationsFr": [
         "Pris(e) au piège, vous vous réveillez enfermé(e) derrière de froids barreaux de fer dans les cachots du château.",
         "Par l'étroite lucarne, la Lune Rouge grimpe implacablement dans le ciel.",
@@ -1056,7 +1056,7 @@
       "endingBadgeEn": "Good Ending 1 · Dawn of the Kingdom",
       "endingSummaryFr": "Grâce à votre bravoure et à l'aide de Lyra, vous brisez le sortilège de Malakor et réunissez les trois parts du Sceau d'Argent sur Aria.",
       "endingSummaryEn": "With your courage and Lyra's magic, you shatter Malakor's dark ritual and reunite all three fragments of the Silver Seal over Aria forever.",
-      "text": "あなた が 王 の ゆびわ と 銀 の しるし を 高く あげる と、台 の 上 の 一つ目 の 銀 と つよく 引き合い ました！\nリラ の やさしい まほう の 歌 が 聞こえ、遠く の 銀 の 光 も あつまって、三つ の しるし は 一つ の あかるい「銀 の しるし」に もどり ます。\n\nマラコル の 黒い ステッキ は 光 に つつまれて こわれ、赤い 月 の きり も 朝 の 空 へ 消えて いき ました。\n新しい 朝 の 日 の 光 が 王国 中 を あかるく し、あなた は 友だち と とも に 笑顔 で 帰り道 を 歩き ました。",
+      "text": "あなた が {王|おう} の ゆびわ と {銀|ぎん} の しるし を {高|たか}く あげる と、{台|だい} の {上|うえ} の {一|ひと}つ{目|め} の {銀|ぎん} と つよく {引|ひ}き{合|あ}い ました！\nリラ の やさしい まほう の {歌|うた} が {聞|き}こえ、{遠|とお}く の {銀|ぎん} の {光|ひかり} も あつまって、{三|みっ}つ の しるし は {一|ひと}つ の あかるい「{銀|ぎん} の しるし」に もどり ます。\n\nマラコル の {黒|くろ}い ステッキ は {光|ひかり} に つつまれて こわれ、{赤|あか}い {月|つき} の きり も {朝|あさ} の {空|そら} へ {消|き}えて いき ました。\n{新|あたら}しい {朝|あさ} の {日|ひ} の {光|ひかり} が {王国|おうこく} {中|じゅう} を あかるく し、あなた は {友|とも}だち と とも に {笑顔|えがお} で {帰|かえ}り{道|みち} を {歩|ある}き ました。",
       "choices": [],
       "translationsFr": [
         "Lorsque vous levez bien haut l'anneau royal et la lumière d'argent réunie, le fragment posé sur l'autel s'arrache aussitôt à la fumée noire pour répondre à votre appel !",
@@ -1086,7 +1086,7 @@
       "endingBadgeEn": "Good Ending 2 · Chosen of the Ancient Dragon",
       "endingSummaryFr": "Fin secrète ! Ayant réussi l'épreuve du cœur dans la caverne, vous invoquez le Dragon d'Argent qui balaie Malakor sans violence inutile et scelle la paix pour mille ans.",
       "endingSummaryEn": "Secret Ending! Having passed the cavern trial of heart, you summon the Silver Dragon, who banishes Malakor's shadow and renews the ancient peace for a thousand years.",
-      "text": "あなた の よぶ 声 に 答えて、足もと の ゆか を やぶり 大きな 銀 の ドラゴン が 空 へ とびあがり ました！\nその すばらしい すがた に、マラコル は きょうふ で 動けなく なり ます。\n\nドラゴン の 静か な 銀 の 風 が、黒い きり と ステッキ を 一気 に 消し去り、われた「銀 の しるし」を 昔 の よう に 直し ました。\n「人 と ドラゴン が 信じる かぎり、アリア は 平和 で ある。」\n月 は やさしい 銀色 に もどり、あなた の 名 は 王国 の 歌 に 残る こと に なり ました。",
+      "text": "あなた の よぶ {声|こえ} に {答|こた}えて、{足|あし}もと の ゆか を やぶり {大|おお}きな {銀|ぎん} の ドラゴン が {空|そら} へ とびあがり ました！\nその すばらしい すがた に、マラコル は きょうふ で {動|うご}けなく なり ます。\n\nドラゴン の {静|しず}か な {銀|ぎん} の {風|かぜ} が、{黒|くろ}い きり と ステッキ を {一気|いっき} に {消|け}し{去|さ}り、われた「{銀|ぎん} の しるし」を {昔|むかし} の よう に {直|なお}し ました。\n「{人|ひと} と ドラゴン が {信|しん}じる かぎり、アリア は {平和|へいわ} で ある。」\n{月|つき} は やさしい {銀色|ぎんいろ} に もどり、あなた の {名|な} は {王国|おうこく} の {歌|うた} に {残|のこ}る こと に なり ました。",
       "choices": [],
       "translationsFr": [
         "En réponse à votre appel, le grand Dragon d'Argent surgit des profondeurs et déploie ses ailes majestueuses sous les voûtes !",
@@ -1118,7 +1118,7 @@
       "endingBadgeEn": "Neutral Ending · Quiet Sentinel",
       "endingSummaryFr": "Vous avez empêché la chute du royaume au prix d'un lourd sacrifice : le Sceau reste incomplet et vous veillez désormais dans l'ombre à la frontière des brumes.",
       "endingSummaryEn": "You saved the kingdom from total ruin at a heavy cost: the Seal remains incomplete, and you now watch alone over the misty borderlands.",
-      "text": "あなた と 友だち の ゆうき で マラコル の 計画 は 止まり、王 の 町 の 人々 は 助けられ ました。\nしかし「銀 の しるし」は まだ 三つ ぜんぶ あつまる こと が でき ず、町 の 外 には すこし だけ 暗い きり が 残り ました。\n\n春 が 来る まで、あなた は ひとり とりで に 残り、町 を 守る 静か な 見はり に なる こと を 選び ました。\n遠い ほし を 見上げながら、いつ か また 完全 な 銀 の 光 が もどる 日 を 信じ て い ます。",
+      "text": "あなた と {友|とも}だち の ゆうき で マラコル の {計画|けいかく} は {止|と}まり、{王|おう} の {町|まち} の {人々|ひとびと} は {助|たす}けられ ました。\nしかし「{銀|ぎん} の しるし」は まだ {三|みっ}つ ぜんぶ あつまる こと が でき ず、{町|まち} の {外|そと} には すこし だけ {暗|くら}い きり が {残|のこ}り ました。\n\n{春|はる} が {来|く}る まで、あなた は ひとり とりで に {残|のこ}り、{町|まち} を {守|まも}る {静|しず}か な {見|み}はり に なる こと を {選|えら}び ました。\n{遠|とお}い ほし を {見上|みあ}げながら、いつ か また {完全|かんぜん} な {銀|ぎん} の {光|ひかり} が もどる {日|ひ} を {信|しん}じ て い ます。",
       "choices": [],
       "translationsFr": [
         "Grâce à votre courage et à celui de vos compagnons, le plan de Malakor échoue et les habitants de la capitale sont saufs.",
@@ -1148,7 +1148,7 @@
       "endingBadgeEn": "Bad Ending 1 · Prisoner of the Mist",
       "endingSummaryFr": "Repéré(e) dans les cachots, vous n'atteignez jamais la salle du trône : à minuit, Malakor achève son sort et Aria disparaît sous une brume éternelle.",
       "endingSummaryEn": "Caught in the dungeons, you never reach the throne room: at midnight Malakor completes his dark spell and Aria vanishes beneath eternal mist.",
-      "text": "大きい 音 を 聞きつけた 暗い よろい の ナイト たち が 一気 に あつまり、あなた も レオン も つかまって しまい ました。\n冷たい 地下 で、時計 が 夜 十二時 を しらせる 音 が 遠く で 鳴り ます。\n\nもうすぐ 上 の 部屋 から おそろしい 音 が 聞こえ、まど の 外 は こい 黒い きり に つつまれ ました。\n銀 の しるし は もう 光らず、アリア 王国 は 長い 明けない 夜 の 中 へ しずんで いき ました。",
+      "text": "{大|おお}きい {音|おと} を {聞|き}きつけた {暗|くら}い よろい の ナイト たち が {一気|いっき} に あつまり、あなた も レオン も つかまって しまい ました。\n{冷|つめ}たい {地下|ちか} で、{時計|とけい} が {夜|よる} {十二時|じゅうにじ} を しらせる {音|おと} が {遠|とお}く で {鳴|な}り ます。\n\nもうすぐ {上|うえ} の {部屋|へや} から おそろしい {音|おと} が {聞|き}こえ、まど の {外|そと} は こい {黒|くろ}い きり に つつまれ ました。\n{銀|ぎん} の しるし は もう {光|ひか}らず、アリア {王国|おうこく} は {長|なが}い {明|あ}けない {夜|よる} の {中|なか} へ しずんで いき ました。",
       "choices": [],
       "translationsFr": [
         "Alertés par le vacarme, les chevaliers en armure noire accourent en masse et vous capturent ainsi que Léon.",
@@ -1178,7 +1178,7 @@
       "endingBadgeEn": "Bad Ending 2 · Wrath of Ashes",
       "endingSummaryFr": "En attaquant sans la protection du Sceau d'Argent ou en trahissant le Dragon, vous laissez Malakor libérer un feu incontrôlable qui réduit la citadelle en cendres.",
       "endingSummaryEn": "Attacking recklessly without the Silver Seal's protection or betraying the Dragon allows Malakor to unleash uncontrollable fire that reduces the citadel to ashes.",
-      "text": "守り の 銀 の 光 が ない まま 飛び出した あなた を、マラコル の 黒い ステッキ が やすやす と はね返し ました！\n「ばか な 者 よ！ もう だれ も わし を 止められぬ！」\n\nこわされた 銀 の しるし が 黒く なり、山 の 下 から おこった ドラゴン の 赤い 火 が 部屋 いっぱい に あがり ます。\n高い 石 の 建物 も 王 の 部屋 も 火 と はい に つつまれ、あなた の 旅 は 悲しい おわり を むかえ ました。",
+      "text": "{守|まも}り の {銀|ぎん} の {光|ひかり} が ない まま {飛|と}び{出|だ}した あなた を、マラコル の {黒|くろ}い ステッキ が やすやす と はね{返|かえ}し ました！\n「ばか な {者|もの} よ！ もう だれ も わし を {止|と}められぬ！」\n\nこわされた {銀|ぎん} の しるし が {黒|くろ}く なり、{山|やま} の {下|した} から おこった ドラゴン の {赤|あか}い {火|ひ} が {部屋|へや} いっぱい に あがり ます。\n{高|たか}い {石|いし} の {建物|たてもの} も {王|おう} の {部屋|へや} も {火|ひ} と はい に つつまれ、あなた の {旅|たび} は {悲|かな}しい おわり を むかえ ました。",
       "choices": [],
       "translationsFr": [
         "En chargeant sans la protection de la lumière d'argent, vous êtes aussitôt repoussé(e) par le bâton ténébreux de Malakor !",

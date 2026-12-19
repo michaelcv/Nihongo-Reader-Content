@@ -32,8 +32,12 @@
       "kanji": "田中",
       "reading": "たなか",
       "pos": "Nom propre",
-      "meaningFr": ["Tanaka (nom de famille japonais)"],
-      "meaningEn": ["Tanaka (Japanese surname)"],
+      "meaningFr": [
+        "Tanaka (nom de famille japonais)"
+      ],
+      "meaningEn": [
+        "Tanaka (Japanese surname)"
+      ],
       "notes": "Dans le texte, « たなか » est le nom de famille Tanaka (découpé à tort en た + なか par l'analyseur, et non 中 « à l'intérieur »)."
     },
     {
@@ -41,8 +45,12 @@
       "basicForm": "トマ",
       "reading": "とま",
       "pos": "Nom propre",
-      "meaningFr": ["Thomas (prénom masculin)"],
-      "meaningEn": ["Thomas (male given name)"]
+      "meaningFr": [
+        "Thomas (prénom masculin)"
+      ],
+      "meaningEn": [
+        "Thomas (male given name)"
+      ]
     },
     {
       "word": "わたし",
@@ -51,8 +59,14 @@
       "reading": "わたし",
       "pos": "Pronom",
       "jlpt": "N5",
-      "meaningFr": ["je", "moi"],
-      "meaningEn": ["I", "me"],
+      "meaningFr": [
+        "je",
+        "moi"
+      ],
+      "meaningEn": [
+        "I",
+        "me"
+      ],
       "notes": "Pronom personnel neutre et poli (employé aussi bien par les hommes que par les femmes dans le registre poli です/ます)."
     },
     {
@@ -62,8 +76,16 @@
       "reading": "すき",
       "pos": "Adjectif -na",
       "jlpt": "N5",
-      "meaningFr": ["aimer", "apprécier", "favori"],
-      "meaningEn": ["like", "fond of", "favorite"],
+      "meaningFr": [
+        "aimer",
+        "apprécier",
+        "favori"
+      ],
+      "meaningEn": [
+        "like",
+        "fond of",
+        "favorite"
+      ],
       "notes": "Ici 好き (aimer/apprécier), et non 隙 (brèche/interstice)."
     },
     {
@@ -73,8 +95,14 @@
       "reading": "はじめまして",
       "pos": "Interjection",
       "jlpt": "N5",
-      "meaningFr": ["enchanté(e)", "ravi(e) de faire votre connaissance"],
-      "meaningEn": ["nice to meet you", "pleased to meet you"]
+      "meaningFr": [
+        "enchanté(e)",
+        "ravi(e) de faire votre connaissance"
+      ],
+      "meaningEn": [
+        "nice to meet you",
+        "pleased to meet you"
+      ]
     },
     {
       "word": "おねがい",
@@ -83,8 +111,16 @@
       "reading": "おねがい",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["demande", "requête", "s'il vous plaît (dans おねがいします)"],
-      "meaningEn": ["request", "favor", "please (in onegaishimasu)"],
+      "meaningFr": [
+        "demande",
+        "requête",
+        "s'il vous plaît (dans おねがいします)"
+      ],
+      "meaningEn": [
+        "request",
+        "favor",
+        "please (in onegaishimasu)"
+      ],
       "notes": "Employé dans la formule de politesse « よろしく おねがい します » (ravi de faire votre connaissance)."
     },
     {
@@ -94,8 +130,16 @@
       "reading": "こと",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["fait (de faire quelque chose)", "chose (abstraite)", "action"],
-      "meaningEn": ["thing", "matter", "nominalizer (the act of doing)"],
+      "meaningFr": [
+        "fait (de faire quelque chose)",
+        "chose (abstraite)",
+        "action"
+      ],
+      "meaningEn": [
+        "thing",
+        "matter",
+        "nominalizer (the act of doing)"
+      ],
       "notes": "Ici 事 sert à nominaliser un verbe (ex. 見る こと = regarder / le fait de regarder), et non 琴 (l'instrument koto)."
     },
     {
@@ -103,8 +147,12 @@
       "basicForm": "トマ・ベルナール",
       "reading": "とま・べるなーる",
       "pos": "Nom propre",
-      "meaningFr": ["Thomas Bernard (prénom et nom)"],
-      "meaningEn": ["Thomas Bernard (full name)"]
+      "meaningFr": [
+        "Thomas Bernard (prénom et nom)"
+      ],
+      "meaningEn": [
+        "Thomas Bernard (full name)"
+      ]
     },
     {
       "word": "ござる",
@@ -112,8 +160,12 @@
       "reading": "ござる",
       "pos": "Verbe",
       "jlpt": "N5",
-      "meaningFr": ["être, y avoir (verbe très poli, utilisé dans ございます)"],
-      "meaningEn": ["to be, to exist (polite form used in gozaimasu)"],
+      "meaningFr": [
+        "être, y avoir (verbe très poli, utilisé dans ございます)"
+      ],
+      "meaningEn": [
+        "to be, to exist (polite form used in gozaimasu)"
+      ],
       "notes": "Forme de base de « ございます » dans « ありがとう ございます » (merci beaucoup)."
     },
     {
@@ -122,8 +174,12 @@
       "reading": "て",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["particule de liaison verbale (forme en -te, ex. して います = être en train de faire)"],
-      "meaningEn": ["conjunctive particle (-te form linking verbs, e.g., shite imasu)"],
+      "meaningFr": [
+        "particule de liaison verbale (forme en -te, ex. して います = être en train de faire)"
+      ],
+      "meaningEn": [
+        "conjunctive particle (-te form linking verbs, e.g., shite imasu)"
+      ],
       "notes": "Ici particule conjonctive de la forme en -て (et non la particule familière って « tu as dit / il a dit »)."
     },
     {
@@ -133,8 +189,16 @@
       "reading": "きく",
       "pos": "Verbe godan",
       "jlpt": "N5",
-      "meaningFr": ["écouter", "entendre", "demander"],
-      "meaningEn": ["to listen", "to hear", "to ask"],
+      "meaningFr": [
+        "écouter",
+        "entendre",
+        "demander"
+      ],
+      "meaningEn": [
+        "to listen",
+        "to hear",
+        "to ask"
+      ],
       "notes": "Ici 聞く (écouter, ex. ラジオ を きく), et non 効く (être efficace)."
     },
     {
@@ -144,8 +208,16 @@
       "reading": "だいすき",
       "pos": "Adjectif -na",
       "jlpt": "N5",
-      "meaningFr": ["adorer", "aimer énormément", "préférer par-dessus tout"],
-      "meaningEn": ["love very much", "adore", "be very fond of"]
+      "meaningFr": [
+        "adorer",
+        "aimer énormément",
+        "préférer par-dessus tout"
+      ],
+      "meaningEn": [
+        "love very much",
+        "adore",
+        "be very fond of"
+      ]
     },
     {
       "word": "はなしましょう",
@@ -154,12 +226,16 @@
       "reading": "はなす",
       "pos": "Verbe godan",
       "jlpt": "N5",
-      "meaningFr": ["parler, discuter (ici « parlons / discutons », forme en -ましょう)"],
-      "meaningEn": ["to speak, to talk (here \"let's talk\", polite volitional form)"],
+      "meaningFr": [
+        "parler, discuter (ici « parlons / discutons », forme en -ましょう)"
+      ],
+      "meaningEn": [
+        "to speak, to talk (here \"let's talk\", polite volitional form)"
+      ],
       "notes": "Forme polie d'invitation (-ましょう) du verbe 話す (はなす)."
     }
   ],
-  "text": "たなか：はじめまして！わたし は たなか です。日本 の 人 です。よろしく おねがい します。\n\nトマ：はじめまして、たなか さん！わたし の 名前 は トマ・ベルナール です。フランス から 来ました。\n\nたなか：トマ さん、日本語 が とても じょうず ですね！学生 ですか。\n\nトマ：ありがとう ございます。はい、大学 で 日本語 と えいご を べんきょう して います。\n\nたなか：そうですか。トマ さん は 何 が すき ですか。\n\nトマ：わたし は えいが を 見る こと と、ラジオ を きく こと が すき です。うた も だいすき です。\n\nたなか：いい ですね！わたし も うた が すき ですよ。また いっしょ に はなしましょう。\n\nトマ：はい！どうぞ よろしく おねがい します！",
+  "text": "たなか：はじめまして！わたし は たなか です。{日本|にほん} の {人|ひと} です。よろしく おねがい します。\n\nトマ：はじめまして、たなか さん！わたし の {名前|なまえ} は トマ・ベルナール です。フランス から {来|き}ました。\n\nたなか：トマ さん、{日本語|にほんご} が とても じょうず ですね！{学生|がくせい} ですか。\n\nトマ：ありがとう ございます。はい、{大学|だいがく} で {日本語|にほんご} と えいご を べんきょう して います。\n\nたなか：そうですか。トマ さん は {何|なに} が すき ですか。\n\nトマ：わたし は えいが を {見|み}る こと と、ラジオ を きく こと が すき です。うた も だいすき です。\n\nたなか：いい ですね！わたし も うた が すき ですよ。また いっしょ に はなしましょう。\n\nトマ：はい！どうぞ よろしく おねがい します！",
   "translationsFr": [
     "Tanaka : « Enchanté ! Je suis Tanaka. Je suis japonais. Ravi de faire votre connaissance. »",
     "",

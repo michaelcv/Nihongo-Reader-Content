@@ -25,7 +25,7 @@
   "descriptionFr": "Une mise en situation indispensable au niveau JLPT N4 : décrire ses symptômes chez le médecin (maux de tête, fièvre, gorge), comprendre les recommandations (〜たほうがいい) et la prise de médicaments.",
   "descriptionEn": "An essential JLPT N4 real-life scenario: describing symptoms at a clinic (headache, fever, sore throat), understanding medical advice (~ta hou ga ii), and taking prescribed medicine.",
   "imageUrl": "images/clinic_pharmacy_n4_1794867092383.jpg",
-  "text": "医者：今日は どう しましたか。\n\nわたし：きのう の 夜 から、あたま が いたくて、ねつ も 少し あります。のど も いたいです。\n\n医者：そうですか。せき も 出ますか。ねつ は どのぐらい ありましたか。\n\nわたし：けさ は 三十七度 はん ぐらい ありました。ごはん も あまり 食べられません。\n\n医者：ちょっと 口 を あけて ください。……うん、かぜ ですね。あまり むり を しない ほうが いい ですよ。\n\nわたし：はい。あした の 仕事 は 休んだ ほうが いい ですか。\n\n医者：そうですね。二、三日 家 で ゆっくり 休んで ください。それから、食事 の あと で この くすり を のんで ください。\n\nわたし：わかりました。あたたかい お茶 や 水 を たくさん のんでも いい ですか。\n\n医者：はい、その ほうが 早く よくなりますよ。お大事 に。\n\nわたし：どうも ありがとう ございました。",
+  "text": "{医者|いしゃ}：{今日|きょう}は どう しましたか。\n\nわたし：きのう の {夜|よる} から、あたま が いたくて、ねつ も {少|すこ}し あります。のど も いたいです。\n\n{医者|いしゃ}：そうですか。せき も {出|で}ますか。ねつ は どのぐらい ありましたか。\n\nわたし：けさ は {三十七度|さんじゅうななど} はん ぐらい ありました。ごはん も あまり {食|た}べられません。\n\n{医者|いしゃ}：ちょっと {口|くち} を あけて ください。……うん、かぜ ですね。あまり むり を しない ほうが いい ですよ。\n\nわたし：はい。あした の {仕事|しごと} は {休|やす}んだ ほうが いい ですか。\n\n{医者|いしゃ}：そうですね。{二|に}、{三日|みっか} {家|いえ} で ゆっくり {休|やす}んで ください。それから、{食事|しょくじ} の あと で この くすり を のんで ください。\n\nわたし：わかりました。あたたかい お{茶|ちゃ} や {水|みず} を たくさん のんでも いい ですか。\n\n{医者|いしゃ}：はい、その ほうが {早|はや}く よくなりますよ。お{大事|だいじ} に。\n\nわたし：どうも ありがとう ございました。",
   "translationsFr": [
     "Médecin : « Qu'est-ce qui vous amène aujourd'hui ? »",
     "",

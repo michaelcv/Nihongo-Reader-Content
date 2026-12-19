@@ -37,7 +37,7 @@
       "titleFr": "Chapitre 1 : La gare nocturne et le train bleu",
       "titleEn": "Chapter 1: The Night Station and Blue Train",
       "imageUrl": "images/kyoto_train_station_1795335518594.jpg",
-      "text": "夜 の 十時 ごろ、あなた は きり の ある 静か な 駅 に 来ました。\nあたたかい 明かり の 下 に、京都 へ 行く 青い 夜 の 電車 が 止まって います。\n\n「この 電車 は あと 三分 で 出ます。」と、駅 の 声 が 聞こえました。\nきっぷ を 見る と、あなた の せき は 四ばん の 電車 の 中 に あります。\nでも、前 の ほう に ある あかるい お茶 の へや も とても 気持ち よさそうです。",
+      "text": "{夜|よる} の {十時|じゅうじ} ごろ、あなた は きり の ある {静|しず}か な {駅|えき} に {来|き}ました。\nあたたかい {明|あ}かり の {下|した} に、{京都|きょうと} へ {行|い}く {青|あお}い {夜|よる} の {電車|でんしゃ} が {止|と}まって います。\n\n「この {電車|でんしゃ} は あと {三分|さんぷん} で {出|で}ます。」と、{駅|えき} の {声|こえ} が {聞|き}こえました。\nきっぷ を {見|み}る と、あなた の せき は {四|よん}ばん の {電車|でんしゃ} の {中|なか} に あります。\nでも、{前|まえ} の ほう に ある あかるい お{茶|ちゃ} の へや も とても {気持|きも}ち よさそうです。",
       "choices": [
         {
           "id": "c_board_cabin",
@@ -82,7 +82,7 @@
       "titleFr": "Chapitre 2 : Le paquet bleu et la vieille lettre",
       "titleEn": "Chapter 2: The Blue Parcel and Folded Letter",
       "imageUrl": "images/kyoto_train_cabin_1795335520347.jpg",
-      "text": "電車 が 静か に うごき 始めました。外 は 雨 で、暗い 山 が 見えます。\nあなた が せき に すわろう と した とき、つくえ の 上 に もの が ある の に 気 が つきました。\n\nだれ か が 青い ぬの の つつみ と、白い てがみ を わすれて 行った ようです。\nまわり に は ほか の おきゃくさん は いません。",
+      "text": "{電車|でんしゃ} が {静|しず}か に うごき {始|はじ}めました。{外|そと} は {雨|あめ} で、{暗|くら}い {山|やま} が {見|み}えます。\nあなた が せき に すわろう と した とき、つくえ の {上|うえ} に もの が ある の に {気|き} が つきました。\n\nだれ か が {青|あお}い ぬの の つつみ と、{白|しろ}い てがみ を わすれて {行|い}った ようです。\nまわり に は ほか の おきゃくさん は いません。",
       "choices": [
         {
           "id": "c_read_letter",
@@ -125,7 +125,7 @@
       "titleFr": "Chapitre 3 : Le message important de la lettre",
       "titleEn": "Chapter 3: The Important Message in the Letter",
       "imageUrl": "images/kyoto_train_cabin_1795335520347.jpg",
-      "text": "てがみ に は、きれい な 字 で こう かいて ありました。\n「京都 の はやし おばあさん へ。あした の 朝 の おまつり で つかう 大切 な もの を おくります。朝 六時 に 駅 で お待ち ください。」\n\nその とき、電車 が ゆっくり 止まり ました。雨 の 中 の 小さな いなか の 駅 です。\nまど から 外 を 見る と、あかい かさ を 持った 人 が いそいで 走って います。あの 人 の もの でしょうか？",
+      "text": "てがみ に は、きれい な {字|じ} で こう かいて ありました。\n「{京都|きょうと} の はやし おばあさん へ。あした の {朝|あさ} の おまつり で つかう {大切|たいせつ} な もの を おくります。{朝|あさ} {六時|ろくじ} に {駅|えき} で お{待|ま}ち ください。」\n\nその とき、{電車|でんしゃ} が ゆっくり {止|と}まり ました。{雨|あめ} の {中|なか} の {小|ちい}さな いなか の {駅|えき} です。\nまど から {外|そと} を {見|み}る と、あかい かさ を {持|も}った {人|ひと} が いそいで {走|はし}って います。あの {人|ひと} の もの でしょうか？",
       "choices": [
         {
           "id": "c_step_out_check",
@@ -168,7 +168,7 @@
       "titleFr": "Chapitre 4 : La petite gare sous la pluie",
       "titleEn": "Chapter 4: The Little Station in the Rain",
       "imageUrl": "images/kyoto_rainy_detour_1795335520727.jpg",
-      "text": "あなた は つつみ を 持って、つめたい 雨 の ホーム に おり ました。\nしかし、走って いた 人 に きく と、「いいえ、わたし の では ありませんよ。」と 言いました。\n\nその とき、「ピピーッ！」と 電車 の 音 が 聞こえて、ドア が しまり 始めました！\nあと 少し で 電車 が 出て しまいます！",
+      "text": "あなた は つつみ を {持|も}って、つめたい {雨|あめ} の ホーム に おり ました。\nしかし、{走|はし}って いた {人|ひと} に きく と、「いいえ、わたし の では ありませんよ。」と {言|い}いました。\n\nその とき、「ピピーッ！」と {電車|でんしゃ} の {音|おと} が {聞|き}こえて、ドア が しまり {始|はじ}めました！\nあと {少|すこ}し で {電車|でんしゃ} が {出|で}て しまいます！",
       "choices": [
         {
           "id": "c_run_back_train",
@@ -211,7 +211,7 @@
       "titleFr": "Chapitre 2 : Le thé chaud et l'employé du train",
       "titleEn": "Chapter 2: Warm Tea and the Train Attendant",
       "imageUrl": "images/kyoto_dining_car_1795335520858.jpg",
-      "text": "前 の へや に 入る と、いい お茶 の におい が して、とても あたたかいです。\nしろい てぶくろ を した 電車 の 人 が 時計 を 見ながら、やさしく 話しかけました。\n\n「こんばんは。京都 まで ご旅行 ですか？\nさっき、四ばん の へや に おきゃくさん が 大切 な 青い つつみ を わすれた かも しれません。」",
+      "text": "{前|まえ} の へや に {入|はい}る と、いい お{茶|ちゃ} の におい が して、とても あたたかいです。\nしろい てぶくろ を した {電車|でんしゃ} の {人|ひと} が {時計|とけい} を {見|み}ながら、やさしく {話|はな}しかけました。\n\n「こんばんは。{京都|きょうと} まで ご{旅行|りょこう} ですか？\nさっき、{四|よん}ばん の へや に おきゃくさん が {大切|たいせつ} な {青|あお}い つつみ を わすれた かも しれません。」",
       "choices": [
         {
           "id": "c_check_car4",
@@ -254,7 +254,7 @@
       "titleFr": "Chapitre 3 : Le paquet bleu sur la table",
       "titleEn": "Chapter 3: The Blue Parcel on the Table",
       "imageUrl": "images/kyoto_train_cabin_1795335520347.jpg",
-      "text": "四ばん の へや へ もどる と、つくえ の 上 に ほんとう に 青い つつみ と てがみ が ありました！\nてがみ に は「朝 六時 に 京都 の 駅 で はやし おばあさん に わたして ください」と かいて あります。",
+      "text": "{四|よん}ばん の へや へ もどる と、つくえ の {上|うえ} に ほんとう に {青|あお}い つつみ と てがみ が ありました！\nてがみ に は「{朝|あさ} {六時|ろくじ} に {京都|きょうと} の {駅|えき} で はやし おばあさん に わたして ください」と かいて あります。",
       "choices": [
         {
           "id": "c_bring_to_conductor",
@@ -291,7 +291,7 @@
       "titleFr": "Chapitre 4 : Sérénité sous le clair de lune",
       "titleEn": "Chapter 4: Peace Under the Moonlight",
       "imageUrl": "images/kyoto_dining_car_1795335520858.jpg",
-      "text": "あなた が 青い つつみ と てがみ を 見せる と、電車 の 人 は ほっと して えがお に なりました。\n「ありがとう ございます！ はやし おばあさん は わたしたち も よく 知って いる 有名 な 人 です。\n朝 六時 に 京都 に ついたら、いっしょに 駅 の 出口 まで とどけましょう。あたたかい お茶 を どうぞ。」",
+      "text": "あなた が {青|あお}い つつみ と てがみ を {見|み}せる と、{電車|でんしゃ} の {人|ひと} は ほっと して えがお に なりました。\n「ありがとう ございます！ はやし おばあさん は わたしたち も よく {知|し}って いる {有名|ゆうめい} な {人|ひと} です。\n{朝|あさ} {六時|ろくじ} に {京都|きょうと} に ついたら、いっしょに {駅|えき} の {出口|でぐち} まで とどけましょう。あたたかい お{茶|ちゃ} を どうぞ。」",
       "choices": [
         {
           "id": "c_arrive_dawn",
@@ -328,7 +328,7 @@
       "endingBadgeEn": "Perfect Ending · Kind Traveler (やさしい 旅人)",
       "endingSummaryFr": "Félicitations ! Grâce à votre attention et à votre coopération avec le personnel du train, grand-mère Hayashi a récupéré son précieux paquet dès l'aube à Kyoto.",
       "endingSummaryEn": "Congratulations! Thanks to your care and teamwork with the train attendant, Grandmother Hayashi received her treasured parcel at sunrise in Kyoto.",
-      "text": "朝 六時、電車 は きれいな 朝日 に つつまれた 京都 の 駅 に つきました。\nさくら の さく ホーム で、着物 を 着た やさしい おばあさん が 待って いました。\n\n「まあ！ これ が ないと きょう の おまつり が できませんでした。ほんとう に ありがとう！」\nおばあさん は とても よろこんで、あなた に 京都 の おいしい おかし を くれました。\nきれいな 古い おてら を 見ながら、あなた の 京都 の 旅 は たのしく 始まりました！",
+      "text": "{朝|あさ} {六時|ろくじ}、{電車|でんしゃ} は きれいな {朝日|あさひ} に つつまれた {京都|きょうと} の {駅|えき} に つきました。\nさくら の さく ホーム で、{着物|きもの} を {着|き}た やさしい おばあさん が {待|ま}って いました。\n\n「まあ！ これ が ないと きょう の おまつり が できませんでした。ほんとう に ありがとう！」\nおばあさん は とても よろこんで、あなた に {京都|きょうと} の おいしい おかし を くれました。\nきれいな {古|ふる}い おてら を {見|み}ながら、あなた の {京都|きょうと} の {旅|たび} は たのしく {始|はじ}まりました！",
       "choices": [],
       "translationsFr": [
         "À six heures du matin, le train arrive en gare de Kyoto baignée d'un superbe soleil levant.",
@@ -361,7 +361,7 @@
       "endingBadgeEn": "Good Ending · Morning Messenger (朝 の おくりもの)",
       "endingSummaryFr": "Vous avez veillé sur le paquet toute la nuit et l'avez remis en main propre à grand-mère Hayashi dès votre arrivée à Kyoto.",
       "endingSummaryEn": "You kept the parcel safe all night and personally delivered it to Grandmother Hayashi upon arriving in Kyoto.",
-      "text": "夜 の あいだ、あなた は 青い つつみ を 大切 に 持って いました。\n朝、京都 の 駅 に おりる と、少し しんぱいそう な おばあさん が まわり を 見て います。\n\nあなた が「はやし さん ですか？ これ を おもち しました。」と わたす と、おばあさん の かお が ぱっと あかるく なりました。\n「なんと やさしい わかい 人 でしょう！」\n朝 の きれいな 空 の 下 で、すてき な 一日 が 始まります。",
+      "text": "{夜|よる} の あいだ、あなた は {青|あお}い つつみ を {大切|たいせつ} に {持|も}って いました。\n{朝|あさ}、{京都|きょうと} の {駅|えき} に おりる と、{少|すこ}し しんぱいそう な おばあさん が まわり を {見|み}て います。\n\nあなた が「はやし さん ですか？ これ を おもち しました。」と わたす と、おばあさん の かお が ぱっと あかるく なりました。\n「なんと やさしい わかい {人|ひと} でしょう！」\n{朝|あさ} の きれいな {空|そら} の {下|した} で、すてき な {一日|いちにち} が {始|はじ}まります。",
       "choices": [],
       "translationsFr": [
         "Tout au long de la nuit, vous avez précieusement gardé le paquet bleu avec vous.",
@@ -394,7 +394,7 @@
       "endingBadgeEn": "Neutral Ending · Peaceful Night (静か な 旅)",
       "endingSummaryFr": "Vous avez bien dormi jusqu'à Kyoto sans intervenir. Le voyage s'est bien passé, même si le mystère du paquet reste entier.",
       "endingSummaryEn": "You slept soundly all the way to Kyoto without getting involved. A pleasant trip, though the mystery of the parcel remains unsolved.",
-      "text": "あたたかい お茶 を 飲んだ あと、あなた は ぐっすり ねむりました。\n気 が つく と、外 は あかるく なって いて、電車 は 京都 に ついて いました。\n\nホーム へ おりる と、さっき の 電車 の 人 が 遠く で おばあさん と 話して いる の が 見えました。\nだれ か が 青い つつみ を 見つけた の でしょう。\nあなた も 新しい 朝 の 京都 の まち へ 歩き 始めました。",
+      "text": "あたたかい お{茶|ちゃ} を {飲|の}んだ あと、あなた は ぐっすり ねむりました。\n{気|き} が つく と、{外|そと} は あかるく なって いて、{電車|でんしゃ} は {京都|きょうと} に ついて いました。\n\nホーム へ おりる と、さっき の {電車|でんしゃ} の {人|ひと} が {遠|とお}く で おばあさん と {話|はな}して いる の が {見|み}えました。\nだれ か が {青|あお}い つつみ を {見|み}つけた の でしょう。\nあなた も {新|あたら}しい {朝|あさ} の {京都|きょうと} の まち へ {歩|ある}き {始|はじ}めました。",
       "choices": [],
       "translationsFr": [
         "Après avoir bu votre thé chaud, vous vous êtes profondément endormi.",
@@ -427,7 +427,7 @@
       "endingBadgeEn": "Unexpected Detour · Missed Train (とまった 旅)",
       "endingSummaryFr": "Le train de nuit est reparti sans vous dans la nuit pluvieuse ! Il faudra attendre le premier train du matin pour rejoindre Kyoto.",
       "endingSummaryEn": "The night train departed without you into the rainy night! You'll have to wait until the first morning train to reach Kyoto.",
-      "text": "ドア が しまって、夜 の 電車 は きり の 中 へ ゆっくり 走って 行きました。\n赤く 光る 電車 の 後ろ が、遠く の 山 の むこう に きえて 行きます。\n\n駅 の 人 は やさしく わらって、「つぎ の 電車 は 朝 六時 です。どうぞ ここ で まって ください。」と 言いました。\n手 の 中 に のこった 青い つつみ を 見ながら、あなた は 朝 の 電車 を 静か に 待つ こと に しました。",
+      "text": "ドア が しまって、{夜|よる} の {電車|でんしゃ} は きり の {中|なか} へ ゆっくり {走|はし}って {行|い}きました。\n{赤|あか}く {光|ひか}る {電車|でんしゃ} の {後|うし}ろ が、{遠|とお}く の {山|やま} の むこう に きえて {行|い}きます。\n\n{駅|えき} の {人|ひと} は やさしく わらって、「つぎ の {電車|でんしゃ} は {朝|あさ} {六時|ろくじ} です。どうぞ ここ で まって ください。」と {言|い}いました。\n{手|て} の {中|なか} に のこった {青|あお}い つつみ を {見|み}ながら、あなた は {朝|あさ} の {電車|でんしゃ} を {静|しず}か に {待|ま}つ こと に しました。",
       "choices": [],
       "translationsFr": [
         "Les portes se referment, et le train de nuit s'éloigne doucement dans la brume.",

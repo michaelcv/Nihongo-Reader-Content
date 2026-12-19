@@ -38,7 +38,7 @@
       "summaryFr": "Un gentil couple âgé aime comme son enfant un petit chien blanc nommé Shiro. Un jour, Shiro creuse le jardin et leur fait découvrir un trésor de pièces d'or.",
       "summaryEn": "A kind elderly couple loves a fluffy white dog named Shiro like their own child. One day, Shiro digs in the garden and leads them to gleaming gold coins.",
       "imageUrl": "images/hanasaka_gold_1795248327923.jpg",
-      "text": "むかし、ある むら に、心 の やさしい おじいさん と おばあさん が 住んで いました。\nふたり には 子ども が いません でした から、「しろ」と いう 白い 犬 を 子ども の ように 大切 に そだてて いました。\n\nある はれ た 日、おじいさん が はたけ で はたらいて いる と、しろ が 急 に なき始めました。\n「ここ ほれ、ワンワン！ ここ ほれ、ワンワン！」\nおじいさん が ふしぎ に 思って そこ を ほって みる と、土 の 中 から キラキラ ひかる こばん が たくさん 出て 来ました。\n\n「まあ、なんて すばらしい こと でしょう！」と おばあさん も とても よろこびました。\nふたり は しろ に おいしい ごちそう を あげて、近所 の 人 にも お金 を わけて あげました。",
+      "text": "むかし、ある むら に、{心|こころ} の やさしい おじいさん と おばあさん が {住|す}んで いました。\nふたり には {子|こ}ども が いません でした から、「しろ」と いう {白|しろ}い {犬|いぬ} を {子|こ}ども の ように {大切|たいせつ} に そだてて いました。\n\nある はれ た {日|ひ}、おじいさん が はたけ で はたらいて いる と、しろ が {急|きゅう} に なき{始|はじ}めました。\n「ここ ほれ、ワンワン！ ここ ほれ、ワンワン！」\nおじいさん が ふしぎ に {思|おも}って そこ を ほって みる と、{土|つち} の {中|なか} から キラキラ ひかる こばん が たくさん {出|で}て {来|き}ました。\n\n「まあ、なんて すばらしい こと でしょう！」と おばあさん も とても よろこびました。\nふたり は しろ に おいしい ごちそう を あげて、{近所|きんじょ} の {人|ひと} にも お{金|かね} を わけて あげました。",
       "translationsFr": [
         "Il y a bien longtemps, dans un village, vivaient un vieil homme et une vieille femme au cœur bon.",
         "Comme ils n'avaient pas d'enfants, ils élevaient avec amour un petit chien blanc nommé « Shiro » comme leur propre fils.",
@@ -71,7 +71,7 @@
       "summaryFr": "Le voisin avide emprunte Shiro de force, mais ne trouve que des cailloux et des tessons. Par méchanceté, il s'en prend à Shiro ; le gentil couple plante un pin sur sa tombe.",
       "summaryEn": "The greedy neighbor forces Shiro to dig in his yard, finding only stones and broken pottery. After the neighbor harms Shiro, the grieving couple plants a pine sapling in his memory.",
       "imageUrl": "images/hanasaka_neighbor_1795248244479.jpg",
-      "text": "その 話 を 聞いた となり の よくばり な おじいさん は、うらやましく なりました。\n「おれの ところ でも たから を ほりださせよう。」と 言って、むり に しろ を つれて 帰りました。\nしかし、となり の 庭 を ほっても、出て 来た の は われた おさら や きたない いし ばかり でした。\n\nおこった となり の おじいさん は しろ を ひどく たたいて、かわいそうに しろ は 死んで しまいました。\nやさしい おじいさん と おばあさん は 毎日 なきながら、庭 に しろ の おはか を 作りました。\nそして、「しろ、いつ まで も わすれない よ。」と 言って、そこ に 小さな まつ の 木 を うえました。",
+      "text": "その {話|はなし} を {聞|き}いた となり の よくばり な おじいさん は、うらやましく なりました。\n「おれの ところ でも たから を ほりださせよう。」と {言|い}って、むり に しろ を つれて {帰|かえ}りました。\nしかし、となり の {庭|にわ} を ほっても、{出|で}て {来|き}た の は われた おさら や きたない いし ばかり でした。\n\nおこった となり の おじいさん は しろ を ひどく たたいて、かわいそうに しろ は {死|し}んで しまいました。\nやさしい おじいさん と おばあさん は {毎日|まいにち} なきながら、{庭|にわ} に しろ の おはか を {作|つく}りました。\nそして、「しろ、いつ まで も わすれない よ。」と {言|い}って、そこ に {小|ちい}さな まつ の {木|き} を うえました。",
       "translationsFr": [
         "En apprenant cette histoire, le vieux voisin cupide devint très envieux.",
         "« Je vais lui faire déterrer un trésor chez moi aussi ! » dit-il en emmenant Shiro de force chez lui.",
@@ -100,7 +100,7 @@
       "summaryFr": "Le petit pin grandit à vue d'œil. Une nuit, Shiro apparaît en rêve et demande qu'on taille un mortier dans son tronc : à chaque coup de pilon, il verse de l'or !",
       "summaryEn": "The pine sapling grows swiftly into a tall tree. Shiro appears in a dream asking them to carve a wooden mortar from it—and as they pound mochi, gold pours forth!",
       "imageUrl": "images/hanasaka_mortar_1795248244041.jpg",
-      "text": "すると ふしぎ な こと に、まつ の 木 は みるみる 大きくなって、りっぱ な 木 に なりました。\nある 夜、おじいさん の ゆめ に しろ が あらわれて、言いました。\n「おじいさん、この 木 を きって うす を 作り、おもち を ついて ください。」\n\nおじいさん は さっそく まつ の 木 で 大きな うす を 作りました。\nそして おばあさん と いっしょに おもち を つき始める と、うす の 中 から また キラキラ した こばん や たからもの が あふれ出て 来ました。\n「ありがとう、しろ！ きみ は まだ わたしたち を 見て いて くれる ん だ ね。」",
+      "text": "すると ふしぎ な こと に、まつ の {木|き} は みるみる {大|おお}きくなって、りっぱ な {木|き} に なりました。\nある {夜|よる}、おじいさん の ゆめ に しろ が あらわれて、{言|い}いました。\n「おじいさん、この {木|き} を きって うす を {作|つく}り、おもち を ついて ください。」\n\nおじいさん は さっそく まつ の {木|き} で {大|おお}きな うす を {作|つく}りました。\nそして おばあさん と いっしょに おもち を つき{始|はじ}める と、うす の {中|なか} から また キラキラ した こばん や たからもの が あふれ{出|で}て {来|き}ました。\n「ありがとう、しろ！ きみ は まだ わたしたち を {見|み}て いて くれる ん だ ね。」",
       "translationsFr": [
         "Chose incroyable, le petit pin grandit à vue d'œil et devint un arbre magnifique.",
         "Une nuit, Shiro apparut en rêve au vieil homme et lui dit :",
@@ -129,7 +129,7 @@
       "summaryFr": "Le voisin jaloux emprunte le mortier et, furieux de n'en tirer que des saletés, le brûle. Le gentil vieillard recueille les cendres, et Shiro lui souffle un nouveau secret.",
       "summaryEn": "Borrowing the mortar and getting only rubbish, the furious neighbor burns it to ashes. The gentle old man gathers the ashes, and Shiro whispers one more magical secret in a dream.",
       "imageUrl": "images/hanasaka_ashes_1795248245308.jpg",
-      "text": "それ を 知った となり の ふうふ は、また うす を かりて 行きました。\nでも、ふたり が つく と きたない ごみ ばかり 出る ので、おこって うす を 火 で やいて しまいました。\n\nかなしく なった やさしい おじいさん は、せめて はい だけ でも もらって 帰る こと に しました。\nその よる、また しろ が ゆめ の 中 で ささやきました。\n「おじいさん、その はい を かれた さくら の 木 に まいて ください。きっと きれい な 花 が さきます よ。」\nおじいさん は はい を かご に 大切 に 入れて、あさ を 待ちました。",
+      "text": "それ を {知|し}った となり の ふうふ は、また うす を かりて {行|い}きました。\nでも、ふたり が つく と きたない ごみ ばかり {出|で}る ので、おこって うす を {火|ひ} で やいて しまいました。\n\nかなしく なった やさしい おじいさん は、せめて はい だけ でも もらって {帰|かえ}る こと に しました。\nその よる、また しろ が ゆめ の {中|なか} で ささやきました。\n「おじいさん、その はい を かれた さくら の {木|き} に まいて ください。きっと きれい な {花|はな} が さきます よ。」\nおじいさん は はい を かご に {大切|たいせつ} に {入|い}れて、あさ を {待|ま}ちました。",
       "translationsFr": [
         "En apprenant cela, les voisins jaloux vinrent encore emprunter le mortier.",
         "Mais lorsqu'ils se mirent à piler, il n'en sortit que de vilains déchets ; furieux, ils jetèrent le mortier au feu et le brûlèrent.",
@@ -158,7 +158,7 @@
       "summaryFr": "Grimpé sur un cerisier sec devant le cortège du seigneur, le vieil homme répand les cendres en chantant : des nuages de fleurs de cerisier éclosent et émerveillent tout le pays !",
       "summaryEn": "Climbing a withered cherry tree as the feudal lord passes, the old man scatters the ashes in song—causing glorious clouds of pink sakura to bloom and delighting the entire land!",
       "imageUrl": "images/hanasaka_cover_1795248243984.jpg",
-      "text": "次 の 日、おじいさん は かれた さくら の 木 に のぼり、大きな こえ で うたいながら はい を まきました。\n「かれ木 に 花 を さかせましょう！」\nすると、冬 の さむい 空 に パッと ピンク色 の さくら が まんかい に なりました。\n\nちょうど そこ を とおりかかった りっぱ な とのさま は、おおよろこび で いいました。\n「おお、みごと だ！ おまえ こそ 日本一 の 花さか じいさん だ！」\nとのさま は おじいさん に たくさん の ごほうび を くれました。\n\nあと から まね を した となり の おじいさん は、はい が とのさま の 目 に 入って しかられて しまいました。\nやさしい おじいさん と おばあさん は、さくら の 花 に かこまれて、いつ まで も しあわせ に くらしました。",
+      "text": "{次|つぎ} の {日|ひ}、おじいさん は かれた さくら の {木|き} に のぼり、{大|おお}きな こえ で うたいながら はい を まきました。\n「かれ{木|き} に {花|はな} を さかせましょう！」\nすると、{冬|ふゆ} の さむい {空|そら} に パッと ピンク{色|いろ} の さくら が まんかい に なりました。\n\nちょうど そこ を とおりかかった りっぱ な とのさま は、おおよろこび で いいました。\n「おお、みごと だ！ おまえ こそ {日本一|にほんいち} の {花|はな}さか じいさん だ！」\nとのさま は おじいさん に たくさん の ごほうび を くれました。\n\nあと から まね を した となり の おじいさん は、はい が とのさま の {目|め} に {入|はい}って しかられて しまいました。\nやさしい おじいさん と おばあさん は、さくら の {花|はな} に かこまれて、いつ まで も しあわせ に くらしました。",
       "translationsFr": [
         "Le lendemain, le vieil homme grimpa sur un cerisier sec et répandit les cendres en chantant d'une voix forte :",
         "« Faisons fleurir les arbres desséchés ! »",

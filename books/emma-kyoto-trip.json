@@ -36,8 +36,13 @@
       "reading": "いけ",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["étang", "mare"],
-      "meaningEn": ["pond"],
+      "meaningFr": [
+        "étang",
+        "mare"
+      ],
+      "meaningEn": [
+        "pond"
+      ],
       "notes": "Écrit en hiragana dans le texte (Kuromoji le confond sinon avec l'impératif de 行く)."
     },
     {
@@ -47,8 +52,16 @@
       "reading": "そば",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["à côté de", "près de", "bord"],
-      "meaningEn": ["side", "beside", "near"],
+      "meaningFr": [
+        "à côté de",
+        "près de",
+        "bord"
+      ],
+      "meaningEn": [
+        "side",
+        "beside",
+        "near"
+      ],
       "notes": "Ici 側 (côté/bord), et non 蕎麦 (nouilles soba)."
     }
   ],
@@ -62,7 +75,7 @@
       "summaryFr": "Par un beau matin ensoleillé, Emma prend le Shinkansen depuis Tokyo. Depuis sa fenêtre, elle admire le mont Fuji enneigé et prend des photos.",
       "summaryEn": "On a bright sunny morning, Emma boards the Shinkansen from Tokyo. From her window seat, she admires snow-capped Mount Fuji and snaps photos.",
       "imageUrl": "images/emma_kyoto_shinkansen.jpg",
-      "text": "今日 は 休み の 日 です。天気 は とても いい はれ です。\nエマ は 午前 八時 に、とうきょう の 大きな えき へ 行きました。\n今日 から 二日、ひとり で きょうと へ りょこう を します。\n\nエマ は きっぷ を かって、はやい しんかんせん に のりました。\n外 を よく 見る ところ に すわって、ちいさい かばん を 上 に おきました。\n\nすこし 行くと、外 に 白くて 大きな ふじ山 を 見ました。\n「とても きれい です！」\nエマ は カメラ を もって、山 を 何まい も とりました。",
+      "text": "{今日|きょう} は {休|やす}み の {日|ひ} です。{天気|てんき} は とても いい はれ です。\nエマ は {午前|ごぜん} {八時|はちじ} に、とうきょう の {大|おお}きな えき へ {行|い}きました。\n{今日|きょう} から {二日|ふつか}、ひとり で きょうと へ りょこう を します。\n\nエマ は きっぷ を かって、はやい しんかんせん に のりました。\n{外|そと} を よく {見|み}る ところ に すわって、ちいさい かばん を {上|うえ} に おきました。\n\nすこし {行|い}くと、{外|そと} に {白|しろ}くて {大|おお}きな ふじ{山|やま} を {見|み}ました。\n「とても きれい です！」\nエマ は カメラ を もって、{山|やま} を {何|なん}まい も とりました。",
       "translationsFr": [
         "Aujourd'hui est un jour de congé. Le temps est splendide et bien ensoleillé.",
         "À huit heures du matin, Emma s'est rendue à la grande gare de Tokyo.",
@@ -97,7 +110,7 @@
       "summaryFr": "Arrivée à Kyoto, Emma rejoint son hôtel en taxi. Elle découvre une jolie chambre boisée avec du thé chaud et une vue sur les toits anciens.",
       "summaryEn": "Arriving in Kyoto, Emma takes a taxi to her hotel. She checks into a calm wooden room with warm tea and a view over historic rooftops.",
       "imageUrl": "images/emma_kyoto_hotel.jpg",
-      "text": "ひる に きょうと の えき に つきました。\n外 は あたたかくて、あおい そら が とても きれい です。\n\nエマ は えき の 前 から タクシー に のって、ホテル へ 行きました。\nホテル の 人 に 名前 を いって、へや の かぎ を もらいました。\n\nへや は しずか で とても きれい です。\nテーブル の 上 に、あたたかい おちゃ が ありました。\n外 を 見ると、ふるい まち の いえ が たくさん ありました。\nエマ は おちゃ を のんで、すこし やすみました。",
+      "text": "ひる に きょうと の えき に つきました。\n{外|そと} は あたたかくて、あおい そら が とても きれい です。\n\nエマ は えき の {前|まえ} から タクシー に のって、ホテル へ {行|い}きました。\nホテル の {人|ひと} に {名前|なまえ} を いって、へや の かぎ を もらいました。\n\nへや は しずか で とても きれい です。\nテーブル の {上|うえ} に、あたたかい おちゃ が ありました。\n{外|そと} を {見|み}ると、ふるい まち の いえ が たくさん ありました。\nエマ は おちゃ を のんで、すこし やすみました。",
       "translationsFr": [
         "À midi, elle est arrivée à la gare de Kyoto.",
         "Dehors il fait doux, et le ciel bleu est magnifique.",
@@ -132,7 +145,7 @@
       "summaryFr": "L'après-midi, Emma se promène jusqu'à un temple ancien entouré d'érables. Elle observe les carpes colorées nager dans le calme du jardin.",
       "summaryEn": "In the afternoon, Emma walks to an ancient wooden temple surrounded by maples and watches colorful fish swimming in the peaceful pond.",
       "imageUrl": "images/emma_kyoto_temple.jpg",
-      "text": "午後、エマ は まち の みち を あるいて、おおきな おてら へ 行きました。\nここ に は とても ふるくて 高い 木 の たてもの が あります。\n\nなか へ 入る と、しずか で ひろい にわ が ありました。\nみどり の 木 や あかい はな が たくさん あって、かわいい とり の こえ も 聞きました。\n\nエマ は いけ の そば に たって、きれいな 水 の 中 を 見ました。\nあかい さかな や 白い さかな が しずか に およいで いました。\n「ほんとう に しずか で いい ところ ですね。」\nエマ は すこし ずつ あるいて、おてら の なか を よく 見ました。",
+      "text": "{午後|ごご}、エマ は まち の みち を あるいて、おおきな おてら へ {行|い}きました。\nここ に は とても ふるくて {高|たか}い {木|き} の たてもの が あります。\n\nなか へ {入|はい}る と、しずか で ひろい にわ が ありました。\nみどり の {木|き} や あかい はな が たくさん あって、かわいい とり の こえ も {聞|き}きました。\n\nエマ は いけ の そば に たって、きれいな {水|みず} の {中|なか} を {見|み}ました。\nあかい さかな や {白|しろ}い さかな が しずか に およいで いました。\n「ほんとう に しずか で いい ところ ですね。」\nエマ は すこし ずつ あるいて、おてら の なか を よく {見|み}ました。",
       "translationsFr": [
         "L'après-midi, Emma a marché dans les rues de la ville jusqu'à un grand temple.",
         "Là-bas se dresse un très vieux et haut édifice en bois.",
@@ -167,7 +180,7 @@
       "summaryFr": "Emma s'installe dans un salon de thé traditionnel en bois donnant sur un petit jardin. Elle déguste un repas chaud, du thé et des douceurs.",
       "summaryEn": "Emma sits down inside a cozy wooden teahouse overlooking a garden and savors a warm meal, hot tea, and traditional sweets.",
       "imageUrl": "images/emma_kyoto_lunch.jpg",
-      "text": "たくさん あるいた ので、エマ は すこし つかれました。\nおてら の ちかく に、ちいさくて きれい な きっさてん が ありました。\n\nエマ は なか に 入って、ちいさい テーブル の そば に すわりました。\nそこから にわ の 木 と はな を よく 見ました。とても いい ところ です。\n\nみせ の 人 が あたたかい ごはん と、おちゃ を もって 来ました。\nあまい おかし も 三つ ありました。\nエマ は 「おいしい です！」と いって、たのしく 食べました。\nあたたかい おちゃ を のんで、とても たのしく なりました。",
+      "text": "たくさん あるいた ので、エマ は すこし つかれました。\nおてら の ちかく に、ちいさくて きれい な きっさてん が ありました。\n\nエマ は なか に {入|はい}って、ちいさい テーブル の そば に すわりました。\nそこから にわ の {木|き} と はな を よく {見|み}ました。とても いい ところ です。\n\nみせ の {人|ひと} が あたたかい ごはん と、おちゃ を もって {来|き}ました。\nあまい おかし も {三|みっ}つ ありました。\nエマ は 「おいしい です！」と いって、たのしく {食|た}べました。\nあたたかい おちゃ を のんで、とても たのしく なりました。",
       "translationsFr": [
         "Comme elle avait beaucoup marché, Emma était un peu fatiguée.",
         "Près du temple, il y avait un petit salon de thé charmant.",
@@ -202,7 +215,7 @@
       "summaryFr": "Dans une rue animée, Emma explore une boutique d'artisanat traditionnel pour choisir des souvenirs : éventails, tasses en céramique et boîtes de douceurs.",
       "summaryEn": "Along a lively street, Emma browses a traditional craft shop to pick out souvenirs—pretty folding fans, ceramic cups, and boxes of sweets.",
       "imageUrl": "images/emma_kyoto_souvenirs.jpg",
-      "text": "つぎ の 日、エマ は にぎやか な まち の みち へ 行きました。\nみち の そば に、おみやげ の おみせ が たくさん ならんで います。\n\nなか に は、きれい な カップ や ちいさい はこ が たくさん ありました。\nあかい はな の え が かいて ある もの も いろいろ あります。\n\nエマ は お母さん の ため に、きれい な もの を 一つ かいました。\nともだち の ゆみ さん の ため に、あまい おかし の はこ も かいました。\n「みんな すき に なる でしょう か。」\nエマ は おみやげ を かばん に いれて、たのしく まち を あるきました。",
+      "text": "つぎ の {日|ひ}、エマ は にぎやか な まち の みち へ {行|い}きました。\nみち の そば に、おみやげ の おみせ が たくさん ならんで います。\n\nなか に は、きれい な カップ や ちいさい はこ が たくさん ありました。\nあかい はな の え が かいて ある もの も いろいろ あります。\n\nエマ は お{母|かあ}さん の ため に、きれい な もの を {一|ひと}つ かいました。\nともだち の ゆみ さん の ため に、あまい おかし の はこ も かいました。\n「みんな すき に なる でしょう か。」\nエマ は おみやげ を かばん に いれて、たのしく まち を あるきました。",
       "translationsFr": [
         "Le jour suivant, Emma est allée dans une rue animée de la ville.",
         "Le long de la rue, de nombreuses boutiques de souvenirs étaient alignées.",
@@ -237,7 +250,7 @@
       "summaryFr": "Au crépuscule, Emma traverse un pont éclairé de lanternes le long du canal avant de reprendre le train pour Tokyo, riche de beaux souvenirs.",
       "summaryEn": "At golden dusk, Emma pauses on a lantern-lit canal bridge before catching her train back to Tokyo, carrying warm memories of Kyoto.",
       "imageUrl": "images/emma_kyoto_return.jpg",
-      "text": "ばん に なって、エマ は ホテル から かばん を もって 出ました。\nえき へ 行く 前 に、ちいさい 川 の はし の 上 で たちました。\n\nふるい 木 の いえ に あかい 電気 が ついて、とても きれい です。\n水 の 上 に あかい いろ が ならんで、すずしい かぜ が ふいて います。\n\n二日 の きょうと りょこう は とても たのしかった です。\nエマ は「つぎ は ともだち と いっしょに また 来たい です」と いいました。\nえき に 行きました。それから、電車 で とうきょう へ かえりました。",
+      "text": "ばん に なって、エマ は ホテル から かばん を もって {出|で}ました。\nえき へ {行|い}く {前|まえ} に、ちいさい {川|かわ} の はし の {上|うえ} で たちました。\n\nふるい {木|き} の いえ に あかい {電気|でんき} が ついて、とても きれい です。\n{水|みず} の {上|うえ} に あかい いろ が ならんで、すずしい かぜ が ふいて います。\n\n{二日|ふつか} の きょうと りょこう は とても たのしかった です。\nエマ は「つぎ は ともだち と いっしょに また {来|き}たい です」と いいました。\nえき に {行|い}きました。それから、{電車|でんしゃ} で とうきょう へ かえりました。",
       "translationsFr": [
         "Le soir venu, Emma est sortie de l'hôtel avec sa valise.",
         "Avant d'aller à la gare, elle s'est arrêtée sur un pont au-dessus d'une petite rivière.",

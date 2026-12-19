@@ -89,7 +89,7 @@
       "titleFr": "Chapitre 1 : Le Torii Brumeux et l'Ancien Sentier",
       "titleEn": "Chapter 1: The Misty Torii and the Old Path",
       "imageUrl": "images/rpg_samurai_valley_cover_1794511159348.jpg",
-      "text": "朝早く、あなたは 深い きりに つつまれた 山の 道の 入口に 着きました。\n赤い とりいの 前には、古い 石の 明かりと 二つの 道が あります。\nむらの 人の 話では、この たにの おくに ある 神社に すごい かたなが 眠って います。\nしかし、道には 危険な わなや 恐ろしい おにが いるそうです。\n右の 道は あたたかい 明かりが 見える 小さな 家へ 続いて います。\n左の 道は 静かで 古い たけの はやしの 建物へ 続いて います。",
+      "text": "{朝早|あさはや}く、あなたは {深|ふか}い きりに つつまれた {山|やま}の {道|みち}の {入口|いりぐち}に {着|つ}きました。\n{赤|あか}い とりいの {前|まえ}には、{古|ふる}い {石|いし}の {明|あ}かりと {二|ふた}つの {道|みち}が あります。\nむらの {人|ひと}の {話|はなし}では、この たにの おくに ある {神社|じんじゃ}に すごい かたなが {眠|ねむ}って います。\nしかし、{道|みち}には {危険|きけん}な わなや {恐|おそ}ろしい おにが いるそうです。\n{右|みぎ}の {道|みち}は あたたかい {明|あ}かりが {見|み}える {小|ちい}さな {家|いえ}へ {続|つづ}いて います。\n{左|ひだり}の {道|みち}は {静|しず}かで {古|ふる}い たけの はやしの {建物|たてもの}へ {続|つづ}いて います。",
       "translationsFr": [
         "Tôt le matin, vous arrivez à l'entrée d'un sentier de montagne enveloppé d'une brume épaisse.",
         "Devant le torii rouge se trouvent une vieille lanterne de pierre et deux chemins.",
@@ -150,7 +150,7 @@
       "titleJa": "二：かくされた 石の 箱",
       "titleFr": "Chapitre 2 : Le Coffre de Pierre Dissimulé",
       "titleEn": "Chapter 2: The Hidden Stone Chest",
-      "text": "石の 明かりの 後ろに 小さな ボタンを 見つけました！\nそっと 押すと、石の 下から 古い 箱が 現れました。\n中には お金と、風の 力が ある 美しい 石が 入って いました。\nこれで 次の 戦いの ために 少し 安心できます。",
+      "text": "{石|いし}の {明|あ}かりの {後|うし}ろに {小|ちい}さな ボタンを {見|み}つけました！\nそっと {押|お}すと、{石|いし}の {下|した}から {古|ふる}い {箱|はこ}が {現|あらわ}れました。\n{中|なか}には お{金|かね}と、{風|かぜ}の {力|ちから}が ある {美|うつく}しい {石|いし}が {入|はい}って いました。\nこれで {次|つぎ}の {戦|たたか}いの ために {少|すこ}し {安心|あんしん}できます。",
       "translationsFr": [
         "Vous découvrez un petit bouton derrière la lanterne de pierre !",
         "En appuyant doucement dessus, un vieux coffret surgit sous la pierre.",
@@ -206,7 +206,7 @@
       "titleJa": "三：山の 店の 親切な 商人",
       "titleFr": "Chapitre 3 : Le Marchand Bienveillant",
       "titleEn": "Chapter 3: The Kindly Mountain Merchant",
-      "text": "小さな 山の 店に 入ると、優しい おじいさんが あたたかい お茶を いれて いました。\n「いらっしゃい、若い 旅の 人。これから たにの おくへ 行くのかい？」\nつくえの 上には するどい てつの かたなと、元気に なる 薬が ならんで います。\n「おには とても 強いから、いい 道具を 持って 行くといいよ。」",
+      "text": "{小|ちい}さな {山|やま}の {店|みせ}に {入|はい}ると、{優|やさ}しい おじいさんが あたたかい お{茶|ちゃ}を いれて いました。\n「いらっしゃい、{若|わか}い {旅|たび}の {人|ひと}。これから たにの おくへ {行|い}くのかい？」\nつくえの {上|うえ}には するどい てつの かたなと、{元気|げんき}に なる {薬|くすり}が ならんで います。\n「おには とても {強|つよ}いから、いい {道具|どうぐ}を {持|も}って {行|い}くといいよ。」",
       "translationsFr": [
         "En entrant dans la petite boutique de montagne, un aimable vieil homme prépare du thé chaud.",
         "« Bienvenue, jeune voyageur. Vas-tu donc t'aventurer au fond de la vallée ? »",
@@ -297,7 +297,7 @@
       "titleFr": "Chapitre 4 : Les Ruines de Bambou et le Piège",
       "titleEn": "Chapter 4: The Bamboo Ruins & Ancient Trap",
       "imageUrl": "images/rpg_bamboo_ruins_trap_1794511159745.jpg",
-      "text": "高い たけが 空を かくす 古い 建物に 入りました。\n突然、あしの 下の 石が 小さな 音を 立てました！\nかべの あなから するどい たけが 急に 飛び出して きます。\nはやく 体を 動かして、危険を さけなければ なりません！",
+      "text": "{高|たか}い たけが {空|そら}を かくす {古|ふる}い {建物|たてもの}に {入|はい}りました。\n{突然|とつぜん}、あしの {下|した}の {石|いし}が {小|ちい}さな {音|おと}を {立|た}てました！\nかべの あなから するどい たけが {急|きゅう}に {飛|と}び{出|だ}して きます。\nはやく {体|からだ}を {動|うご}かして、{危険|きけん}を さけなければ なりません！",
       "translationsFr": [
         "Vous pénétrez dans de vieux bâtiments où de grands bambous cachent le ciel.",
         "Soudain, une pierre sous votre pied émet un petit son inquiétant !",
@@ -350,7 +350,7 @@
       "titleJa": "五：きれいな いずみと 悪い たぬき",
       "titleFr": "Chapitre 5 : La Source Claire et le Tanuki Brigand",
       "titleEn": "Chapter 5: The Clear Spring & Wicked Tanuki",
-      "text": "もりの おくで、冷たくて きれいな 水が 出る いずみを 見つけました。\n水を 飲もうと した 時、木の 後ろから 大きな たぬきが 飛び出しました！\n「待て！ここは ぼくの いずみだぞ！お金を 置いて いけ！」\n悪い たぬきが 木の ぼうを 持って 向かって きます。",
+      "text": "もりの おくで、{冷|つめ}たくて きれいな {水|みず}が {出|で}る いずみを {見|み}つけました。\n{水|みず}を {飲|の}もうと した {時|とき}、{木|き}の {後|うし}ろから {大|おお}きな たぬきが {飛|と}び{出|だ}しました！\n「{待|ま}て！ここは ぼくの いずみだぞ！お{金|かね}を {置|お}いて いけ！」\n{悪|わる}い たぬきが {木|き}の ぼうを {持|も}って {向|む}かって きます。",
       "translationsFr": [
         "Au cœur de la forêt, vous découvrez une source limpide d'eau fraîche.",
         "Au moment où vous voulez boire, un gros tanuki surgit de derrière un arbre !",
@@ -416,7 +416,7 @@
       "titleFr": "Chapitre 6 : Le Pont Rouge et le Gardien Oni",
       "titleEn": "Chapter 6: The Red Bridge & The Strong Red Oni",
       "imageUrl": "images/rpg_oni_guardian_1794511160073.jpg",
-      "text": "きりの 向こうに、川を 渡る 美しい 赤い はしが 現れました。\nはしの まんなかには、大きな てつの ぼうを 持った 赤い おにが 立って います。\n「よく ここまで 来たな、若い 人よ。しかし、ここから 先は 通さない！」\n赤い おにの 目が 赤く 光り、はげしい 戦いが 始まろうと して います！",
+      "text": "きりの {向|む}こうに、{川|かわ}を {渡|わた}る {美|うつく}しい {赤|あか}い はしが {現|あらわ}れました。\nはしの まんなかには、{大|おお}きな てつの ぼうを {持|も}った {赤|あか}い おにが {立|た}って います。\n「よく ここまで {来|き}たな、{若|わか}い {人|ひと}よ。しかし、ここから {先|さき}は {通|とお}さない！」\n{赤|あか}い おにの {目|め}が {赤|あか}く {光|ひか}り、はげしい {戦|たたか}いが {始|はじ}まろうと して います！",
       "translationsFr": [
         "Au-delà de la brume apparaît un magnifique pont rouge enjambant la rivière.",
         "Au milieu du pont se dresse un redoutable Oni rouge armé d'une immense massue de fer.",
@@ -478,7 +478,7 @@
       "titleFr": "Chapitre Final : Le Sanctuaire de Lumière et le Sabre Sacré",
       "titleEn": "Final Chapter: The Sunlit Shrine & Sacred Katana",
       "imageUrl": "images/rpg_sacred_katana_shrine_1794511160490.jpg",
-      "text": "赤い おにを 倒した あと、深い きりは 静かに 晴れて いきました。\n美しい 光が 入る 神社の まんなかに、すごい かたなが かがやいて います。\nあなたは お礼の 気持ちで、その かたなに さわりました。あたたかい 力が 体に 広がります。\nそして、若い けんたの ぼうけんは 見事な 勝ちで 終わりました！",
+      "text": "{赤|あか}い おにを {倒|たお}した あと、{深|ふか}い きりは {静|しず}かに {晴|は}れて いきました。\n{美|うつく}しい {光|ひかり}が {入|はい}る {神社|じんじゃ}の まんなかに、すごい かたなが かがやいて います。\nあなたは お{礼|れい}の {気持|きも}ちで、その かたなに さわりました。あたたかい {力|ちから}が {体|からだ}に {広|ひろ}がります。\nそして、{若|わか}い けんたの ぼうけんは {見事|みごと}な {勝|か}ちで {終|お}わりました！",
       "translationsFr": [
         "Après avoir vaincu l'Oni rouge, la brume épaisse se dissipe paisiblement.",
         "Au centre du sanctuaire où pénètre une magnifique lumière brille un sabre prodigieux.",

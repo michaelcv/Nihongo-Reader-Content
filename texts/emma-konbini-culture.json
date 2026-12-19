@@ -31,8 +31,12 @@
       "basicForm": "エマ",
       "reading": "えま",
       "pos": "Nom propre",
-      "meaningFr": ["Emma (prénom féminin)"],
-      "meaningEn": ["Emma (female given name)"]
+      "meaningFr": [
+        "Emma (prénom féminin)"
+      ],
+      "meaningEn": [
+        "Emma (female given name)"
+      ]
     },
     {
       "word": "コンビニ",
@@ -40,8 +44,13 @@
       "reading": "こんびに",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["konbini", "supérette ouverte 24h/24 (au Japon)"],
-      "meaningEn": ["convenience store"]
+      "meaningFr": [
+        "konbini",
+        "supérette ouverte 24h/24 (au Japon)"
+      ],
+      "meaningEn": [
+        "convenience store"
+      ]
     },
     {
       "word": "肉まん",
@@ -50,8 +59,12 @@
       "reading": "にくまん",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["nikuman (brioche chaude cuite à la vapeur fourrée à la viande)"],
-      "meaningEn": ["steamed bun with meat filling"]
+      "meaningFr": [
+        "nikuman (brioche chaude cuite à la vapeur fourrée à la viande)"
+      ],
+      "meaningEn": [
+        "steamed bun with meat filling"
+      ]
     },
     {
       "word": "たり",
@@ -59,8 +72,12 @@
       "reading": "たり",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["faire ceci, faire cela (énumération non exhaustive d'actions avec 〜たり〜たりする)"],
-      "meaningEn": ["doing things such as ... and ... (non-exhaustive list of actions)"],
+      "meaningFr": [
+        "faire ceci, faire cela (énumération non exhaustive d'actions avec 〜たり〜たりする)"
+      ],
+      "meaningEn": [
+        "doing things such as ... and ... (non-exhaustive list of actions)"
+      ],
       "notes": "Dans le texte : おくったり、… はらったり、… だしたり する。"
     },
     {
@@ -70,8 +87,16 @@
       "reading": "やさしい",
       "pos": "Adjectif -i",
       "jlpt": "N5",
-      "meaningFr": ["doux", "gentil", "aimable"],
-      "meaningEn": ["gentle", "kind", "mild"],
+      "meaningFr": [
+        "doux",
+        "gentil",
+        "aimable"
+      ],
+      "meaningEn": [
+        "gentle",
+        "kind",
+        "mild"
+      ],
       "notes": "Ici 優しい (doux, gentil : やさしく わらって, 風 も やさしく なった), et non 易しい (facile)."
     },
     {
@@ -80,8 +105,12 @@
       "reading": "には",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["sur, dans, à (particule に + は indiquant un lieu ou un contraste)"],
-      "meaningEn": ["in, on, at (particles ni + wa marking location or topic)"],
+      "meaningFr": [
+        "sur, dans, à (particule に + は indiquant un lieu ou un contraste)"
+      ],
+      "meaningEn": [
+        "in, on, at (particles ni + wa marking location or topic)"
+      ],
       "notes": "Dans le texte : たな の 上 には, レジ の よこ には。"
     },
     {
@@ -90,8 +119,12 @@
       "reading": "おにぎり",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["onigiri (boulette de riz moulée à la main, souvent entourée d'algue nori)"],
-      "meaningEn": ["rice ball (onigiri)"]
+      "meaningFr": [
+        "onigiri (boulette de riz moulée à la main, souvent entourée d'algue nori)"
+      ],
+      "meaningEn": [
+        "rice ball (onigiri)"
+      ]
     },
     {
       "word": "だけでは",
@@ -99,8 +132,14 @@
       "reading": "だけでは",
       "pos": "Expression",
       "jlpt": "N4",
-      "meaningFr": ["pas seulement", "ne se limite pas à (〜だけではない / 〜だけではなく)"],
-      "meaningEn": ["not only", "not just"]
+      "meaningFr": [
+        "pas seulement",
+        "ne se limite pas à (〜だけではない / 〜だけではなく)"
+      ],
+      "meaningEn": [
+        "not only",
+        "not just"
+      ]
     },
     {
       "word": "あと",
@@ -109,8 +148,14 @@
       "reading": "あと",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["après", "ensuite (dans あとで)"],
-      "meaningEn": ["after", "afterwards (in ato de)"],
+      "meaningFr": [
+        "après",
+        "ensuite (dans あとで)"
+      ],
+      "meaningEn": [
+        "after",
+        "afterwards (in ato de)"
+      ],
       "notes": "Ici sens temporel (« après avoir marché en ville »), et non spatial (« derrière »)."
     },
     {
@@ -120,8 +165,12 @@
       "reading": "えき",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["gare"],
-      "meaningEn": ["train station"],
+      "meaningFr": [
+        "gare"
+      ],
+      "meaningEn": [
+        "train station"
+      ],
       "notes": "Ici 駅 (gare), et non 液 (liquide)."
     },
     {
@@ -131,8 +180,14 @@
       "reading": "くらい",
       "pos": "Adjectif -i",
       "jlpt": "N5",
-      "meaningFr": ["sombre", "noir", "obscur"],
-      "meaningEn": ["dark"],
+      "meaningFr": [
+        "sombre",
+        "noir",
+        "obscur"
+      ],
+      "meaningEn": [
+        "dark"
+      ],
       "notes": "Ici 暗い (sombre), et non 位 (environ)."
     },
     {
@@ -142,8 +197,13 @@
       "reading": "まえ",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["devant", "en face de"],
-      "meaningEn": ["in front of"],
+      "meaningFr": [
+        "devant",
+        "en face de"
+      ],
+      "meaningEn": [
+        "in front of"
+      ],
       "notes": "Ici sens spatial (« devant la caisse », レジ の まえ), et non temporel (« avant »)."
     },
     {
@@ -152,8 +212,17 @@
       "reading": "いい",
       "pos": "Adjectif -i",
       "jlpt": "N5",
-      "meaningFr": ["bon", "bien", "idéal", "agréable"],
-      "meaningEn": ["good", "nice", "fine"]
+      "meaningFr": [
+        "bon",
+        "bien",
+        "idéal",
+        "agréable"
+      ],
+      "meaningEn": [
+        "good",
+        "nice",
+        "fine"
+      ]
     },
     {
       "word": "ゆうべ",
@@ -162,16 +231,25 @@
       "reading": "ゆうべ",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["hier soir"],
-      "meaningEn": ["last night", "yesterday evening"]
+      "meaningFr": [
+        "hier soir"
+      ],
+      "meaningEn": [
+        "last night",
+        "yesterday evening"
+      ]
     },
     {
       "word": "ゆみ",
       "basicForm": "ゆみ",
       "reading": "ゆみ",
       "pos": "Nom propre",
-      "meaningFr": ["Yumi (prénom féminin japonais)"],
-      "meaningEn": ["Yumi (Japanese female given name)"],
+      "meaningFr": [
+        "Yumi (prénom féminin japonais)"
+      ],
+      "meaningEn": [
+        "Yumi (Japanese female given name)"
+      ],
       "notes": "Prénom de l'amie d'Emma, et non 弓 (arc)."
     },
     {
@@ -180,8 +258,14 @@
       "reading": "くれる",
       "pos": "Verbe ichidan",
       "jlpt": "N4",
-      "meaningFr": ["donner (à moi / nous)", "faire quelque chose pour quelqu'un (〜てくれる)"],
-      "meaningEn": ["to give (to the speaker)", "to do something for someone"]
+      "meaningFr": [
+        "donner (à moi / nous)",
+        "faire quelque chose pour quelqu'un (〜てくれる)"
+      ],
+      "meaningEn": [
+        "to give (to the speaker)",
+        "to do something for someone"
+      ]
     },
     {
       "word": "では",
@@ -189,8 +273,12 @@
       "reading": "では",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["dans, à (particule で de lieu d'action + は de thème)"],
-      "meaningEn": ["at, in (location particle de + topic marker wa)"],
+      "meaningFr": [
+        "dans, à (particule で de lieu d'action + は de thème)"
+      ],
+      "meaningEn": [
+        "at, in (location particle de + topic marker wa)"
+      ],
       "notes": "Dans « コンビニ では », il s'agit des particules で + は (« dans les konbini »), et non de la conjonction « alors »."
     },
     {
@@ -200,8 +288,16 @@
       "reading": "だす",
       "pos": "Verbe godan",
       "jlpt": "N5",
-      "meaningFr": ["sortir", "imprimer (une photo)", "retirer / émettre (un billet)"],
-      "meaningEn": ["to take out", "to print (photos)", "to issue / print out (tickets)"]
+      "meaningFr": [
+        "sortir",
+        "imprimer (une photo)",
+        "retirer / émettre (un billet)"
+      ],
+      "meaningEn": [
+        "to take out",
+        "to print (photos)",
+        "to issue / print out (tickets)"
+      ]
     },
     {
       "word": "え",
@@ -210,8 +306,16 @@
       "reading": "え",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["dessin", "illustration", "motif"],
-      "meaningEn": ["picture", "drawing", "illustration"],
+      "meaningFr": [
+        "dessin",
+        "illustration",
+        "motif"
+      ],
+      "meaningEn": [
+        "picture",
+        "drawing",
+        "illustration"
+      ],
       "notes": "Ici 絵 (dessin/motif : 花 の え), et non l'interjection え (« eh ? »)."
     },
     {
@@ -221,8 +325,14 @@
       "reading": "すき",
       "pos": "Adjectif -na",
       "jlpt": "N5",
-      "meaningFr": ["aimer", "apprécier"],
-      "meaningEn": ["like", "fond of"],
+      "meaningFr": [
+        "aimer",
+        "apprécier"
+      ],
+      "meaningEn": [
+        "like",
+        "fond of"
+      ],
       "notes": "Ici 好き (aimer : すき に なりました), et non 隙 (brèche/occasion)."
     },
     {
@@ -232,8 +342,16 @@
       "reading": "きく",
       "pos": "Verbe godan",
       "jlpt": "N5",
-      "meaningFr": ["demander", "poser une question", "écouter"],
-      "meaningEn": ["to ask", "to listen", "to hear"],
+      "meaningFr": [
+        "demander",
+        "poser une question",
+        "écouter"
+      ],
+      "meaningEn": [
+        "to ask",
+        "to listen",
+        "to hear"
+      ],
       "notes": "Ici 聞く (demander : 「ふくろ は いります か。」と ききました), et non 効く (être efficace)."
     },
     {
@@ -242,8 +360,12 @@
       "reading": "て",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["particule de liaison verbale (forme en -te, ex. わらって, 教えて, もって)"],
-      "meaningEn": ["conjunctive particle (-te form linking verbs)"]
+      "meaningFr": [
+        "particule de liaison verbale (forme en -te, ex. わらって, 教えて, もって)"
+      ],
+      "meaningEn": [
+        "conjunctive particle (-te form linking verbs)"
+      ]
     },
     {
       "word": "な",
@@ -251,8 +373,12 @@
       "reading": "な",
       "pos": "Particule",
       "jlpt": "N5",
-      "meaningFr": ["particule reliant un adjectif en -na à un nom (ex. いろいろ な, 大切 な)"],
-      "meaningEn": ["adjectival particle linking -na adjectives to nouns"]
+      "meaningFr": [
+        "particule reliant un adjectif en -na à un nom (ex. いろいろ な, 大切 な)"
+      ],
+      "meaningEn": [
+        "adjectival particle linking -na adjectives to nouns"
+      ]
     },
     {
       "word": "こと",
@@ -261,8 +387,15 @@
       "reading": "こと",
       "pos": "Nom",
       "jlpt": "N5",
-      "meaningFr": ["chose (abstraite)", "fait (de faire quelque chose)"],
-      "meaningEn": ["thing", "matter", "nominalizer (act of doing)"],
+      "meaningFr": [
+        "chose (abstraite)",
+        "fait (de faire quelque chose)"
+      ],
+      "meaningEn": [
+        "thing",
+        "matter",
+        "nominalizer (act of doing)"
+      ],
       "notes": "Ici 事, et non 琴 (l'instrument koto)."
     },
     {
@@ -272,12 +405,18 @@
       "reading": "いる",
       "pos": "Verbe godan",
       "jlpt": "N4",
-      "meaningFr": ["avoir besoin de", "falloir (ici « Avez-vous besoin de... ? »)"],
-      "meaningEn": ["to need", "to require"],
+      "meaningFr": [
+        "avoir besoin de",
+        "falloir (ici « Avez-vous besoin de... ? »)"
+      ],
+      "meaningEn": [
+        "to need",
+        "to require"
+      ],
       "notes": "Ici 要る (avoir besoin de : ふくろ は いります か。), à ne pas confondre avec 居る (être/exister)."
     }
   ],
-  "text": "さむい 夜、エマ は 町 を 歩いた あとで、えき の ちかく に ある コンビニ に 入りました。\n外 は もう くらい 夜 です が、店 の 中 は とても あかるくて きれい です。\n「いらっしゃいませ。」と、レジ の まえ に いる 店 の 人 が やさしく わらって 言いました。\n\nエマ は 店 に ある いろいろ な 食べ物 を よく 見ました。\nたな の 上 には、おにぎり や パン や サンドイッチ、つめたい お茶 や 飲み物 など が きれい に ならんで います。\nレジ の よこ には、さむい 冬 に とても いい あたたかい 肉まん も ありました。\n\n「日本 の コンビニ は どうして とても すばらしい の だろう。」と エマ は 考えました。\nゆうべ 友だち の ゆみ が 教えて くれた こと を 思い出しました。\n日本 の コンビニ は 朝 も 昼 も 夜 も、二十四時間 いつも あいて います。\nだから、おそく まで 仕事 や べんきょう を した 人 も、いつでも あたたかい ごはん を 買う こと が できます。\n\nそれ だけでは ありません。コンビニ では、食べ物 だけでは なく、いろいろ な こと も できます。\nにもつ を おくったり、電気 や 水 の お金 を はらったり、写真 や きっぷ を だしたり する こと も できる の です。\n\nエマ は おにぎり と お茶 を えらんで、あたたかい 肉まん も 一つ たのみました。\n店 の 人 は ていねい に「ふくろ は いります か。」と ききました。\nエマ は 花 の え が ある 小さな かばん を 見せて、「いいえ、だいじょうぶ です。」と こたえました。\n\nあたたかい 肉まん を もって 外 に 出る と、つめたい 夜 の 風 も すこし だけ やさしく なった 気 が しました。\nエマ は、みんな の 毎日 に 大切 な 日本 の コンビニ が とても すき に なりました。",
+  "text": "さむい {夜|よる}、エマ は {町|まち} を {歩|ある}いた あとで、えき の ちかく に ある コンビニ に {入|はい}りました。\n{外|そと} は もう くらい {夜|よる} です が、{店|みせ} の {中|なか} は とても あかるくて きれい です。\n「いらっしゃいませ。」と、レジ の まえ に いる {店|みせ} の {人|ひと} が やさしく わらって {言|い}いました。\n\nエマ は {店|みせ} に ある いろいろ な {食|た}べ{物|もの} を よく {見|み}ました。\nたな の {上|うえ} には、おにぎり や パン や サンドイッチ、つめたい お{茶|ちゃ} や {飲|の}み{物|もの} など が きれい に ならんで います。\nレジ の よこ には、さむい {冬|ふゆ} に とても いい あたたかい {肉|にく}まん も ありました。\n\n「{日本|にほん} の コンビニ は どうして とても すばらしい の だろう。」と エマ は {考|かんが}えました。\nゆうべ {友|とも}だち の ゆみ が {教|おし}えて くれた こと を {思|おも}い{出|だ}しました。\n{日本|にほん} の コンビニ は {朝|あさ} も {昼|ひる} も {夜|よる} も、{二十四時間|にじゅうよじかん} いつも あいて います。\nだから、おそく まで {仕事|しごと} や べんきょう を した {人|ひと} も、いつでも あたたかい ごはん を {買|か}う こと が できます。\n\nそれ だけでは ありません。コンビニ では、{食|た}べ{物|もの} だけでは なく、いろいろ な こと も できます。\nにもつ を おくったり、{電気|でんき} や {水|みず} の お{金|かね} を はらったり、{写真|しゃしん} や きっぷ を だしたり する こと も できる の です。\n\nエマ は おにぎり と お{茶|ちゃ} を えらんで、あたたかい {肉|にく}まん も {一|ひと}つ たのみました。\n{店|みせ} の {人|ひと} は ていねい に「ふくろ は いります か。」と ききました。\nエマ は {花|はな} の え が ある {小|ちい}さな かばん を {見|み}せて、「いいえ、だいじょうぶ です。」と こたえました。\n\nあたたかい {肉|にく}まん を もって {外|そと} に {出|で}る と、つめたい {夜|よる} の {風|かぜ} も すこし だけ やさしく なった {気|き} が しました。\nエマ は、みんな の {毎日|まいにち} に {大切|たいせつ} な {日本|にほん} の コンビニ が とても すき に なりました。",
   "translationsFr": [
     "Par une soirée fraîche, après avoir marché en ville, Emma est entrée dans un konbini près de la gare.",
     "Dehors, il fait déjà nuit noire, mais l'intérieur du magasin est très lumineux et impeccablement rangé.",

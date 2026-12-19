@@ -36,7 +36,7 @@
       "summaryFr": "Dans un petit village vivent deux vieillards portant chacun une grosse loupe sur la joue : l'un toujours joyeux et doux, l'autre sévère et grincheux.",
       "summaryEn": "In a small village live two elderly men who each have a big lump on their cheek: one always cheerful and kind, the other strict and grumpy.",
       "imageUrl": "images/kobutori-jisan_chapter1.jpg",
-      "text": "むかし、山の ちかくの 小さな むらに、やさしい おじいさんが 住んで いました。\nこの おじいさんの 右の ほおには、とても 大きな コブが ありました。\nでも、おじいさんは いつも あかるくて、歌を 歌ったり おどったり する のが とても すきでした。\n\nしかし、となりの 家には、いつも おこって いる きびしい おじいさんが 住んで いました。\nとなりの おじいさんにも、左の ほおに 大きな コブが ありました。\n「ああ、この コブは ほんとうに いやだ。だれか とって くれないかな。」\nとなりの おじいさんは 毎日 こまって いました。",
+      "text": "むかし、{山|やま}の ちかくの {小|ちい}さな むらに、やさしい おじいさんが {住|す}んで いました。\nこの おじいさんの {右|みぎ}の ほおには、とても {大|おお}きな コブが ありました。\nでも、おじいさんは いつも あかるくて、{歌|うた}を {歌|うた}ったり おどったり する のが とても すきでした。\n\nしかし、となりの {家|いえ}には、いつも おこって いる きびしい おじいさんが {住|す}んで いました。\nとなりの おじいさんにも、{左|ひだり}の ほおに {大|おお}きな コブが ありました。\n「ああ、この コブは ほんとうに いやだ。だれか とって くれないかな。」\nとなりの おじいさんは {毎日|まいにち} こまって いました。",
       "translationsFr": [
         "Il y a bien longtemps, dans un petit village près de la montagne, vivait un gentil vieil homme.",
         "Sur la joue droite de ce vieil homme se trouvait une très grosse bosse.",
@@ -67,7 +67,7 @@
       "summaryFr": "Surpris par un soudain orage de pluie en ramassant du bois dans la montagne, le gentil vieillard se réfugie dans le creux d'un vieux tronc.",
       "summaryEn": "Caught in a sudden heavy downpour while gathering firewood in the mountain, the kind old man takes shelter inside a huge hollow tree.",
       "imageUrl": "images/kobutori-jisan_chapter2.jpg",
-      "text": "ある 日、やさしい おじいさんは 山へ 木を ひろいに 出かけました。\nすると、夕方から きゅうに 空が くらくなって、つよい 雨が ふり始めました。\n「たいへんだ！どこか 雨が 入らない いい 木は ないかな。」\n\nおじいさんは 急いで 山の 中を さがしました。\nしばらくして、とても ふとくて 古い 大きな 木を 見つけました。\nその 木の 下には、人が 入れる くらいの 大きな へやの ような ものが ありました。\n「よかった。ここで 雨を 待とう。」\nおじいさんは その 中に 入って、しずかに ねて しまいました。",
+      "text": "ある {日|ひ}、やさしい おじいさんは {山|やま}へ {木|き}を ひろいに {出|で}かけました。\nすると、{夕方|ゆうがた}から きゅうに {空|そら}が くらくなって、つよい {雨|あめ}が ふり{始|はじ}めました。\n「たいへんだ！どこか {雨|あめ}が {入|はい}らない いい {木|き}は ないかな。」\n\nおじいさんは {急|いそ}いで {山|やま}の {中|なか}を さがしました。\nしばらくして、とても ふとくて {古|ふる}い {大|おお}きな {木|き}を {見|み}つけました。\nその {木|き}の {下|した}には、{人|ひと}が {入|い}れる くらいの {大|おお}きな へやの ような ものが ありました。\n「よかった。ここで {雨|あめ}を {待|ま}とう。」\nおじいさんは その {中|なか}に {入|はい}って、しずかに ねて しまいました。",
       "translationsFr": [
         "Un jour, le gentil vieil homme partit à la montagne ramasser du bois.",
         "Soudain, dès le soir tombant, le ciel devint tout sombre et une forte pluie se mit à tomber.",
@@ -100,7 +100,7 @@
       "summaryFr": "Réveillé tard dans la nuit par la fête de démons rouges et bleus autour d'un feu, le grand-père oublie sa peur et danse avec entrain.",
       "summaryEn": "Woken late at night by red and blue oni feasting around a bonfire, the old man forgets his fear and dances merrily before them.",
       "imageUrl": "images/kobutori-jisan_cover.jpg",
-      "text": "夜 おそく なると、外から とても にぎやかな 音楽と 歌が きこえて 来ました。\nおじいさんが おどろいて 外を 見ると、たくさんの 赤い オニと 青い オニが 火の まわりに あつまって いました。\nオニたちは おさけを 飲みながら、歌ったり おどったり して います。\n\nはじめは とても こわかったです。しかし、たのしそうな 音楽を 聞いて いる うちに、おじいさんは おどりたく なりました。\n「さあ、ぼくも おどろう！」\nおじいさんは 木の 中から 出て、オニたちの 前で じょうずに おどりました。\nオニたちは おどろいて、「すごい！この おじいさんは おどりが とても 上手だ！」と たいへん よろこびました。",
+      "text": "{夜|よる} おそく なると、{外|そと}から とても にぎやかな {音楽|おんがく}と {歌|うた}が きこえて {来|き}ました。\nおじいさんが おどろいて {外|そと}を {見|み}ると、たくさんの {赤|あか}い オニと {青|あお}い オニが {火|ひ}の まわりに あつまって いました。\nオニたちは おさけを {飲|の}みながら、{歌|うた}ったり おどったり して います。\n\nはじめは とても こわかったです。しかし、たのしそうな {音楽|おんがく}を {聞|き}いて いる うちに、おじいさんは おどりたく なりました。\n「さあ、ぼくも おどろう！」\nおじいさんは {木|き}の {中|なか}から {出|で}て、オニたちの {前|まえ}で じょうずに おどりました。\nオニたちは おどろいて、「すごい！この おじいさんは おどりが とても {上手|じょうず}だ！」と たいへん よろこびました。",
       "translationsFr": [
         "Tard dans la nuit, une musique très animée et des chants se firent entendre de l'extérieur.",
         "Surpris, le vieil homme regarda dehors et vit de nombreux démons rouges et bleus rassemblés autour d'un feu.",
@@ -131,7 +131,7 @@
       "summaryFr": "Enchantés, les démons gardent sa grosse loupe en gage de son retour le lendemain soir. Le grand-père rentre heureux avec une joue toute lisse.",
       "summaryEn": "Delighted, the oni take his lump for safekeeping so he will surely return the next night. He returns home joyful with a smooth cheek.",
       "imageUrl": "images/kobutori-jisan_chapter4.jpg",
-      "text": "オニたちは おじいさんが とても すきに なりました。\n「おじいさん、あしたの 夜も また ここへ 来て ください。」\n「もちろんです。かならず 来ますよ。」\nすると、いちばん 大きな オニが 言いました。\n「かならず 来る ように、その 大切な ものを とって おきましょう。」\nそう 言って、オニは おじいさんの 右の ほおの コブを かるく とりました。\n\n朝に なって 家へ 帰ると、コブは もう どこにも ありません。\n「おじいさん、右の ほおが とても きれいに なりましたね！」とおばあさんも おどろきました。\nおじいさんは うれしくて、たのしく わらって ほおを さわりました。",
+      "text": "オニたちは おじいさんが とても すきに なりました。\n「おじいさん、あしたの {夜|よる}も また ここへ {来|き}て ください。」\n「もちろんです。かならず {来|き}ますよ。」\nすると、いちばん {大|おお}きな オニが {言|い}いました。\n「かならず {来|く}る ように、その {大切|たいせつ}な ものを とって おきましょう。」\nそう {言|い}って、オニは おじいさんの {右|みぎ}の ほおの コブを かるく とりました。\n\n{朝|あさ}に なって {家|いえ}へ {帰|かえ}ると、コブは もう どこにも ありません。\n「おじいさん、{右|みぎ}の ほおが とても きれいに なりましたね！」とおばあさんも おどろきました。\nおじいさんは うれしくて、たのしく わらって ほおを さわりました。",
       "translationsFr": [
         "Les démons prirent ce vieil homme en grande affection.",
         "« Grand-père, revenez encore ici demain soir, s'il vous plaît ! »",
@@ -166,7 +166,7 @@
       "summaryFr": "Jaloux, le voisin grincheux tente sa chance la nuit suivante, mais sa danse maladroite irrite les démons qui lui collent la deuxième loupe sur l'autre joue.",
       "summaryEn": "Envious, the grumpy neighbor tries his luck the next night, but his clumsy dancing annoys the oni, who stick the second lump onto his other cheek.",
       "imageUrl": "images/kobutori-jisan_chapter5.jpg",
-      "text": "その 話を 聞いた となりの おじいさんは、つぎの 日 早く 山へ 行きました。\n「ぼくの 左の コブも オニに とって もらおう。」\n夜に なると、また オニたちが あつまって 来ました。\n「さあ、きょうも あの おじいさんの おどりを 見よう！」\n\nとなりの おじいさんは オニたちの 前へ 出ましたが、こわくて うまく おどる ことが できません。\n足も 手も うまく うごきませんから、おどりは とても 下手でした。\nオニたちは おこって 言いました。「きのうの おじいさんと ちがう！この おじいさんは もう いらない！」\nそう 言って、オニは きのう とった コブを となりの おじいさんの 右の ほおに つけました。\nとなりの おじいさんは、右にも 左にも、二つの 大きな コブを つけて 家へ 帰りました。",
+      "text": "その {話|はなし}を {聞|き}いた となりの おじいさんは、つぎの {日|ひ} {早|はや}く {山|やま}へ {行|い}きました。\n「ぼくの {左|ひだり}の コブも オニに とって もらおう。」\n{夜|よる}に なると、また オニたちが あつまって {来|き}ました。\n「さあ、きょうも あの おじいさんの おどりを {見|み}よう！」\n\nとなりの おじいさんは オニたちの {前|まえ}へ {出|で}ましたが、こわくて うまく おどる ことが できません。\n{足|あし}も {手|て}も うまく うごきませんから、おどりは とても {下手|へた}でした。\nオニたちは おこって {言|い}いました。「きのうの おじいさんと ちがう！この おじいさんは もう いらない！」\nそう {言|い}って、オニは きのう とった コブを となりの おじいさんの {右|みぎ}の ほおに つけました。\nとなりの おじいさんは、{右|みぎ}にも {左|ひだり}にも、{二|ふた}つの {大|おお}きな コブを つけて {家|いえ}へ {帰|かえ}りました。",
       "translationsFr": [
         "Ayant entendu cette histoire, le vieux voisin monta dès le lendemain matin de bonne heure à la montagne.",
         "« Je vais moi aussi demander aux démons de m'enlever ma bosse de gauche ! »",

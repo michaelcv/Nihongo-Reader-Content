@@ -25,7 +25,7 @@
   "descriptionFr": "Commander dans un café japonais en niveau N5 strict : boissons chaudes ou froides, compteurs simples (ひとつ), prix et choix sur place ou à emporter.",
   "descriptionEn": "Order in a Japanese cafe at strict JLPT N5 level: hot or cold drinks, native counters (hitotsu), prices, and choosing between eating here or taking home.",
   "imageUrl": "images/japanese_cafe_cover_1794688717105.jpg",
-  "text": "おみせ の 人：いらっしゃいませ！こんにちは。なに を のみます か。\n\nわたし：こんにちは。なに が おいしい ですか。\n\nおみせ の 人：きょう は あたたかい コーヒー と こうちゃ が とても おいしい ですよ。\n\nわたし：では、あたたかい コーヒー を ひとつ と、つめたい こうちゃ を ひとつ ください。\n\nおみせ の 人：はい、わかりました。あまい おかし は いかが ですか。おいしい パン も あります よ。\n\nわたし：おいしそう ですね！その あまい パン も ひとつ ください。\n\nおみせ の 人：ありがとう ございます。ここ で 食べます か、いえ へ もって かえります か。\n\nわたし：ここ で 食べます。\n\nおみせ の 人：はい、わかりました。ぜんぶ で 千二百円 です。\n\nわたし：千二百円 ですね。はい、二千円 です。\n\nおみせ の 人：はい、八百円 です。ありがとう ございます。あそこ の テーブル で すこし まって ください。",
+  "text": "おみせ の {人|ひと}：いらっしゃいませ！こんにちは。なに を のみます か。\n\nわたし：こんにちは。なに が おいしい ですか。\n\nおみせ の {人|ひと}：きょう は あたたかい コーヒー と こうちゃ が とても おいしい ですよ。\n\nわたし：では、あたたかい コーヒー を ひとつ と、つめたい こうちゃ を ひとつ ください。\n\nおみせ の {人|ひと}：はい、わかりました。あまい おかし は いかが ですか。おいしい パン も あります よ。\n\nわたし：おいしそう ですね！その あまい パン も ひとつ ください。\n\nおみせ の {人|ひと}：ありがとう ございます。ここ で {食|た}べます か、いえ へ もって かえります か。\n\nわたし：ここ で {食|た}べます。\n\nおみせ の {人|ひと}：はい、わかりました。ぜんぶ で {千二百円|せんにひゃくえん} です。\n\nわたし：{千二百円|せんにひゃくえん} ですね。はい、{二千円|にせんえん} です。\n\nおみせ の {人|ひと}：はい、{八百円|はっぴゃくえん} です。ありがとう ございます。あそこ の テーブル で すこし まって ください。",
   "translationsFr": [
     "Serveur : « Bienvenue ! Bonjour. Que voulez-vous boire ? »",
     "",
