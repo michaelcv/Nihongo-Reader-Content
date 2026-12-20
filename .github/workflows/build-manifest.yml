@@ -34,6 +34,9 @@ jobs:
       - name: Validate content & regenerate manifest.json
         run: node scripts/build-manifest.mjs
 
+      - name: Validate vocabulary aliases
+        run: node scripts/validate-vocabulary.mjs --quiet-info
+
       - name: Commit updated manifest.json or vocabulary.json if changed
         run: |
           if [ -n "$(git status --porcelain manifest.json vocabulary.json)" ]; then

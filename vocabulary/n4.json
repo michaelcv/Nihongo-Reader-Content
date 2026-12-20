@@ -7,19 +7,32 @@
       "romaji": "konbini",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["supérette ouverte 24h/24", "konbini"],
-      "meaningEn": ["convenience store"]
+      "meaningFr": [
+        "supérette ouverte 24h/24",
+        "konbini"
+      ],
+      "meaningEn": [
+        "convenience store"
+      ]
     },
     {
       "word": "おにぎり",
       "basicForm": "おにぎり",
       "reading": "おにぎり",
       "romaji": "onigiri",
-      "aliases": ["御握り"],
+      "aliases": [
+        "御握り"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["onigiri", "boulette de riz"],
-      "meaningEn": ["rice ball", "onigiri"]
+      "meaningFr": [
+        "onigiri",
+        "boulette de riz"
+      ],
+      "meaningEn": [
+        "rice ball",
+        "onigiri"
+      ]
     },
     {
       "word": "レジ",
@@ -28,8 +41,13 @@
       "romaji": "reji",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["caisse (enregistreuse)"],
-      "meaningEn": ["cash register", "checkout"]
+      "meaningFr": [
+        "caisse (enregistreuse)"
+      ],
+      "meaningEn": [
+        "cash register",
+        "checkout"
+      ]
     },
     {
       "word": "旅館",
@@ -39,8 +57,12 @@
       "romaji": "ryokan",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["auberge traditionnelle japonaise (ryokan)"],
-      "meaningEn": ["traditional Japanese inn"]
+      "meaningFr": [
+        "auberge traditionnelle japonaise (ryokan)"
+      ],
+      "meaningEn": [
+        "traditional Japanese inn"
+      ]
     },
     {
       "word": "温泉",
@@ -48,11 +70,19 @@
       "kanji": "温泉",
       "reading": "おんせん",
       "romaji": "onsen",
-      "aliases": ["おんせん"],
+      "aliases": [
+        "おんせん"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["source thermale", "bain thermal"],
-      "meaningEn": ["hot spring", "onsen"]
+      "meaningFr": [
+        "source thermale",
+        "bain thermal"
+      ],
+      "meaningEn": [
+        "hot spring",
+        "onsen"
+      ]
     },
     {
       "word": "お湯",
@@ -60,11 +90,17 @@
       "kanji": "お湯",
       "reading": "おゆ",
       "romaji": "oyu",
-      "aliases": ["おゆ", "湯"],
+      "aliases": [
+        "おゆ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["eau chaude"],
-      "meaningEn": ["hot water"]
+      "meaningFr": [
+        "eau chaude"
+      ],
+      "meaningEn": [
+        "hot water"
+      ]
     },
     {
       "word": "石鹸",
@@ -72,11 +108,17 @@
       "kanji": "石鹸",
       "reading": "せっけん",
       "romaji": "sekken",
-      "aliases": ["せっけん"],
+      "aliases": [
+        "せっけん"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["savon"],
-      "meaningEn": ["soap"]
+      "meaningFr": [
+        "savon"
+      ],
+      "meaningEn": [
+        "soap"
+      ]
     },
     {
       "word": "神社",
@@ -84,11 +126,17 @@
       "kanji": "神社",
       "reading": "じんじゃ",
       "romaji": "jinja",
-      "aliases": ["じんじゃ"],
+      "aliases": [
+        "じんじゃ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["sanctuaire shintō"],
-      "meaningEn": ["Shinto shrine"]
+      "meaningFr": [
+        "sanctuaire shintō"
+      ],
+      "meaningEn": [
+        "Shinto shrine"
+      ]
     },
     {
       "word": "お寺",
@@ -96,11 +144,18 @@
       "kanji": "お寺",
       "reading": "おてら",
       "romaji": "otera",
-      "aliases": ["てら", "おてら", "寺"],
+      "aliases": [
+        "てら",
+        "おてら"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["temple bouddhiste"],
-      "meaningEn": ["Buddhist temple"]
+      "meaningFr": [
+        "temple bouddhiste"
+      ],
+      "meaningEn": [
+        "Buddhist temple"
+      ]
     },
     {
       "word": "庭",
@@ -108,11 +163,18 @@
       "kanji": "庭",
       "reading": "にわ",
       "romaji": "niwa",
-      "aliases": ["にわ"],
+      "aliases": [
+        "にわ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["jardin"],
-      "meaningEn": ["garden", "yard"]
+      "meaningFr": [
+        "jardin"
+      ],
+      "meaningEn": [
+        "garden",
+        "yard"
+      ]
     },
     {
       "word": "門",
@@ -120,11 +182,18 @@
       "kanji": "門",
       "reading": "もん",
       "romaji": "mon",
-      "aliases": ["もん"],
+      "aliases": [
+        "もん"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["portail", "grande porte"],
-      "meaningEn": ["gate"]
+      "meaningFr": [
+        "portail",
+        "grande porte"
+      ],
+      "meaningEn": [
+        "gate"
+      ]
     },
     {
       "word": "歴史",
@@ -132,11 +201,17 @@
       "kanji": "歴史",
       "reading": "れきし",
       "romaji": "rekishi",
-      "aliases": ["れきし"],
+      "aliases": [
+        "れきし"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["histoire"],
-      "meaningEn": ["history"]
+      "meaningFr": [
+        "histoire"
+      ],
+      "meaningEn": [
+        "history"
+      ]
     },
     {
       "word": "文化",
@@ -146,8 +221,12 @@
       "romaji": "bunka",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["culture"],
-      "meaningEn": ["culture"]
+      "meaningFr": [
+        "culture"
+      ],
+      "meaningEn": [
+        "culture"
+      ]
     },
     {
       "word": "習慣",
@@ -157,8 +236,14 @@
       "romaji": "shuukan",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["habitude", "coutume"],
-      "meaningEn": ["custom", "habit"]
+      "meaningFr": [
+        "habitude",
+        "coutume"
+      ],
+      "meaningEn": [
+        "custom",
+        "habit"
+      ]
     },
     {
       "word": "お祭り",
@@ -166,11 +251,19 @@
       "kanji": "お祭り",
       "reading": "おまつり",
       "romaji": "omatsuri",
-      "aliases": ["まつり", "祭り"],
+      "aliases": [
+        "まつり",
+        "祭り"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["festival", "fête traditionnelle"],
-      "meaningEn": ["festival"]
+      "meaningFr": [
+        "festival",
+        "fête traditionnelle"
+      ],
+      "meaningEn": [
+        "festival"
+      ]
     },
     {
       "word": "着物",
@@ -180,8 +273,13 @@
       "romaji": "kimono",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["kimono", "vêtement traditionnel"],
-      "meaningEn": ["kimono"]
+      "meaningFr": [
+        "kimono",
+        "vêtement traditionnel"
+      ],
+      "meaningEn": [
+        "kimono"
+      ]
     },
     {
       "word": "お土産",
@@ -189,11 +287,19 @@
       "kanji": "お土産",
       "reading": "おみやげ",
       "romaji": "omiyage",
-      "aliases": ["みやげ", "土産"],
+      "aliases": [
+        "みやげ",
+        "土産"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["souvenir", "cadeau rapporté de voyage"],
-      "meaningEn": ["souvenir"]
+      "meaningFr": [
+        "souvenir",
+        "cadeau rapporté de voyage"
+      ],
+      "meaningEn": [
+        "souvenir"
+      ]
     },
     {
       "word": "医者",
@@ -203,8 +309,13 @@
       "romaji": "isha",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["médecin", "docteur"],
-      "meaningEn": ["doctor"]
+      "meaningFr": [
+        "médecin",
+        "docteur"
+      ],
+      "meaningEn": [
+        "doctor"
+      ]
     },
     {
       "word": "薬",
@@ -212,11 +323,17 @@
       "kanji": "薬",
       "reading": "くすり",
       "romaji": "kusuri",
-      "aliases": ["くすり"],
+      "aliases": [
+        "くすり"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["médicament"],
-      "meaningEn": ["medicine"]
+      "meaningFr": [
+        "médicament"
+      ],
+      "meaningEn": [
+        "medicine"
+      ]
     },
     {
       "word": "病気",
@@ -226,8 +343,13 @@
       "romaji": "byouki",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["maladie"],
-      "meaningEn": ["illness", "sickness"]
+      "meaningFr": [
+        "maladie"
+      ],
+      "meaningEn": [
+        "illness",
+        "sickness"
+      ]
     },
     {
       "word": "熱",
@@ -235,11 +357,19 @@
       "kanji": "熱",
       "reading": "ねつ",
       "romaji": "netsu",
-      "aliases": ["ねつ"],
+      "aliases": [
+        "ねつ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["fièvre", "chaleur"],
-      "meaningEn": ["fever", "heat"]
+      "meaningFr": [
+        "fièvre",
+        "chaleur"
+      ],
+      "meaningEn": [
+        "fever",
+        "heat"
+      ]
     },
     {
       "word": "風邪",
@@ -247,11 +377,14 @@
       "kanji": "風邪",
       "reading": "かぜ",
       "romaji": "kaze",
-      "aliases": ["かぜ"],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["rhume"],
-      "meaningEn": ["cold (illness)"]
+      "meaningFr": [
+        "rhume"
+      ],
+      "meaningEn": [
+        "cold (illness)"
+      ]
     },
     {
       "word": "食堂",
@@ -261,8 +394,15 @@
       "romaji": "shokudou",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["cantine", "salle à manger", "réfectoire"],
-      "meaningEn": ["dining hall", "cafeteria"]
+      "meaningFr": [
+        "cantine",
+        "salle à manger",
+        "réfectoire"
+      ],
+      "meaningEn": [
+        "dining hall",
+        "cafeteria"
+      ]
     },
     {
       "word": "茶屋",
@@ -272,8 +412,13 @@
       "romaji": "chaya",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["salon de thé", "maison de thé"],
-      "meaningEn": ["teahouse"]
+      "meaningFr": [
+        "salon de thé",
+        "maison de thé"
+      ],
+      "meaningEn": [
+        "teahouse"
+      ]
     },
     {
       "word": "入口",
@@ -281,11 +426,17 @@
       "kanji": "入口",
       "reading": "いりぐち",
       "romaji": "iriguchi",
-      "aliases": ["入り口"],
+      "aliases": [
+        "入り口"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["entrée"],
-      "meaningEn": ["entrance"]
+      "meaningFr": [
+        "entrée"
+      ],
+      "meaningEn": [
+        "entrance"
+      ]
     },
     {
       "word": "出口",
@@ -295,8 +446,12 @@
       "romaji": "deguchi",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["sortie"],
-      "meaningEn": ["exit"]
+      "meaningFr": [
+        "sortie"
+      ],
+      "meaningEn": [
+        "exit"
+      ]
     },
     {
       "word": "新幹線",
@@ -306,8 +461,14 @@
       "romaji": "shinkansen",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["Shinkansen", "train à grande vitesse"],
-      "meaningEn": ["bullet train", "Shinkansen"]
+      "meaningFr": [
+        "Shinkansen",
+        "train à grande vitesse"
+      ],
+      "meaningEn": [
+        "bullet train",
+        "Shinkansen"
+      ]
     },
     {
       "word": "空港",
@@ -317,8 +478,12 @@
       "romaji": "kuukou",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["aéroport"],
-      "meaningEn": ["airport"]
+      "meaningFr": [
+        "aéroport"
+      ],
+      "meaningEn": [
+        "airport"
+      ]
     },
     {
       "word": "船",
@@ -326,11 +491,19 @@
       "kanji": "船",
       "reading": "ふね",
       "romaji": "fune",
-      "aliases": ["ふね"],
+      "aliases": [
+        "ふね"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["bateau", "navire"],
-      "meaningEn": ["ship", "boat"]
+      "meaningFr": [
+        "bateau",
+        "navire"
+      ],
+      "meaningEn": [
+        "ship",
+        "boat"
+      ]
     },
     {
       "word": "橋",
@@ -338,11 +511,14 @@
       "kanji": "橋",
       "reading": "はし",
       "romaji": "hashi",
-      "aliases": ["はし"],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["pont"],
-      "meaningEn": ["bridge"]
+      "meaningFr": [
+        "pont"
+      ],
+      "meaningEn": [
+        "bridge"
+      ]
     },
     {
       "word": "島",
@@ -350,11 +526,17 @@
       "kanji": "島",
       "reading": "しま",
       "romaji": "shima",
-      "aliases": ["しま"],
+      "aliases": [
+        "しま"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["île"],
-      "meaningEn": ["island"]
+      "meaningFr": [
+        "île"
+      ],
+      "meaningEn": [
+        "island"
+      ]
     },
     {
       "word": "森",
@@ -362,11 +544,17 @@
       "kanji": "森",
       "reading": "もり",
       "romaji": "mori",
-      "aliases": ["もり"],
+      "aliases": [
+        "もり"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["forêt"],
-      "meaningEn": ["forest"]
+      "meaningFr": [
+        "forêt"
+      ],
+      "meaningEn": [
+        "forest"
+      ]
     },
     {
       "word": "星",
@@ -374,11 +562,17 @@
       "kanji": "星",
       "reading": "ほし",
       "romaji": "hoshi",
-      "aliases": ["ほし"],
+      "aliases": [
+        "ほし"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["étoile"],
-      "meaningEn": ["star"]
+      "meaningFr": [
+        "étoile"
+      ],
+      "meaningEn": [
+        "star"
+      ]
     },
     {
       "word": "月",
@@ -386,11 +580,19 @@
       "kanji": "月",
       "reading": "つき",
       "romaji": "tsuki",
-      "aliases": ["つき"],
+      "aliases": [
+        "つき"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["lune", "mois"],
-      "meaningEn": ["moon", "month"]
+      "meaningFr": [
+        "lune",
+        "mois"
+      ],
+      "meaningEn": [
+        "moon",
+        "month"
+      ]
     },
     {
       "word": "空気",
@@ -400,8 +602,14 @@
       "romaji": "kuuki",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["air", "atmosphère"],
-      "meaningEn": ["air", "atmosphere"]
+      "meaningFr": [
+        "air",
+        "atmosphère"
+      ],
+      "meaningEn": [
+        "air",
+        "atmosphere"
+      ]
     },
     {
       "word": "気持ち",
@@ -409,11 +617,20 @@
       "kanji": "気持ち",
       "reading": "きもち",
       "romaji": "kimochi",
-      "aliases": ["きもち"],
+      "aliases": [
+        "きもち"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["sentiment", "sensation", "humeur"],
-      "meaningEn": ["feeling", "mood"]
+      "meaningFr": [
+        "sentiment",
+        "sensation",
+        "humeur"
+      ],
+      "meaningEn": [
+        "feeling",
+        "mood"
+      ]
     },
     {
       "word": "心",
@@ -421,11 +638,20 @@
       "kanji": "心",
       "reading": "こころ",
       "romaji": "kokoro",
-      "aliases": ["こころ"],
+      "aliases": [
+        "こころ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["cœur", "esprit"],
-      "meaningEn": ["heart", "mind", "spirit"]
+      "meaningFr": [
+        "cœur",
+        "esprit"
+      ],
+      "meaningEn": [
+        "heart",
+        "mind",
+        "spirit"
+      ]
     },
     {
       "word": "夢",
@@ -433,11 +659,17 @@
       "kanji": "夢",
       "reading": "ゆめ",
       "romaji": "yume",
-      "aliases": ["ゆめ"],
+      "aliases": [
+        "ゆめ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["rêve"],
-      "meaningEn": ["dream"]
+      "meaningFr": [
+        "rêve"
+      ],
+      "meaningEn": [
+        "dream"
+      ]
     },
     {
       "word": "話",
@@ -445,11 +677,20 @@
       "kanji": "話",
       "reading": "はなし",
       "romaji": "hanashi",
-      "aliases": ["はなし"],
+      "aliases": [
+        "はなし"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["histoire", "récit", "conversation"],
-      "meaningEn": ["story", "talk"]
+      "meaningFr": [
+        "histoire",
+        "récit",
+        "conversation"
+      ],
+      "meaningEn": [
+        "story",
+        "talk"
+      ]
     },
     {
       "word": "言葉",
@@ -457,11 +698,20 @@
       "kanji": "言葉",
       "reading": "ことば",
       "romaji": "kotoba",
-      "aliases": ["ことば"],
+      "aliases": [
+        "ことば"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["mot", "langage", "parole"],
-      "meaningEn": ["word", "language"]
+      "meaningFr": [
+        "mot",
+        "langage",
+        "parole"
+      ],
+      "meaningEn": [
+        "word",
+        "language"
+      ]
     },
     {
       "word": "世界",
@@ -471,8 +721,12 @@
       "romaji": "sekai",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["monde"],
-      "meaningEn": ["world"]
+      "meaningFr": [
+        "monde"
+      ],
+      "meaningEn": [
+        "world"
+      ]
     },
     {
       "word": "社会",
@@ -482,8 +736,12 @@
       "romaji": "shakai",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["société"],
-      "meaningEn": ["society"]
+      "meaningFr": [
+        "société"
+      ],
+      "meaningEn": [
+        "society"
+      ]
     },
     {
       "word": "会社",
@@ -493,8 +751,13 @@
       "romaji": "kaisha",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["entreprise", "société"],
-      "meaningEn": ["company"]
+      "meaningFr": [
+        "entreprise",
+        "société"
+      ],
+      "meaningEn": [
+        "company"
+      ]
     },
     {
       "word": "近所",
@@ -504,8 +767,13 @@
       "romaji": "kinjo",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["voisinage", "quartier proche"],
-      "meaningEn": ["neighborhood"]
+      "meaningFr": [
+        "voisinage",
+        "quartier proche"
+      ],
+      "meaningEn": [
+        "neighborhood"
+      ]
     },
     {
       "word": "今夜",
@@ -515,8 +783,12 @@
       "romaji": "konya",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["ce soir"],
-      "meaningEn": ["tonight"]
+      "meaningFr": [
+        "ce soir"
+      ],
+      "meaningEn": [
+        "tonight"
+      ]
     },
     {
       "word": "正月",
@@ -526,8 +798,12 @@
       "romaji": "shougatsu",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["Nouvel An"],
-      "meaningEn": ["New Year"]
+      "meaningFr": [
+        "Nouvel An"
+      ],
+      "meaningEn": [
+        "New Year"
+      ]
     },
     {
       "word": "花見",
@@ -537,8 +813,12 @@
       "romaji": "hanami",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["contemplation des cerisiers en fleurs"],
-      "meaningEn": ["cherry blossom viewing"]
+      "meaningFr": [
+        "contemplation des cerisiers en fleurs"
+      ],
+      "meaningEn": [
+        "cherry blossom viewing"
+      ]
     },
     {
       "word": "品物",
@@ -548,8 +828,15 @@
       "romaji": "shinamono",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["article", "marchandise", "objet"],
-      "meaningEn": ["goods", "article"]
+      "meaningFr": [
+        "article",
+        "marchandise",
+        "objet"
+      ],
+      "meaningEn": [
+        "goods",
+        "article"
+      ]
     },
     {
       "word": "道具",
@@ -559,8 +846,15 @@
       "romaji": "dougu",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["outil", "ustensile", "instrument"],
-      "meaningEn": ["tool", "implement"]
+      "meaningFr": [
+        "outil",
+        "ustensile",
+        "instrument"
+      ],
+      "meaningEn": [
+        "tool",
+        "implement"
+      ]
     },
     {
       "word": "鏡",
@@ -568,11 +862,17 @@
       "kanji": "鏡",
       "reading": "かがみ",
       "romaji": "kagami",
-      "aliases": ["かがみ"],
+      "aliases": [
+        "かがみ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["miroir"],
-      "meaningEn": ["mirror"]
+      "meaningFr": [
+        "miroir"
+      ],
+      "meaningEn": [
+        "mirror"
+      ]
     },
     {
       "word": "火",
@@ -580,11 +880,15 @@
       "kanji": "火",
       "reading": "ひ",
       "romaji": "hi",
-      "aliases": ["ひ"],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["feu", "flamme"],
-      "meaningEn": ["fire"]
+      "meaningFr": [
+        "feu",
+        "flamme"
+      ],
+      "meaningEn": [
+        "fire"
+      ]
     },
     {
       "word": "光",
@@ -592,11 +896,18 @@
       "kanji": "光",
       "reading": "ひかり",
       "romaji": "hikari",
-      "aliases": ["ひかり"],
+      "aliases": [
+        "ひかり"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["lumière", "rayon"],
-      "meaningEn": ["light"]
+      "meaningFr": [
+        "lumière",
+        "rayon"
+      ],
+      "meaningEn": [
+        "light"
+      ]
     },
     {
       "word": "動物",
@@ -606,8 +917,12 @@
       "romaji": "doubutsu",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["animal"],
-      "meaningEn": ["animal"]
+      "meaningFr": [
+        "animal"
+      ],
+      "meaningEn": [
+        "animal"
+      ]
     },
     {
       "word": "ラーメン",
@@ -616,8 +931,12 @@
       "romaji": "raamen",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["rāmen (nouilles en bouillon)"],
-      "meaningEn": ["ramen"]
+      "meaningFr": [
+        "rāmen (nouilles en bouillon)"
+      ],
+      "meaningEn": [
+        "ramen"
+      ]
     },
     {
       "word": "パスポート",
@@ -626,8 +945,12 @@
       "romaji": "pasupooto",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["passeport"],
-      "meaningEn": ["passport"]
+      "meaningFr": [
+        "passeport"
+      ],
+      "meaningEn": [
+        "passport"
+      ]
     },
     {
       "word": "インターネット",
@@ -636,8 +959,12 @@
       "romaji": "intaanetto",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["Internet"],
-      "meaningEn": ["Internet"]
+      "meaningFr": [
+        "Internet"
+      ],
+      "meaningEn": [
+        "Internet"
+      ]
     },
     {
       "word": "パスワード",
@@ -646,8 +973,12 @@
       "romaji": "pasuwaado",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["mot de passe"],
-      "meaningEn": ["password"]
+      "meaningFr": [
+        "mot de passe"
+      ],
+      "meaningEn": [
+        "password"
+      ]
     },
     {
       "word": "予約",
@@ -655,11 +986,19 @@
       "kanji": "予約",
       "reading": "よやく",
       "romaji": "yoyaku",
-      "aliases": ["よやく"],
+      "aliases": [
+        "よやく"
+      ],
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["réservation", "réserver"],
-      "meaningEn": ["reservation", "to reserve"]
+      "meaningFr": [
+        "réservation",
+        "réserver"
+      ],
+      "meaningEn": [
+        "reservation",
+        "to reserve"
+      ]
     },
     {
       "word": "案内",
@@ -669,8 +1008,15 @@
       "romaji": "annai",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["guide", "guidage", "guider"],
-      "meaningEn": ["guidance", "to guide"]
+      "meaningFr": [
+        "guide",
+        "guidage",
+        "guider"
+      ],
+      "meaningEn": [
+        "guidance",
+        "to guide"
+      ]
     },
     {
       "word": "準備",
@@ -680,8 +1026,14 @@
       "romaji": "junbi",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["préparation", "préparer"],
-      "meaningEn": ["preparation", "to prepare"]
+      "meaningFr": [
+        "préparation",
+        "préparer"
+      ],
+      "meaningEn": [
+        "preparation",
+        "to prepare"
+      ]
     },
     {
       "word": "出発",
@@ -691,8 +1043,14 @@
       "romaji": "shuppatsu",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["départ", "partir"],
-      "meaningEn": ["departure", "to depart"]
+      "meaningFr": [
+        "départ",
+        "partir"
+      ],
+      "meaningEn": [
+        "departure",
+        "to depart"
+      ]
     },
     {
       "word": "到着",
@@ -702,8 +1060,14 @@
       "romaji": "touchaku",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["arrivée", "arriver"],
-      "meaningEn": ["arrival", "to arrive"]
+      "meaningFr": [
+        "arrivée",
+        "arriver"
+      ],
+      "meaningEn": [
+        "arrival",
+        "to arrive"
+      ]
     },
     {
       "word": "紹介",
@@ -713,8 +1077,14 @@
       "romaji": "shoukai",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["présentation", "présenter"],
-      "meaningEn": ["introduction", "to introduce"]
+      "meaningFr": [
+        "présentation",
+        "présenter"
+      ],
+      "meaningEn": [
+        "introduction",
+        "to introduce"
+      ]
     },
     {
       "word": "説明",
@@ -724,8 +1094,14 @@
       "romaji": "setsumei",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["explication", "expliquer"],
-      "meaningEn": ["explanation", "to explain"]
+      "meaningFr": [
+        "explication",
+        "expliquer"
+      ],
+      "meaningEn": [
+        "explanation",
+        "to explain"
+      ]
     },
     {
       "word": "約束",
@@ -735,8 +1111,16 @@
       "romaji": "yakusoku",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["promesse", "rendez-vous", "promettre"],
-      "meaningEn": ["promise", "appointment", "to promise"]
+      "meaningFr": [
+        "promesse",
+        "rendez-vous",
+        "promettre"
+      ],
+      "meaningEn": [
+        "promise",
+        "appointment",
+        "to promise"
+      ]
     },
     {
       "word": "相談",
@@ -746,8 +1130,14 @@
       "romaji": "soudan",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["consultation", "demander conseil"],
-      "meaningEn": ["consultation", "to consult"]
+      "meaningFr": [
+        "consultation",
+        "demander conseil"
+      ],
+      "meaningEn": [
+        "consultation",
+        "to consult"
+      ]
     },
     {
       "word": "連絡",
@@ -757,8 +1147,14 @@
       "romaji": "renraku",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["contact", "contacter"],
-      "meaningEn": ["contact", "to contact"]
+      "meaningFr": [
+        "contact",
+        "contacter"
+      ],
+      "meaningEn": [
+        "contact",
+        "to contact"
+      ]
     },
     {
       "word": "安心",
@@ -766,11 +1162,19 @@
       "kanji": "安心",
       "reading": "あんしん",
       "romaji": "anshin",
-      "aliases": ["あんしん"],
+      "aliases": [
+        "あんしん"
+      ],
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["soulagement", "être rassuré"],
-      "meaningEn": ["relief", "peace of mind"]
+      "meaningFr": [
+        "soulagement",
+        "être rassuré"
+      ],
+      "meaningEn": [
+        "relief",
+        "peace of mind"
+      ]
     },
     {
       "word": "心配",
@@ -780,8 +1184,14 @@
       "romaji": "shinpai",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["inquiétude", "s'inquiéter"],
-      "meaningEn": ["worry", "to worry"]
+      "meaningFr": [
+        "inquiétude",
+        "s'inquiéter"
+      ],
+      "meaningEn": [
+        "worry",
+        "to worry"
+      ]
     },
     {
       "word": "注意",
@@ -791,8 +1201,16 @@
       "romaji": "chuui",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["attention", "faire attention", "avertir"],
-      "meaningEn": ["caution", "attention", "to be careful"]
+      "meaningFr": [
+        "attention",
+        "faire attention",
+        "avertir"
+      ],
+      "meaningEn": [
+        "caution",
+        "attention",
+        "to be careful"
+      ]
     },
     {
       "word": "挨拶",
@@ -800,11 +1218,19 @@
       "kanji": "挨拶",
       "reading": "あいさつ",
       "romaji": "aisatsu",
-      "aliases": ["あいさつ"],
+      "aliases": [
+        "あいさつ"
+      ],
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["salutation", "saluer"],
-      "meaningEn": ["greeting", "to greet"]
+      "meaningFr": [
+        "salutation",
+        "saluer"
+      ],
+      "meaningEn": [
+        "greeting",
+        "to greet"
+      ]
     },
     {
       "word": "返事",
@@ -814,8 +1240,14 @@
       "romaji": "henji",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["réponse", "répondre"],
-      "meaningEn": ["reply", "to reply"]
+      "meaningFr": [
+        "réponse",
+        "répondre"
+      ],
+      "meaningEn": [
+        "reply",
+        "to reply"
+      ]
     },
     {
       "word": "注文",
@@ -825,8 +1257,14 @@
       "romaji": "chuumon",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["commande", "commander"],
-      "meaningEn": ["order", "to order"]
+      "meaningFr": [
+        "commande",
+        "commander"
+      ],
+      "meaningEn": [
+        "order",
+        "to order"
+      ]
     },
     {
       "word": "経験",
@@ -836,8 +1274,14 @@
       "romaji": "keiken",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["expérience", "expérimenter"],
-      "meaningEn": ["experience", "to experience"]
+      "meaningFr": [
+        "expérience",
+        "expérimenter"
+      ],
+      "meaningEn": [
+        "experience",
+        "to experience"
+      ]
     },
     {
       "word": "運転",
@@ -847,8 +1291,14 @@
       "romaji": "unten",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["conduite", "conduire"],
-      "meaningEn": ["driving", "to drive"]
+      "meaningFr": [
+        "conduite",
+        "conduire"
+      ],
+      "meaningEn": [
+        "driving",
+        "to drive"
+      ]
     },
     {
       "word": "運動",
@@ -858,8 +1308,14 @@
       "romaji": "undou",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["exercice physique", "faire du sport"],
-      "meaningEn": ["exercise", "to exercise"]
+      "meaningFr": [
+        "exercice physique",
+        "faire du sport"
+      ],
+      "meaningEn": [
+        "exercise",
+        "to exercise"
+      ]
     },
     {
       "word": "留学",
@@ -869,8 +1325,14 @@
       "romaji": "ryuugaku",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["études à l'étranger", "étudier à l'étranger"],
-      "meaningEn": ["study abroad", "to study abroad"]
+      "meaningFr": [
+        "études à l'étranger",
+        "étudier à l'étranger"
+      ],
+      "meaningEn": [
+        "study abroad",
+        "to study abroad"
+      ]
     },
     {
       "word": "見物",
@@ -880,8 +1342,14 @@
       "romaji": "kenbutsu",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["visite touristique", "visiter"],
-      "meaningEn": ["sightseeing", "to sightsee"]
+      "meaningFr": [
+        "visite touristique",
+        "visiter"
+      ],
+      "meaningEn": [
+        "sightseeing",
+        "to sightsee"
+      ]
     },
     {
       "word": "利用",
@@ -891,8 +1359,15 @@
       "romaji": "riyou",
       "pos": "Nom, Verbe suru",
       "jlpt": "N4",
-      "meaningFr": ["utilisation", "utiliser"],
-      "meaningEn": ["use", "utilization", "to use"]
+      "meaningFr": [
+        "utilisation",
+        "utiliser"
+      ],
+      "meaningEn": [
+        "use",
+        "utilization",
+        "to use"
+      ]
     },
     {
       "word": "思う",
@@ -900,11 +1375,20 @@
       "kanji": "思う",
       "reading": "おもう",
       "romaji": "omou",
-      "aliases": ["おもう"],
+      "aliases": [
+        "おもう"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["penser", "croire", "ressentir"],
-      "meaningEn": ["to think", "to feel"]
+      "meaningFr": [
+        "penser",
+        "croire",
+        "ressentir"
+      ],
+      "meaningEn": [
+        "to think",
+        "to feel"
+      ]
     },
     {
       "word": "動く",
@@ -912,11 +1396,20 @@
       "kanji": "動く",
       "reading": "うごく",
       "romaji": "ugoku",
-      "aliases": ["うごく"],
+      "aliases": [
+        "うごく"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["bouger", "se déplacer", "fonctionner"],
-      "meaningEn": ["to move", "to operate"]
+      "meaningFr": [
+        "bouger",
+        "se déplacer",
+        "fonctionner"
+      ],
+      "meaningEn": [
+        "to move",
+        "to operate"
+      ]
     },
     {
       "word": "驚く",
@@ -924,11 +1417,18 @@
       "kanji": "驚く",
       "reading": "おどろく",
       "romaji": "odoroku",
-      "aliases": ["おどろく"],
+      "aliases": [
+        "おどろく"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["être surpris", "s'étonner"],
-      "meaningEn": ["to be surprised"]
+      "meaningFr": [
+        "être surpris",
+        "s'étonner"
+      ],
+      "meaningEn": [
+        "to be surprised"
+      ]
     },
     {
       "word": "急ぐ",
@@ -936,11 +1436,17 @@
       "kanji": "急ぐ",
       "reading": "いそぐ",
       "romaji": "isogu",
-      "aliases": ["いそぐ"],
+      "aliases": [
+        "いそぐ"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["se dépêcher"],
-      "meaningEn": ["to hurry"]
+      "meaningFr": [
+        "se dépêcher"
+      ],
+      "meaningEn": [
+        "to hurry"
+      ]
     },
     {
       "word": "祈る",
@@ -948,11 +1454,18 @@
       "kanji": "祈る",
       "reading": "いのる",
       "romaji": "inoru",
-      "aliases": ["いのる"],
+      "aliases": [
+        "いのる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["prier", "souhaiter"],
-      "meaningEn": ["to pray"]
+      "meaningFr": [
+        "prier",
+        "souhaiter"
+      ],
+      "meaningEn": [
+        "to pray"
+      ]
     },
     {
       "word": "選ぶ",
@@ -960,11 +1473,19 @@
       "kanji": "選ぶ",
       "reading": "えらぶ",
       "romaji": "erabu",
-      "aliases": ["えらぶ"],
+      "aliases": [
+        "えらぶ"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["choisir", "sélectionner"],
-      "meaningEn": ["to choose", "to select"]
+      "meaningFr": [
+        "choisir",
+        "sélectionner"
+      ],
+      "meaningEn": [
+        "to choose",
+        "to select"
+      ]
     },
     {
       "word": "送る",
@@ -972,11 +1493,19 @@
       "kanji": "送る",
       "reading": "おくる",
       "romaji": "okuru",
-      "aliases": ["おくる"],
+      "aliases": [
+        "おくる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["envoyer", "raccompagner"],
-      "meaningEn": ["to send", "to see off"]
+      "meaningFr": [
+        "envoyer",
+        "raccompagner"
+      ],
+      "meaningEn": [
+        "to send",
+        "to see off"
+      ]
     },
     {
       "word": "落とす",
@@ -984,11 +1513,19 @@
       "kanji": "落とす",
       "reading": "おとす",
       "romaji": "otosu",
-      "aliases": ["おとす"],
+      "aliases": [
+        "おとす"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["faire tomber", "perdre"],
-      "meaningEn": ["to drop", "to lose"]
+      "meaningFr": [
+        "faire tomber",
+        "perdre"
+      ],
+      "meaningEn": [
+        "to drop",
+        "to lose"
+      ]
     },
     {
       "word": "踊る",
@@ -996,11 +1533,17 @@
       "kanji": "踊る",
       "reading": "おどる",
       "romaji": "odoru",
-      "aliases": ["おどる"],
+      "aliases": [
+        "おどる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["danser"],
-      "meaningEn": ["to dance"]
+      "meaningFr": [
+        "danser"
+      ],
+      "meaningEn": [
+        "to dance"
+      ]
     },
     {
       "word": "思い出す",
@@ -1008,11 +1551,19 @@
       "kanji": "思い出す",
       "reading": "おもいだす",
       "romaji": "omoidasu",
-      "aliases": ["おもいだす"],
+      "aliases": [
+        "おもいだす"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["se souvenir", "se rappeler"],
-      "meaningEn": ["to remember", "to recall"]
+      "meaningFr": [
+        "se souvenir",
+        "se rappeler"
+      ],
+      "meaningEn": [
+        "to remember",
+        "to recall"
+      ]
     },
     {
       "word": "通う",
@@ -1020,11 +1571,19 @@
       "kanji": "通う",
       "reading": "かよう",
       "romaji": "kayou",
-      "aliases": ["かよう"],
+      "aliases": [
+        "かよう"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["fréquenter", "faire la navette"],
-      "meaningEn": ["to commute", "to attend regularly"]
+      "meaningFr": [
+        "fréquenter",
+        "faire la navette"
+      ],
+      "meaningEn": [
+        "to commute",
+        "to attend regularly"
+      ]
     },
     {
       "word": "変わる",
@@ -1032,11 +1591,17 @@
       "kanji": "変わる",
       "reading": "かわる",
       "romaji": "kawaru",
-      "aliases": ["かわる"],
+      "aliases": [
+        "かわる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["changer (intransitif)"],
-      "meaningEn": ["to change"]
+      "meaningFr": [
+        "changer (intransitif)"
+      ],
+      "meaningEn": [
+        "to change"
+      ]
     },
     {
       "word": "飾る",
@@ -1044,11 +1609,18 @@
       "kanji": "飾る",
       "reading": "かざる",
       "romaji": "kazaru",
-      "aliases": ["かざる"],
+      "aliases": [
+        "かざる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["décorer", "orner"],
-      "meaningEn": ["to decorate"]
+      "meaningFr": [
+        "décorer",
+        "orner"
+      ],
+      "meaningEn": [
+        "to decorate"
+      ]
     },
     {
       "word": "勝つ",
@@ -1056,11 +1628,18 @@
       "kanji": "勝つ",
       "reading": "かつ",
       "romaji": "katsu",
-      "aliases": ["かつ"],
+      "aliases": [
+        "かつ"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["gagner", "vaincre"],
-      "meaningEn": ["to win"]
+      "meaningFr": [
+        "gagner",
+        "vaincre"
+      ],
+      "meaningEn": [
+        "to win"
+      ]
     },
     {
       "word": "暮らす",
@@ -1068,11 +1647,19 @@
       "kanji": "暮らす",
       "reading": "くらす",
       "romaji": "kurasu",
-      "aliases": ["くらす"],
+      "aliases": [
+        "くらす"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["vivre", "mener une vie"],
-      "meaningEn": ["to live", "to make a living"]
+      "meaningFr": [
+        "vivre",
+        "mener une vie"
+      ],
+      "meaningEn": [
+        "to live",
+        "to make a living"
+      ]
     },
     {
       "word": "困る",
@@ -1080,11 +1667,19 @@
       "kanji": "困る",
       "reading": "こまる",
       "romaji": "komaru",
-      "aliases": ["こまる"],
+      "aliases": [
+        "こまる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["être ennuyé", "avoir des difficultés"],
-      "meaningEn": ["to be troubled", "to have difficulty"]
+      "meaningFr": [
+        "être ennuyé",
+        "avoir des difficultés"
+      ],
+      "meaningEn": [
+        "to be troubled",
+        "to have difficulty"
+      ]
     },
     {
       "word": "探す",
@@ -1092,11 +1687,19 @@
       "kanji": "探す",
       "reading": "さがす",
       "romaji": "sagasu",
-      "aliases": ["さがす"],
+      "aliases": [
+        "さがす"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["chercher", "rechercher"],
-      "meaningEn": ["to search for", "to look for"]
+      "meaningFr": [
+        "chercher",
+        "rechercher"
+      ],
+      "meaningEn": [
+        "to search for",
+        "to look for"
+      ]
     },
     {
       "word": "触る",
@@ -1104,11 +1707,17 @@
       "kanji": "触る",
       "reading": "さわる",
       "romaji": "sawaru",
-      "aliases": ["さわる"],
+      "aliases": [
+        "さわる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["toucher"],
-      "meaningEn": ["to touch"]
+      "meaningFr": [
+        "toucher"
+      ],
+      "meaningEn": [
+        "to touch"
+      ]
     },
     {
       "word": "泣く",
@@ -1116,11 +1725,18 @@
       "kanji": "泣く",
       "reading": "なく",
       "romaji": "naku",
-      "aliases": ["なく"],
+      "aliases": [
+        "なく"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["pleurer"],
-      "meaningEn": ["to cry", "to weep"]
+      "meaningFr": [
+        "pleurer"
+      ],
+      "meaningEn": [
+        "to cry",
+        "to weep"
+      ]
     },
     {
       "word": "運ぶ",
@@ -1128,11 +1744,19 @@
       "kanji": "運ぶ",
       "reading": "はこぶ",
       "romaji": "hakobu",
-      "aliases": ["はこぶ"],
+      "aliases": [
+        "はこぶ"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["transporter", "porter"],
-      "meaningEn": ["to carry", "to transport"]
+      "meaningFr": [
+        "transporter",
+        "porter"
+      ],
+      "meaningEn": [
+        "to carry",
+        "to transport"
+      ]
     },
     {
       "word": "払う",
@@ -1140,11 +1764,17 @@
       "kanji": "払う",
       "reading": "はらう",
       "romaji": "harau",
-      "aliases": ["はらう"],
+      "aliases": [
+        "はらう"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["payer"],
-      "meaningEn": ["to pay"]
+      "meaningFr": [
+        "payer"
+      ],
+      "meaningEn": [
+        "to pay"
+      ]
     },
     {
       "word": "光る",
@@ -1152,11 +1782,19 @@
       "kanji": "光る",
       "reading": "ひかる",
       "romaji": "hikaru",
-      "aliases": ["ひかる"],
+      "aliases": [
+        "ひかる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["briller", "luire"],
-      "meaningEn": ["to shine", "to glitter"]
+      "meaningFr": [
+        "briller",
+        "luire"
+      ],
+      "meaningEn": [
+        "to shine",
+        "to glitter"
+      ]
     },
     {
       "word": "拾う",
@@ -1164,11 +1802,17 @@
       "kanji": "拾う",
       "reading": "ひろう",
       "romaji": "hirou",
-      "aliases": ["ひろう"],
+      "aliases": [
+        "ひろう"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["ramasser"],
-      "meaningEn": ["to pick up"]
+      "meaningFr": [
+        "ramasser"
+      ],
+      "meaningEn": [
+        "to pick up"
+      ]
     },
     {
       "word": "吹く",
@@ -1176,11 +1820,14 @@
       "kanji": "吹く",
       "reading": "ふく",
       "romaji": "fuku",
-      "aliases": ["ふく"],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["souffler (vent, instrument)"],
-      "meaningEn": ["to blow"]
+      "meaningFr": [
+        "souffler (vent, instrument)"
+      ],
+      "meaningEn": [
+        "to blow"
+      ]
     },
     {
       "word": "間に合う",
@@ -1188,11 +1835,18 @@
       "kanji": "間に合う",
       "reading": "まにあう",
       "romaji": "maniau",
-      "aliases": ["まにあう"],
+      "aliases": [
+        "まにあう"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["être à l'heure", "suffire"],
-      "meaningEn": ["to be in time"]
+      "meaningFr": [
+        "être à l'heure",
+        "suffire"
+      ],
+      "meaningEn": [
+        "to be in time"
+      ]
     },
     {
       "word": "見つかる",
@@ -1200,11 +1854,18 @@
       "kanji": "見つかる",
       "reading": "みつかる",
       "romaji": "mitsukaru",
-      "aliases": ["みつかる"],
+      "aliases": [
+        "みつかる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["être trouvé", "se découvrir"],
-      "meaningEn": ["to be found"]
+      "meaningFr": [
+        "être trouvé",
+        "se découvrir"
+      ],
+      "meaningEn": [
+        "to be found"
+      ]
     },
     {
       "word": "向かう",
@@ -1212,11 +1873,19 @@
       "kanji": "向かう",
       "reading": "むかう",
       "romaji": "mukau",
-      "aliases": ["むかう"],
+      "aliases": [
+        "むかう"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["se diriger vers", "faire face à"],
-      "meaningEn": ["to head toward", "to face"]
+      "meaningFr": [
+        "se diriger vers",
+        "faire face à"
+      ],
+      "meaningEn": [
+        "to head toward",
+        "to face"
+      ]
     },
     {
       "word": "戻る",
@@ -1224,11 +1893,19 @@
       "kanji": "戻る",
       "reading": "もどる",
       "romaji": "modoru",
-      "aliases": ["もどる"],
+      "aliases": [
+        "もどる"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["revenir", "retourner en arrière"],
-      "meaningEn": ["to return", "to go back"]
+      "meaningFr": [
+        "revenir",
+        "retourner en arrière"
+      ],
+      "meaningEn": [
+        "to return",
+        "to go back"
+      ]
     },
     {
       "word": "焼く",
@@ -1236,11 +1913,21 @@
       "kanji": "焼く",
       "reading": "やく",
       "romaji": "yaku",
-      "aliases": ["やく"],
+      "aliases": [
+        "やく"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["griller", "cuire au four", "brûler"],
-      "meaningEn": ["to grill", "to bake", "to burn"]
+      "meaningFr": [
+        "griller",
+        "cuire au four",
+        "brûler"
+      ],
+      "meaningEn": [
+        "to grill",
+        "to bake",
+        "to burn"
+      ]
     },
     {
       "word": "喜ぶ",
@@ -1248,11 +1935,19 @@
       "kanji": "喜ぶ",
       "reading": "よろこぶ",
       "romaji": "yorokobu",
-      "aliases": ["よろこぶ"],
+      "aliases": [
+        "よろこぶ"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["se réjouir", "être heureux"],
-      "meaningEn": ["to be glad", "to rejoice"]
+      "meaningFr": [
+        "se réjouir",
+        "être heureux"
+      ],
+      "meaningEn": [
+        "to be glad",
+        "to rejoice"
+      ]
     },
     {
       "word": "笑う",
@@ -1260,11 +1955,19 @@
       "kanji": "笑う",
       "reading": "わらう",
       "romaji": "warau",
-      "aliases": ["わらう"],
+      "aliases": [
+        "わらう"
+      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["rire", "sourire"],
-      "meaningEn": ["to laugh", "to smile"]
+      "meaningFr": [
+        "rire",
+        "sourire"
+      ],
+      "meaningEn": [
+        "to laugh",
+        "to smile"
+      ]
     },
     {
       "word": "要る",
@@ -1274,8 +1977,14 @@
       "romaji": "iru",
       "pos": "Verbe Godan",
       "jlpt": "N4",
-      "meaningFr": ["avoir besoin de", "falloir"],
-      "meaningEn": ["to need", "to require"]
+      "meaningFr": [
+        "avoir besoin de",
+        "falloir"
+      ],
+      "meaningEn": [
+        "to need",
+        "to require"
+      ]
     },
     {
       "word": "集める",
@@ -1283,11 +1992,20 @@
       "kanji": "集める",
       "reading": "あつめる",
       "romaji": "atsumeru",
-      "aliases": ["あつめる"],
+      "aliases": [
+        "あつめる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["rassembler", "collectionner", "réunir"],
-      "meaningEn": ["to collect", "to gather"]
+      "meaningFr": [
+        "rassembler",
+        "collectionner",
+        "réunir"
+      ],
+      "meaningEn": [
+        "to collect",
+        "to gather"
+      ]
     },
     {
       "word": "生きる",
@@ -1295,11 +2013,17 @@
       "kanji": "生きる",
       "reading": "いきる",
       "romaji": "ikiru",
-      "aliases": ["いきる"],
+      "aliases": [
+        "いきる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["vivre"],
-      "meaningEn": ["to live"]
+      "meaningFr": [
+        "vivre"
+      ],
+      "meaningEn": [
+        "to live"
+      ]
     },
     {
       "word": "受ける",
@@ -1307,11 +2031,19 @@
       "kanji": "受ける",
       "reading": "うける",
       "romaji": "ukeru",
-      "aliases": ["うける"],
+      "aliases": [
+        "うける"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["recevoir", "passer (un examen)"],
-      "meaningEn": ["to receive", "to take (an exam)"]
+      "meaningFr": [
+        "recevoir",
+        "passer (un examen)"
+      ],
+      "meaningEn": [
+        "to receive",
+        "to take (an exam)"
+      ]
     },
     {
       "word": "落ちる",
@@ -1319,11 +2051,19 @@
       "kanji": "落ちる",
       "reading": "おちる",
       "romaji": "ochiru",
-      "aliases": ["おちる"],
+      "aliases": [
+        "おちる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["tomber", "échouer"],
-      "meaningEn": ["to fall", "to fail"]
+      "meaningFr": [
+        "tomber",
+        "échouer"
+      ],
+      "meaningEn": [
+        "to fall",
+        "to fail"
+      ]
     },
     {
       "word": "片付ける",
@@ -1331,11 +2071,18 @@
       "kanji": "片付ける",
       "reading": "かたづける",
       "romaji": "katazukeru",
-      "aliases": ["かたづける"],
+      "aliases": [
+        "かたづける"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["ranger", "mettre en ordre"],
-      "meaningEn": ["to tidy up"]
+      "meaningFr": [
+        "ranger",
+        "mettre en ordre"
+      ],
+      "meaningEn": [
+        "to tidy up"
+      ]
     },
     {
       "word": "変える",
@@ -1343,11 +2090,15 @@
       "kanji": "変える",
       "reading": "かえる",
       "romaji": "kaeru",
-      "aliases": ["かえる"],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["changer", "modifier (transitif)"],
-      "meaningEn": ["to change (something)"]
+      "meaningFr": [
+        "changer",
+        "modifier (transitif)"
+      ],
+      "meaningEn": [
+        "to change (something)"
+      ]
     },
     {
       "word": "考える",
@@ -1355,11 +2106,19 @@
       "kanji": "考える",
       "reading": "かんがえる",
       "romaji": "kangaeru",
-      "aliases": ["かんがえる"],
+      "aliases": [
+        "かんがえる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["réfléchir", "penser à"],
-      "meaningEn": ["to think", "to consider"]
+      "meaningFr": [
+        "réfléchir",
+        "penser à"
+      ],
+      "meaningEn": [
+        "to think",
+        "to consider"
+      ]
     },
     {
       "word": "聞こえる",
@@ -1367,11 +2126,19 @@
       "kanji": "聞こえる",
       "reading": "きこえる",
       "romaji": "kikoeru",
-      "aliases": ["きこえる"],
+      "aliases": [
+        "きこえる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["être audible", "entendre"],
-      "meaningEn": ["to be audible", "to be heard"]
+      "meaningFr": [
+        "être audible",
+        "entendre"
+      ],
+      "meaningEn": [
+        "to be audible",
+        "to be heard"
+      ]
     },
     {
       "word": "決める",
@@ -1379,11 +2146,18 @@
       "kanji": "決める",
       "reading": "きめる",
       "romaji": "kimeru",
-      "aliases": ["きめる"],
+      "aliases": [
+        "きめる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["décider", "choisir"],
-      "meaningEn": ["to decide"]
+      "meaningFr": [
+        "décider",
+        "choisir"
+      ],
+      "meaningEn": [
+        "to decide"
+      ]
     },
     {
       "word": "比べる",
@@ -1391,11 +2165,17 @@
       "kanji": "比べる",
       "reading": "くらべる",
       "romaji": "kuraberu",
-      "aliases": ["くらべる"],
+      "aliases": [
+        "くらべる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["comparer"],
-      "meaningEn": ["to compare"]
+      "meaningFr": [
+        "comparer"
+      ],
+      "meaningEn": [
+        "to compare"
+      ]
     },
     {
       "word": "くれる",
@@ -1404,8 +2184,12 @@
       "romaji": "kureru",
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["donner (au locuteur ou à son groupe)"],
-      "meaningEn": ["to give (to me/us)"]
+      "meaningFr": [
+        "donner (au locuteur ou à son groupe)"
+      ],
+      "meaningEn": [
+        "to give (to me/us)"
+      ]
     },
     {
       "word": "壊れる",
@@ -1413,11 +2197,19 @@
       "kanji": "壊れる",
       "reading": "こわれる",
       "romaji": "kowareru",
-      "aliases": ["こわれる"],
+      "aliases": [
+        "こわれる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["se casser", "tomber en panne"],
-      "meaningEn": ["to break", "to be broken"]
+      "meaningFr": [
+        "se casser",
+        "tomber en panne"
+      ],
+      "meaningEn": [
+        "to break",
+        "to be broken"
+      ]
     },
     {
       "word": "育てる",
@@ -1425,11 +2217,20 @@
       "kanji": "育てる",
       "reading": "そだてる",
       "romaji": "sodateru",
-      "aliases": ["そだてる"],
+      "aliases": [
+        "そだてる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["élever", "cultiver", "faire grandir"],
-      "meaningEn": ["to raise", "to bring up"]
+      "meaningFr": [
+        "élever",
+        "cultiver",
+        "faire grandir"
+      ],
+      "meaningEn": [
+        "to raise",
+        "to bring up"
+      ]
     },
     {
       "word": "調べる",
@@ -1437,11 +2238,20 @@
       "kanji": "調べる",
       "reading": "しらべる",
       "romaji": "shiraberu",
-      "aliases": ["しらべる"],
+      "aliases": [
+        "しらべる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["vérifier", "rechercher", "examiner"],
-      "meaningEn": ["to investigate", "to check"]
+      "meaningFr": [
+        "vérifier",
+        "rechercher",
+        "examiner"
+      ],
+      "meaningEn": [
+        "to investigate",
+        "to check"
+      ]
     },
     {
       "word": "捨てる",
@@ -1449,11 +2259,18 @@
       "kanji": "捨てる",
       "reading": "すてる",
       "romaji": "suteru",
-      "aliases": ["すてる"],
+      "aliases": [
+        "すてる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["jeter", "abandonner"],
-      "meaningEn": ["to throw away"]
+      "meaningFr": [
+        "jeter",
+        "abandonner"
+      ],
+      "meaningEn": [
+        "to throw away"
+      ]
     },
     {
       "word": "助ける",
@@ -1461,11 +2278,20 @@
       "kanji": "助ける",
       "reading": "たすける",
       "romaji": "tasukeru",
-      "aliases": ["たすける"],
+      "aliases": [
+        "たすける"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["aider", "sauver", "secourir"],
-      "meaningEn": ["to help", "to save"]
+      "meaningFr": [
+        "aider",
+        "sauver",
+        "secourir"
+      ],
+      "meaningEn": [
+        "to help",
+        "to save"
+      ]
     },
     {
       "word": "続ける",
@@ -1473,11 +2299,17 @@
       "kanji": "続ける",
       "reading": "つづける",
       "romaji": "tsuzukeru",
-      "aliases": ["つづける"],
+      "aliases": [
+        "つづける"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["continuer"],
-      "meaningEn": ["to continue"]
+      "meaningFr": [
+        "continuer"
+      ],
+      "meaningEn": [
+        "to continue"
+      ]
     },
     {
       "word": "伝える",
@@ -1485,11 +2317,19 @@
       "kanji": "伝える",
       "reading": "つたえる",
       "romaji": "tsutaeru",
-      "aliases": ["つたえる"],
+      "aliases": [
+        "つたえる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["transmettre", "communiquer"],
-      "meaningEn": ["to convey", "to tell"]
+      "meaningFr": [
+        "transmettre",
+        "communiquer"
+      ],
+      "meaningEn": [
+        "to convey",
+        "to tell"
+      ]
     },
     {
       "word": "届ける",
@@ -1497,11 +2337,20 @@
       "kanji": "届ける",
       "reading": "とどける",
       "romaji": "todokeru",
-      "aliases": ["とどける"],
+      "aliases": [
+        "とどける"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["livrer", "remettre", "déclarer"],
-      "meaningEn": ["to deliver", "to report"]
+      "meaningFr": [
+        "livrer",
+        "remettre",
+        "déclarer"
+      ],
+      "meaningEn": [
+        "to deliver",
+        "to report"
+      ]
     },
     {
       "word": "始める",
@@ -1509,11 +2358,18 @@
       "kanji": "始める",
       "reading": "はじめる",
       "romaji": "hajimeru",
-      "aliases": ["はじめる"],
+      "aliases": [
+        "はじめる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["commencer (transitif)"],
-      "meaningEn": ["to begin", "to start"]
+      "meaningFr": [
+        "commencer (transitif)"
+      ],
+      "meaningEn": [
+        "to begin",
+        "to start"
+      ]
     },
     {
       "word": "負ける",
@@ -1521,11 +2377,18 @@
       "kanji": "負ける",
       "reading": "まける",
       "romaji": "makeru",
-      "aliases": ["まける"],
+      "aliases": [
+        "まける"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["perdre (un match, un combat)"],
-      "meaningEn": ["to lose", "to be defeated"]
+      "meaningFr": [
+        "perdre (un match, un combat)"
+      ],
+      "meaningEn": [
+        "to lose",
+        "to be defeated"
+      ]
     },
     {
       "word": "見える",
@@ -1533,11 +2396,18 @@
       "kanji": "見える",
       "reading": "みえる",
       "romaji": "mieru",
-      "aliases": ["みえる"],
+      "aliases": [
+        "みえる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["être visible", "apercevoir"],
-      "meaningEn": ["to be visible"]
+      "meaningFr": [
+        "être visible",
+        "apercevoir"
+      ],
+      "meaningEn": [
+        "to be visible"
+      ]
     },
     {
       "word": "見つける",
@@ -1545,11 +2415,18 @@
       "kanji": "見つける",
       "reading": "みつける",
       "romaji": "mitsukeru",
-      "aliases": ["みつける"],
+      "aliases": [
+        "みつける"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["trouver", "découvrir"],
-      "meaningEn": ["to find"]
+      "meaningFr": [
+        "trouver",
+        "découvrir"
+      ],
+      "meaningEn": [
+        "to find"
+      ]
     },
     {
       "word": "迎える",
@@ -1557,11 +2434,19 @@
       "kanji": "迎える",
       "reading": "むかえる",
       "romaji": "mukaeru",
-      "aliases": ["むかえる"],
+      "aliases": [
+        "むかえる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["accueillir", "aller chercher quelqu'un"],
-      "meaningEn": ["to welcome", "to meet"]
+      "meaningFr": [
+        "accueillir",
+        "aller chercher quelqu'un"
+      ],
+      "meaningEn": [
+        "to welcome",
+        "to meet"
+      ]
     },
     {
       "word": "辞める",
@@ -1569,11 +2454,20 @@
       "kanji": "辞める",
       "reading": "やめる",
       "romaji": "yameru",
-      "aliases": ["やめる"],
+      "aliases": [
+        "やめる"
+      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
-      "meaningFr": ["quitter (un emploi)", "démissionner", "arrêter"],
-      "meaningEn": ["to quit", "to resign"]
+      "meaningFr": [
+        "quitter (un emploi)",
+        "démissionner",
+        "arrêter"
+      ],
+      "meaningEn": [
+        "to quit",
+        "to resign"
+      ]
     },
     {
       "word": "浅い",
@@ -1581,11 +2475,18 @@
       "kanji": "浅い",
       "reading": "あさい",
       "romaji": "asai",
-      "aliases": ["あさい"],
+      "aliases": [
+        "あさい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["peu profond", "superficiel"],
-      "meaningEn": ["shallow"]
+      "meaningFr": [
+        "peu profond",
+        "superficiel"
+      ],
+      "meaningEn": [
+        "shallow"
+      ]
     },
     {
       "word": "危ない",
@@ -1593,11 +2494,17 @@
       "kanji": "危ない",
       "reading": "あぶない",
       "romaji": "abunai",
-      "aliases": ["あぶない"],
+      "aliases": [
+        "あぶない"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["dangereux"],
-      "meaningEn": ["dangerous"]
+      "meaningFr": [
+        "dangereux"
+      ],
+      "meaningEn": [
+        "dangerous"
+      ]
     },
     {
       "word": "嬉しい",
@@ -1605,11 +2512,20 @@
       "kanji": "嬉しい",
       "reading": "うれしい",
       "romaji": "ureshii",
-      "aliases": ["うれしい"],
+      "aliases": [
+        "うれしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["heureux", "content", "ravi"],
-      "meaningEn": ["happy", "glad"]
+      "meaningFr": [
+        "heureux",
+        "content",
+        "ravi"
+      ],
+      "meaningEn": [
+        "happy",
+        "glad"
+      ]
     },
     {
       "word": "悲しい",
@@ -1617,11 +2533,17 @@
       "kanji": "悲しい",
       "reading": "かなしい",
       "romaji": "kanashii",
-      "aliases": ["かなしい"],
+      "aliases": [
+        "かなしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["triste"],
-      "meaningEn": ["sad"]
+      "meaningFr": [
+        "triste"
+      ],
+      "meaningEn": [
+        "sad"
+      ]
     },
     {
       "word": "可愛い",
@@ -1629,11 +2551,19 @@
       "kanji": "可愛い",
       "reading": "かわいい",
       "romaji": "kawaii",
-      "aliases": ["かわいい"],
+      "aliases": [
+        "かわいい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["mignon", "joli"],
-      "meaningEn": ["cute", "adorable"]
+      "meaningFr": [
+        "mignon",
+        "joli"
+      ],
+      "meaningEn": [
+        "cute",
+        "adorable"
+      ]
     },
     {
       "word": "厳しい",
@@ -1641,11 +2571,20 @@
       "kanji": "厳しい",
       "reading": "きびしい",
       "romaji": "kibishii",
-      "aliases": ["きびしい"],
+      "aliases": [
+        "きびしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["strict", "sévère", "rigoureux"],
-      "meaningEn": ["strict", "severe"]
+      "meaningFr": [
+        "strict",
+        "sévère",
+        "rigoureux"
+      ],
+      "meaningEn": [
+        "strict",
+        "severe"
+      ]
     },
     {
       "word": "苦しい",
@@ -1653,11 +2592,20 @@
       "kanji": "苦しい",
       "reading": "くるしい",
       "romaji": "kurushii",
-      "aliases": ["くるしい"],
+      "aliases": [
+        "くるしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["douloureux", "pénible", "difficile"],
-      "meaningEn": ["painful", "hard"]
+      "meaningFr": [
+        "douloureux",
+        "pénible",
+        "difficile"
+      ],
+      "meaningEn": [
+        "painful",
+        "hard"
+      ]
     },
     {
       "word": "細かい",
@@ -1665,11 +2613,21 @@
       "kanji": "細かい",
       "reading": "こまかい",
       "romaji": "komakai",
-      "aliases": ["こまかい"],
+      "aliases": [
+        "こまかい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["fin", "détaillé", "minutieux"],
-      "meaningEn": ["small", "detailed", "fine"]
+      "meaningFr": [
+        "fin",
+        "détaillé",
+        "minutieux"
+      ],
+      "meaningEn": [
+        "small",
+        "detailed",
+        "fine"
+      ]
     },
     {
       "word": "怖い",
@@ -1677,11 +2635,19 @@
       "kanji": "怖い",
       "reading": "こわい",
       "romaji": "kowai",
-      "aliases": ["こわい"],
+      "aliases": [
+        "こわい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["effrayant", "avoir peur"],
-      "meaningEn": ["scary", "frightening"]
+      "meaningFr": [
+        "effrayant",
+        "avoir peur"
+      ],
+      "meaningEn": [
+        "scary",
+        "frightening"
+      ]
     },
     {
       "word": "寂しい",
@@ -1689,11 +2655,20 @@
       "kanji": "寂しい",
       "reading": "さびしい",
       "romaji": "sabishii",
-      "aliases": ["さびしい"],
+      "aliases": [
+        "さびしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["seul", "solitaire", "triste"],
-      "meaningEn": ["lonely", "sad"]
+      "meaningFr": [
+        "seul",
+        "solitaire",
+        "triste"
+      ],
+      "meaningEn": [
+        "lonely",
+        "sad"
+      ]
     },
     {
       "word": "素晴らしい",
@@ -1701,11 +2676,20 @@
       "kanji": "素晴らしい",
       "reading": "すばらしい",
       "romaji": "subarashii",
-      "aliases": ["すばらしい"],
+      "aliases": [
+        "すばらしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["merveilleux", "magnifique", "formidable"],
-      "meaningEn": ["wonderful", "splendid"]
+      "meaningFr": [
+        "merveilleux",
+        "magnifique",
+        "formidable"
+      ],
+      "meaningEn": [
+        "wonderful",
+        "splendid"
+      ]
     },
     {
       "word": "正しい",
@@ -1713,11 +2697,20 @@
       "kanji": "正しい",
       "reading": "ただしい",
       "romaji": "tadashii",
-      "aliases": ["ただしい"],
+      "aliases": [
+        "ただしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["correct", "juste", "vrai"],
-      "meaningEn": ["correct", "right"]
+      "meaningFr": [
+        "correct",
+        "juste",
+        "vrai"
+      ],
+      "meaningEn": [
+        "correct",
+        "right"
+      ]
     },
     {
       "word": "恥ずかしい",
@@ -1725,11 +2718,20 @@
       "kanji": "恥ずかしい",
       "reading": "はずかしい",
       "romaji": "hazukashii",
-      "aliases": ["はずかしい"],
+      "aliases": [
+        "はずかしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["honteux", "gêné", "timide"],
-      "meaningEn": ["embarrassed", "shy"]
+      "meaningFr": [
+        "honteux",
+        "gêné",
+        "timide"
+      ],
+      "meaningEn": [
+        "embarrassed",
+        "shy"
+      ]
     },
     {
       "word": "深い",
@@ -1737,11 +2739,17 @@
       "kanji": "深い",
       "reading": "ふかい",
       "romaji": "fukai",
-      "aliases": ["ふかい"],
+      "aliases": [
+        "ふかい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["profond"],
-      "meaningEn": ["deep"]
+      "meaningFr": [
+        "profond"
+      ],
+      "meaningEn": [
+        "deep"
+      ]
     },
     {
       "word": "太い",
@@ -1749,11 +2757,19 @@
       "kanji": "太い",
       "reading": "ふとい",
       "romaji": "futoi",
-      "aliases": ["ふとい"],
+      "aliases": [
+        "ふとい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["gros", "épais"],
-      "meaningEn": ["thick", "fat"]
+      "meaningFr": [
+        "gros",
+        "épais"
+      ],
+      "meaningEn": [
+        "thick",
+        "fat"
+      ]
     },
     {
       "word": "細い",
@@ -1761,11 +2777,20 @@
       "kanji": "細い",
       "reading": "ほそい",
       "romaji": "hosoi",
-      "aliases": ["ほそい"],
+      "aliases": [
+        "ほそい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["fin", "mince", "étroit"],
-      "meaningEn": ["thin", "slender"]
+      "meaningFr": [
+        "fin",
+        "mince",
+        "étroit"
+      ],
+      "meaningEn": [
+        "thin",
+        "slender"
+      ]
     },
     {
       "word": "丸い",
@@ -1773,11 +2798,19 @@
       "kanji": "丸い",
       "reading": "まるい",
       "romaji": "marui",
-      "aliases": ["まるい"],
+      "aliases": [
+        "まるい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["rond", "circulaire"],
-      "meaningEn": ["round", "circular"]
+      "meaningFr": [
+        "rond",
+        "circulaire"
+      ],
+      "meaningEn": [
+        "round",
+        "circular"
+      ]
     },
     {
       "word": "珍しい",
@@ -1785,11 +2818,20 @@
       "kanji": "珍しい",
       "reading": "めずらしい",
       "romaji": "mezurashii",
-      "aliases": ["めずらしい"],
+      "aliases": [
+        "めずらしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["rare", "inhabituel", "original"],
-      "meaningEn": ["rare", "unusual"]
+      "meaningFr": [
+        "rare",
+        "inhabituel",
+        "original"
+      ],
+      "meaningEn": [
+        "rare",
+        "unusual"
+      ]
     },
     {
       "word": "優しい",
@@ -1797,11 +2839,20 @@
       "kanji": "優しい",
       "reading": "やさしい",
       "romaji": "yasashii",
-      "aliases": ["やさしい"],
+      "aliases": [
+        "やさしい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["gentil", "doux", "bienveillant"],
-      "meaningEn": ["kind", "gentle"]
+      "meaningFr": [
+        "gentil",
+        "doux",
+        "bienveillant"
+      ],
+      "meaningEn": [
+        "kind",
+        "gentle"
+      ]
     },
     {
       "word": "柔らかい",
@@ -1809,11 +2860,20 @@
       "kanji": "柔らかい",
       "reading": "やわらかい",
       "romaji": "yawarakai",
-      "aliases": ["やわらかい"],
+      "aliases": [
+        "やわらかい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["doux", "mou", "tendre"],
-      "meaningEn": ["soft", "tender"]
+      "meaningFr": [
+        "doux",
+        "mou",
+        "tendre"
+      ],
+      "meaningEn": [
+        "soft",
+        "tender"
+      ]
     },
     {
       "word": "若い",
@@ -1821,11 +2881,17 @@
       "kanji": "若い",
       "reading": "わかい",
       "romaji": "wakai",
-      "aliases": ["わかい"],
+      "aliases": [
+        "わかい"
+      ],
       "pos": "Adjectif en -i",
       "jlpt": "N4",
-      "meaningFr": ["jeune"],
-      "meaningEn": ["young"]
+      "meaningFr": [
+        "jeune"
+      ],
+      "meaningEn": [
+        "young"
+      ]
     },
     {
       "word": "安全",
@@ -1835,8 +2901,14 @@
       "romaji": "anzen",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["sûr", "en sécurité"],
-      "meaningEn": ["safe", "secure"]
+      "meaningFr": [
+        "sûr",
+        "en sécurité"
+      ],
+      "meaningEn": [
+        "safe",
+        "secure"
+      ]
     },
     {
       "word": "危険",
@@ -1846,8 +2918,13 @@
       "romaji": "kiken",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["dangereux", "danger"],
-      "meaningEn": ["dangerous"]
+      "meaningFr": [
+        "dangereux",
+        "danger"
+      ],
+      "meaningEn": [
+        "dangerous"
+      ]
     },
     {
       "word": "簡単",
@@ -1855,11 +2932,19 @@
       "kanji": "簡単",
       "reading": "かんたん",
       "romaji": "kantan",
-      "aliases": ["かんたん"],
+      "aliases": [
+        "かんたん"
+      ],
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["simple", "facile"],
-      "meaningEn": ["simple", "easy"]
+      "meaningFr": [
+        "simple",
+        "facile"
+      ],
+      "meaningEn": [
+        "simple",
+        "easy"
+      ]
     },
     {
       "word": "急",
@@ -1869,8 +2954,16 @@
       "romaji": "kyuu",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["soudain", "urgent", "raide"],
-      "meaningEn": ["sudden", "urgent", "steep"]
+      "meaningFr": [
+        "soudain",
+        "urgent",
+        "raide"
+      ],
+      "meaningEn": [
+        "sudden",
+        "urgent",
+        "steep"
+      ]
     },
     {
       "word": "自由",
@@ -1880,8 +2973,14 @@
       "romaji": "jiyuu",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["libre", "liberté"],
-      "meaningEn": ["free", "freedom"]
+      "meaningFr": [
+        "libre",
+        "liberté"
+      ],
+      "meaningEn": [
+        "free",
+        "freedom"
+      ]
     },
     {
       "word": "十分",
@@ -1891,8 +2990,14 @@
       "romaji": "juubun",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["suffisant", "amplement"],
-      "meaningEn": ["sufficient", "enough"]
+      "meaningFr": [
+        "suffisant",
+        "amplement"
+      ],
+      "meaningEn": [
+        "sufficient",
+        "enough"
+      ]
     },
     {
       "word": "残念",
@@ -1902,8 +3007,14 @@
       "romaji": "zannen",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["dommage", "regrettable"],
-      "meaningEn": ["regrettable", "unfortunate"]
+      "meaningFr": [
+        "dommage",
+        "regrettable"
+      ],
+      "meaningEn": [
+        "regrettable",
+        "unfortunate"
+      ]
     },
     {
       "word": "失礼",
@@ -1913,8 +3024,14 @@
       "romaji": "shitsurei",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["impoli", "grossier"],
-      "meaningEn": ["rude", "impolite"]
+      "meaningFr": [
+        "impoli",
+        "grossier"
+      ],
+      "meaningEn": [
+        "rude",
+        "impolite"
+      ]
     },
     {
       "word": "大事",
@@ -1924,8 +3041,14 @@
       "romaji": "daiji",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["important", "précieux"],
-      "meaningEn": ["important", "valuable"]
+      "meaningFr": [
+        "important",
+        "précieux"
+      ],
+      "meaningEn": [
+        "important",
+        "valuable"
+      ]
     },
     {
       "word": "丁寧",
@@ -1933,11 +3056,20 @@
       "kanji": "丁寧",
       "reading": "ていねい",
       "romaji": "teinei",
-      "aliases": ["ていねい"],
+      "aliases": [
+        "ていねい"
+      ],
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["poli", "soigneux", "courtois"],
-      "meaningEn": ["polite", "careful"]
+      "meaningFr": [
+        "poli",
+        "soigneux",
+        "courtois"
+      ],
+      "meaningEn": [
+        "polite",
+        "careful"
+      ]
     },
     {
       "word": "適当",
@@ -1947,8 +3079,15 @@
       "romaji": "tekitou",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["approprié", "convenable", "approximatif"],
-      "meaningEn": ["suitable", "appropriate"]
+      "meaningFr": [
+        "approprié",
+        "convenable",
+        "approximatif"
+      ],
+      "meaningEn": [
+        "suitable",
+        "appropriate"
+      ]
     },
     {
       "word": "特別",
@@ -1958,8 +3097,13 @@
       "romaji": "tokubetsu",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["spécial", "particulier"],
-      "meaningEn": ["special"]
+      "meaningFr": [
+        "spécial",
+        "particulier"
+      ],
+      "meaningEn": [
+        "special"
+      ]
     },
     {
       "word": "熱心",
@@ -1969,8 +3113,15 @@
       "romaji": "nesshin",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["enthousiaste", "appliqué", "assidu"],
-      "meaningEn": ["enthusiastic", "eager"]
+      "meaningFr": [
+        "enthousiaste",
+        "appliqué",
+        "assidu"
+      ],
+      "meaningEn": [
+        "enthusiastic",
+        "eager"
+      ]
     },
     {
       "word": "必要",
@@ -1980,8 +3131,14 @@
       "romaji": "hitsuyou",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["nécessaire", "indispensable"],
-      "meaningEn": ["necessary", "essential"]
+      "meaningFr": [
+        "nécessaire",
+        "indispensable"
+      ],
+      "meaningEn": [
+        "necessary",
+        "essential"
+      ]
     },
     {
       "word": "不便",
@@ -1991,8 +3148,13 @@
       "romaji": "fuben",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["peu pratique", "incommode"],
-      "meaningEn": ["inconvenient"]
+      "meaningFr": [
+        "peu pratique",
+        "incommode"
+      ],
+      "meaningEn": [
+        "inconvenient"
+      ]
     },
     {
       "word": "変",
@@ -2002,8 +3164,14 @@
       "romaji": "hen",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["étrange", "bizarre"],
-      "meaningEn": ["strange", "weird"]
+      "meaningFr": [
+        "étrange",
+        "bizarre"
+      ],
+      "meaningEn": [
+        "strange",
+        "weird"
+      ]
     },
     {
       "word": "真面目",
@@ -2011,11 +3179,20 @@
       "kanji": "真面目",
       "reading": "まじめ",
       "romaji": "majime",
-      "aliases": ["まじめ"],
+      "aliases": [
+        "まじめ"
+      ],
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["sérieux", "appliqué", "honnête"],
-      "meaningEn": ["serious", "earnest"]
+      "meaningFr": [
+        "sérieux",
+        "appliqué",
+        "honnête"
+      ],
+      "meaningEn": [
+        "serious",
+        "earnest"
+      ]
     },
     {
       "word": "無理",
@@ -2023,11 +3200,20 @@
       "kanji": "無理",
       "reading": "むり",
       "romaji": "muri",
-      "aliases": ["むり"],
+      "aliases": [
+        "むり"
+      ],
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["impossible", "excessif", "déraisonnable"],
-      "meaningEn": ["impossible", "unreasonable"]
+      "meaningFr": [
+        "impossible",
+        "excessif",
+        "déraisonnable"
+      ],
+      "meaningEn": [
+        "impossible",
+        "unreasonable"
+      ]
     },
     {
       "word": "楽",
@@ -2037,8 +3223,15 @@
       "romaji": "raku",
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["facile", "confortable", "agréable"],
-      "meaningEn": ["comfortable", "easy"]
+      "meaningFr": [
+        "facile",
+        "confortable",
+        "agréable"
+      ],
+      "meaningEn": [
+        "comfortable",
+        "easy"
+      ]
     },
     {
       "word": "立派",
@@ -2046,11 +3239,20 @@
       "kanji": "立派",
       "reading": "りっぱ",
       "romaji": "rippa",
-      "aliases": ["りっぱ"],
+      "aliases": [
+        "りっぱ"
+      ],
       "pos": "Adjectif en -na",
       "jlpt": "N4",
-      "meaningFr": ["magnifique", "splendide", "admirable"],
-      "meaningEn": ["splendid", "fine"]
+      "meaningFr": [
+        "magnifique",
+        "splendide",
+        "admirable"
+      ],
+      "meaningEn": [
+        "splendid",
+        "fine"
+      ]
     },
     {
       "word": "必ず",
@@ -2058,11 +3260,20 @@
       "kanji": "必ず",
       "reading": "かならず",
       "romaji": "kanarazu",
-      "aliases": ["かならず"],
+      "aliases": [
+        "かならず"
+      ],
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["immanquablement", "obligatoirement", "à coup sûr"],
-      "meaningEn": ["certainly", "without fail"]
+      "meaningFr": [
+        "immanquablement",
+        "obligatoirement",
+        "à coup sûr"
+      ],
+      "meaningEn": [
+        "certainly",
+        "without fail"
+      ]
     },
     {
       "word": "きっと",
@@ -2071,8 +3282,14 @@
       "romaji": "kitto",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["sûrement", "sans doute"],
-      "meaningEn": ["surely", "undoubtedly"]
+      "meaningFr": [
+        "sûrement",
+        "sans doute"
+      ],
+      "meaningEn": [
+        "surely",
+        "undoubtedly"
+      ]
     },
     {
       "word": "急に",
@@ -2082,8 +3299,13 @@
       "romaji": "kyuu ni",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["soudainement", "tout à coup"],
-      "meaningEn": ["suddenly"]
+      "meaningFr": [
+        "soudainement",
+        "tout à coup"
+      ],
+      "meaningEn": [
+        "suddenly"
+      ]
     },
     {
       "word": "しっかり",
@@ -2092,8 +3314,16 @@
       "romaji": "shikkari",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["fermement", "sérieusement", "bien"],
-      "meaningEn": ["firmly", "steadily", "properly"]
+      "meaningFr": [
+        "fermement",
+        "sérieusement",
+        "bien"
+      ],
+      "meaningEn": [
+        "firmly",
+        "steadily",
+        "properly"
+      ]
     },
     {
       "word": "しばらく",
@@ -2102,8 +3332,13 @@
       "romaji": "shibaraku",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["un moment", "un certain temps"],
-      "meaningEn": ["for a while"]
+      "meaningFr": [
+        "un moment",
+        "un certain temps"
+      ],
+      "meaningEn": [
+        "for a while"
+      ]
     },
     {
       "word": "ずっと",
@@ -2112,19 +3347,35 @@
       "romaji": "zutto",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["toujours", "sans cesse", "beaucoup plus"],
-      "meaningEn": ["all along", "much more"]
+      "meaningFr": [
+        "toujours",
+        "sans cesse",
+        "beaucoup plus"
+      ],
+      "meaningEn": [
+        "all along",
+        "much more"
+      ]
     },
     {
       "word": "ぜひ",
       "basicForm": "ぜひ",
       "reading": "ぜひ",
       "romaji": "zehi",
-      "aliases": ["是非"],
+      "aliases": [
+        "是非"
+      ],
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["absolument", "sans faute", "avec plaisir"],
-      "meaningEn": ["by all means", "definitely"]
+      "meaningFr": [
+        "absolument",
+        "sans faute",
+        "avec plaisir"
+      ],
+      "meaningEn": [
+        "by all means",
+        "definitely"
+      ]
     },
     {
       "word": "そろそろ",
@@ -2133,8 +3384,15 @@
       "romaji": "sorosoro",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["bientôt", "il va être temps de", "doucement"],
-      "meaningEn": ["soon", "gradually"]
+      "meaningFr": [
+        "bientôt",
+        "il va être temps de",
+        "doucement"
+      ],
+      "meaningEn": [
+        "soon",
+        "gradually"
+      ]
     },
     {
       "word": "だいぶ",
@@ -2143,8 +3401,14 @@
       "romaji": "daibu",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["considérablement", "beaucoup"],
-      "meaningEn": ["considerably", "greatly"]
+      "meaningFr": [
+        "considérablement",
+        "beaucoup"
+      ],
+      "meaningEn": [
+        "considerably",
+        "greatly"
+      ]
     },
     {
       "word": "たまに",
@@ -2153,8 +3417,13 @@
       "romaji": "tamani",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["de temps en temps", "rarement"],
-      "meaningEn": ["occasionally"]
+      "meaningFr": [
+        "de temps en temps",
+        "rarement"
+      ],
+      "meaningEn": [
+        "occasionally"
+      ]
     },
     {
       "word": "例えば",
@@ -2162,11 +3431,17 @@
       "kanji": "例えば",
       "reading": "たとえば",
       "romaji": "tatoeba",
-      "aliases": ["たとえば"],
+      "aliases": [
+        "たとえば"
+      ],
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["par exemple"],
-      "meaningEn": ["for example"]
+      "meaningFr": [
+        "par exemple"
+      ],
+      "meaningEn": [
+        "for example"
+      ]
     },
     {
       "word": "とうとう",
@@ -2175,8 +3450,14 @@
       "romaji": "toutou",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["finalement", "enfin"],
-      "meaningEn": ["finally", "at last"]
+      "meaningFr": [
+        "finalement",
+        "enfin"
+      ],
+      "meaningEn": [
+        "finally",
+        "at last"
+      ]
     },
     {
       "word": "特に",
@@ -2184,11 +3465,19 @@
       "kanji": "特に",
       "reading": "とくに",
       "romaji": "toku ni",
-      "aliases": ["とくに"],
+      "aliases": [
+        "とくに"
+      ],
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["particulièrement", "surtout"],
-      "meaningEn": ["especially", "particularly"]
+      "meaningFr": [
+        "particulièrement",
+        "surtout"
+      ],
+      "meaningEn": [
+        "especially",
+        "particularly"
+      ]
     },
     {
       "word": "なかなか",
@@ -2197,8 +3486,14 @@
       "romaji": "nakanaka",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["assez", "pas facilement (avec négation)"],
-      "meaningEn": ["quite", "not easily"]
+      "meaningFr": [
+        "assez",
+        "pas facilement (avec négation)"
+      ],
+      "meaningEn": [
+        "quite",
+        "not easily"
+      ]
     },
     {
       "word": "なるほど",
@@ -2207,8 +3502,14 @@
       "romaji": "naruhodo",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["en effet", "je vois"],
-      "meaningEn": ["indeed", "I see"]
+      "meaningFr": [
+        "en effet",
+        "je vois"
+      ],
+      "meaningEn": [
+        "indeed",
+        "I see"
+      ]
     },
     {
       "word": "はっきり",
@@ -2217,8 +3518,14 @@
       "romaji": "hakkiri",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["clairement", "nettement"],
-      "meaningEn": ["clearly", "distinctly"]
+      "meaningFr": [
+        "clairement",
+        "nettement"
+      ],
+      "meaningEn": [
+        "clearly",
+        "distinctly"
+      ]
     },
     {
       "word": "ほとんど",
@@ -2227,8 +3534,14 @@
       "romaji": "hotondo",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["presque", "la plupart"],
-      "meaningEn": ["mostly", "almost"]
+      "meaningFr": [
+        "presque",
+        "la plupart"
+      ],
+      "meaningEn": [
+        "mostly",
+        "almost"
+      ]
     },
     {
       "word": "まず",
@@ -2237,8 +3550,13 @@
       "romaji": "mazu",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["d'abord", "tout d'abord"],
-      "meaningEn": ["first of all"]
+      "meaningFr": [
+        "d'abord",
+        "tout d'abord"
+      ],
+      "meaningEn": [
+        "first of all"
+      ]
     },
     {
       "word": "まるで",
@@ -2247,8 +3565,14 @@
       "romaji": "marude",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["tout à fait comme", "presque"],
-      "meaningEn": ["just like", "as if"]
+      "meaningFr": [
+        "tout à fait comme",
+        "presque"
+      ],
+      "meaningEn": [
+        "just like",
+        "as if"
+      ]
     },
     {
       "word": "もし",
@@ -2257,8 +3581,12 @@
       "romaji": "moshi",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["si (condition)"],
-      "meaningEn": ["if"]
+      "meaningFr": [
+        "si (condition)"
+      ],
+      "meaningEn": [
+        "if"
+      ]
     },
     {
       "word": "やっと",
@@ -2267,19 +3595,34 @@
       "romaji": "yatto",
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["enfin", "à grand-peine"],
-      "meaningEn": ["at last", "finally"]
+      "meaningFr": [
+        "enfin",
+        "à grand-peine"
+      ],
+      "meaningEn": [
+        "at last",
+        "finally"
+      ]
     },
     {
       "word": "やはり",
       "basicForm": "やはり",
       "reading": "やはり",
       "romaji": "yahari",
-      "aliases": ["やっぱり"],
+      "aliases": [
+        "やっぱり"
+      ],
       "pos": "Adverbe",
       "jlpt": "N4",
-      "meaningFr": ["comme prévu", "finalement", "tout de même"],
-      "meaningEn": ["as expected", "after all"]
+      "meaningFr": [
+        "comme prévu",
+        "finalement",
+        "tout de même"
+      ],
+      "meaningEn": [
+        "as expected",
+        "after all"
+      ]
     },
     {
       "word": "それに",
@@ -2288,8 +3631,14 @@
       "romaji": "soreni",
       "pos": "Conjonction",
       "jlpt": "N4",
-      "meaningFr": ["de plus", "en outre"],
-      "meaningEn": ["besides", "moreover"]
+      "meaningFr": [
+        "de plus",
+        "en outre"
+      ],
+      "meaningEn": [
+        "besides",
+        "moreover"
+      ]
     },
     {
       "word": "それで",
@@ -2298,8 +3647,14 @@
       "romaji": "sorede",
       "pos": "Conjonction",
       "jlpt": "N4",
-      "meaningFr": ["alors", "c'est pourquoi"],
-      "meaningEn": ["so", "and then"]
+      "meaningFr": [
+        "alors",
+        "c'est pourquoi"
+      ],
+      "meaningEn": [
+        "so",
+        "and then"
+      ]
     },
     {
       "word": "しかしながら",
@@ -2308,8 +3663,14 @@
       "romaji": "shikashinagara",
       "pos": "Conjonction",
       "jlpt": "N4",
-      "meaningFr": ["cependant", "néanmoins"],
-      "meaningEn": ["however", "nevertheless"]
+      "meaningFr": [
+        "cependant",
+        "néanmoins"
+      ],
+      "meaningEn": [
+        "however",
+        "nevertheless"
+      ]
     },
     {
       "word": "ところで",
@@ -2318,8 +3679,13 @@
       "romaji": "tokorode",
       "pos": "Conjonction",
       "jlpt": "N4",
-      "meaningFr": ["à propos", "au fait"],
-      "meaningEn": ["by the way"]
+      "meaningFr": [
+        "à propos",
+        "au fait"
+      ],
+      "meaningEn": [
+        "by the way"
+      ]
     },
     {
       "word": "僕",
@@ -2327,11 +3693,17 @@
       "kanji": "僕",
       "reading": "ぼく",
       "romaji": "boku",
-      "aliases": ["ぼく"],
+      "aliases": [
+        "ぼく"
+      ],
       "pos": "Pronom",
       "jlpt": "N4",
-      "meaningFr": ["je, moi (masculin familier/poli)"],
-      "meaningEn": ["I, me (male)"]
+      "meaningFr": [
+        "je, moi (masculin familier/poli)"
+      ],
+      "meaningEn": [
+        "I, me (male)"
+      ]
     },
     {
       "word": "彼",
@@ -2339,11 +3711,21 @@
       "kanji": "彼",
       "reading": "かれ",
       "romaji": "kare",
-      "aliases": ["かれ"],
+      "aliases": [
+        "かれ"
+      ],
       "pos": "Pronom",
       "jlpt": "N4",
-      "meaningFr": ["lui", "il", "petit ami"],
-      "meaningEn": ["he", "him", "boyfriend"]
+      "meaningFr": [
+        "lui",
+        "il",
+        "petit ami"
+      ],
+      "meaningEn": [
+        "he",
+        "him",
+        "boyfriend"
+      ]
     },
     {
       "word": "彼女",
@@ -2351,11 +3733,20 @@
       "kanji": "彼女",
       "reading": "かのじょ",
       "romaji": "kanojo",
-      "aliases": ["かのじょ"],
+      "aliases": [
+        "かのじょ"
+      ],
       "pos": "Pronom",
       "jlpt": "N4",
-      "meaningFr": ["elle", "petite amie"],
-      "meaningEn": ["she", "her", "girlfriend"]
+      "meaningFr": [
+        "elle",
+        "petite amie"
+      ],
+      "meaningEn": [
+        "she",
+        "her",
+        "girlfriend"
+      ]
     },
     {
       "word": "自分",
@@ -2365,8 +3756,12 @@
       "romaji": "jibun",
       "pos": "Pronom",
       "jlpt": "N4",
-      "meaningFr": ["soi-même"],
-      "meaningEn": ["oneself"]
+      "meaningFr": [
+        "soi-même"
+      ],
+      "meaningEn": [
+        "oneself"
+      ]
     },
     {
       "word": "お大事に",
@@ -2374,11 +3769,19 @@
       "kanji": "お大事に",
       "reading": "おだいじに",
       "romaji": "odaiji ni",
-      "aliases": ["お大事 に"],
+      "aliases": [
+        "お大事 に"
+      ],
       "pos": "Expression",
       "jlpt": "N4",
-      "meaningFr": ["prenez soin de vous", "bon rétablissement"],
-      "meaningEn": ["take care of yourself", "get well soon"]
+      "meaningFr": [
+        "prenez soin de vous",
+        "bon rétablissement"
+      ],
+      "meaningEn": [
+        "take care of yourself",
+        "get well soon"
+      ]
     },
     {
       "word": "お帰りなさい",
@@ -2386,11 +3789,17 @@
       "kanji": "お帰りなさい",
       "reading": "おかえりなさい",
       "romaji": "okaerinasai",
-      "aliases": ["おかえりなさい"],
+      "aliases": [
+        "おかえりなさい"
+      ],
       "pos": "Expression",
       "jlpt": "N4",
-      "meaningFr": ["bon retour à la maison"],
-      "meaningEn": ["welcome home"]
+      "meaningFr": [
+        "bon retour à la maison"
+      ],
+      "meaningEn": [
+        "welcome home"
+      ]
     },
     {
       "word": "ただいま",
@@ -2399,8 +3808,12 @@
       "romaji": "tadaima",
       "pos": "Expression",
       "jlpt": "N4",
-      "meaningFr": ["je suis rentré"],
-      "meaningEn": ["I'm home"]
+      "meaningFr": [
+        "je suis rentré"
+      ],
+      "meaningEn": [
+        "I'm home"
+      ]
     }
   ]
 }

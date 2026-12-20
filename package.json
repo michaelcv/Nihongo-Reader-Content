@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node scripts/preview-server.mjs",
     "build": "node scripts/build-manifest.mjs",
+    "validate:vocab": "node scripts/validate-vocabulary.mjs",
     "start": "node scripts/preview-server.mjs"
   }
 }

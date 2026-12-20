@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "words": [
     {
       "word": "会う",
@@ -302,9 +302,6 @@
       "kanji": "暑い",
       "reading": "あつい",
       "romaji": "atsui",
-      "aliases": [
-        "あつい"
-      ],
       "pos": "Adjectif en -i",
       "jlpt": "N5",
       "meaningFr": [
@@ -468,13 +465,25 @@
       ]
     },
     {
+      "word": "ありがとう",
+      "basicForm": "ありがとう",
+      "reading": "ありがとう",
+      "romaji": "arigatou",
+      "pos": "Expression",
+      "jlpt": "N5",
+      "meaningFr": [
+        "merci"
+      ],
+      "meaningEn": [
+        "thank you",
+        "thanks"
+      ]
+    },
+    {
       "word": "ありがとうございます",
       "basicForm": "ありがとうございます",
       "reading": "ありがとうございます",
       "romaji": "arigatou gozaimasu",
-      "aliases": [
-        "ありがとう"
-      ],
       "pos": "Expression",
       "jlpt": "N5",
       "meaningFr": [
@@ -594,8 +603,7 @@
       "reading": "いえ",
       "romaji": "ie",
       "aliases": [
-        "いえ",
-        "うち"
+        "いえ"
       ],
       "pos": "Nom",
       "jlpt": "N5",
@@ -962,6 +970,25 @@
       ]
     },
     {
+      "word": "うち",
+      "basicForm": "うち",
+      "reading": "うち",
+      "romaji": "uchi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "chez soi",
+        "maison",
+        "intérieur"
+      ],
+      "meaningEn": [
+        "home",
+        "house",
+        "inside"
+      ],
+      "notes": "Nuance affective de foyer/chez soi ; désigne aussi « intérieur » ou « nous » selon le contexte."
+    },
+    {
       "word": "生まれる",
       "basicForm": "生まれる",
       "kanji": "生まれる",
@@ -1023,9 +1050,6 @@
       "kanji": "絵",
       "reading": "え",
       "romaji": "e",
-      "aliases": [
-        "え"
-      ],
       "pos": "Nom",
       "jlpt": "N5",
       "meaningFr": [
@@ -1222,8 +1246,7 @@
       "reading": "おかね",
       "romaji": "okane",
       "aliases": [
-        "おかね",
-        "金"
+        "おかね"
       ],
       "pos": "Nom",
       "jlpt": "N5",
@@ -1303,8 +1326,7 @@
       "reading": "おちゃ",
       "romaji": "ocha",
       "aliases": [
-        "おちゃ",
-        "茶"
+        "おちゃ"
       ],
       "pos": "Nom",
       "jlpt": "N5",
@@ -1394,9 +1416,7 @@
       "reading": "おはし",
       "romaji": "ohashi",
       "aliases": [
-        "おはし",
-        "はし",
-        "箸"
+        "おはし"
       ],
       "pos": "Nom",
       "jlpt": "N5",
@@ -1408,13 +1428,24 @@
       ]
     },
     {
+      "word": "おはよう",
+      "basicForm": "おはよう",
+      "reading": "おはよう",
+      "romaji": "ohayou",
+      "pos": "Expression",
+      "jlpt": "N5",
+      "meaningFr": [
+        "bonjour (le matin, familier)"
+      ],
+      "meaningEn": [
+        "good morning (casual)"
+      ]
+    },
+    {
       "word": "おはようございます",
       "basicForm": "おはようございます",
       "reading": "おはようございます",
       "romaji": "ohayou gozaimasu",
-      "aliases": [
-        "おはよう"
-      ],
       "pos": "Expression",
       "jlpt": "N5",
       "meaningFr": [
@@ -1683,9 +1714,6 @@
       "kanji": "帰る",
       "reading": "かえる",
       "romaji": "kaeru",
-      "aliases": [
-        "かえる"
-      ],
       "pos": "Verbe Godan",
       "jlpt": "N5",
       "meaningFr": [
@@ -2116,9 +2144,6 @@
       "kanji": "切る",
       "reading": "きる",
       "romaji": "kiru",
-      "aliases": [
-        "きる"
-      ],
       "pos": "Verbe Godan",
       "jlpt": "N5",
       "meaningFr": [
@@ -2134,9 +2159,6 @@
       "kanji": "着る",
       "reading": "きる",
       "romaji": "kiru",
-      "aliases": [
-        "きる"
-      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N5",
       "meaningFr": [
@@ -3356,9 +3378,6 @@
       "kanji": "側",
       "reading": "そば",
       "romaji": "soba",
-      "aliases": [
-        "そば"
-      ],
       "pos": "Nom",
       "jlpt": "N5",
       "meaningFr": [
@@ -4974,9 +4993,6 @@
       "kanji": "早い",
       "reading": "はやい",
       "romaji": "hayai",
-      "aliases": [
-        "はやい"
-      ],
       "pos": "Adjectif en -i",
       "jlpt": "N5",
       "meaningFr": [
@@ -5223,9 +5239,6 @@
       "kanji": "服",
       "reading": "ふく",
       "romaji": "fuku",
-      "aliases": [
-        "ふく"
-      ],
       "pos": "Nom",
       "jlpt": "N5",
       "meaningFr": [
@@ -5788,6 +5801,23 @@
       ]
     },
     {
+      "word": "皆さん",
+      "basicForm": "皆さん",
+      "kanji": "皆さん",
+      "reading": "みなさん",
+      "romaji": "minasan",
+      "pos": "Pronom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "tout le monde (poli)",
+        "mesdames et messieurs"
+      ],
+      "meaningEn": [
+        "everyone (polite)",
+        "ladies and gentlemen"
+      ]
+    },
+    {
       "word": "耳",
       "basicForm": "耳",
       "kanji": "耳",
@@ -5830,10 +5860,6 @@
       "basicForm": "みんな",
       "reading": "みんな",
       "romaji": "minna",
-      "aliases": [
-        "皆",
-        "皆さん"
-      ],
       "pos": "Pronom",
       "jlpt": "N5",
       "meaningFr": [
@@ -6944,8 +6970,7 @@
       "romaji": "otera",
       "aliases": [
         "てら",
-        "おてら",
-        "寺"
+        "おてら"
       ],
       "pos": "Nom",
       "jlpt": "N4",
@@ -7120,8 +7145,7 @@
       "reading": "おゆ",
       "romaji": "oyu",
       "aliases": [
-        "おゆ",
-        "湯"
+        "おゆ"
       ],
       "pos": "Nom",
       "jlpt": "N4",
@@ -7174,9 +7198,6 @@
       "kanji": "変える",
       "reading": "かえる",
       "romaji": "kaeru",
-      "aliases": [
-        "かえる"
-      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N4",
       "meaningFr": [
@@ -7230,9 +7251,6 @@
       "kanji": "風邪",
       "reading": "かぜ",
       "romaji": "kaze",
-      "aliases": [
-        "かぜ"
-      ],
       "pos": "Nom",
       "jlpt": "N4",
       "meaningFr": [
@@ -9303,9 +9321,6 @@
       "kanji": "橋",
       "reading": "はし",
       "romaji": "hashi",
-      "aliases": [
-        "はし"
-      ],
       "pos": "Nom",
       "jlpt": "N4",
       "meaningFr": [
@@ -9459,9 +9474,6 @@
       "kanji": "火",
       "reading": "ひ",
       "romaji": "hi",
-      "aliases": [
-        "ひ"
-      ],
       "pos": "Nom",
       "jlpt": "N4",
       "meaningFr": [
@@ -9586,9 +9598,6 @@
       "kanji": "吹く",
       "reading": "ふく",
       "romaji": "fuku",
-      "aliases": [
-        "ふく"
-      ],
       "pos": "Verbe Godan",
       "jlpt": "N4",
       "meaningFr": [
