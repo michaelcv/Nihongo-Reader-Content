@@ -20,7 +20,7 @@
         "baggage"
       ],
       "displayByJlpt": {
-        "N4": "にもつ"
+        "N3": "にもつ"
       }
     },
     {
@@ -58,7 +58,7 @@
         "Mount Fuji"
       ],
       "displayByJlpt": {
-        "N4": "ふじさん"
+        "N2": "ふじさん"
       }
     },
     {
@@ -80,7 +80,7 @@
         "sushi"
       ],
       "displayByJlpt": {
-        "N3": "すし"
+        "N2": "すし"
       }
     },
     {
@@ -99,10 +99,7 @@
       ],
       "meaningEn": [
         "tempura"
-      ],
-      "displayByJlpt": {
-        "N4": "てんぷら"
-      }
+      ]
     },
     {
       "word": "うどん",
@@ -195,7 +192,7 @@
         "tofu"
       ],
       "displayByJlpt": {
-        "N3": "とうふ"
+        "N2": "とうふ"
       }
     },
     {
@@ -216,7 +213,7 @@
         "matcha (powdered green tea)"
       ],
       "displayByJlpt": {
-        "N3": "まっちゃ"
+        "N2": "まっちゃ"
       }
     },
     {
@@ -313,7 +310,7 @@
         "used book"
       ],
       "displayByJlpt": {
-        "N4": "ふるほん"
+        "N5": "ふるほん"
       }
     },
     {
@@ -336,7 +333,7 @@
         "autumn colors"
       ],
       "displayByJlpt": {
-        "N4": "こうよう"
+        "N3": "こうよう"
       }
     },
     {
@@ -357,7 +354,7 @@
         "torii (Shinto shrine gate)"
       ],
       "displayByJlpt": {
-        "N3": "とりい"
+        "N4": "とりい"
       }
     },
     {
@@ -480,7 +477,7 @@
         "crown"
       ],
       "displayByJlpt": {
-        "N3": "おうかん"
+        "N2": "おうかん"
       }
     },
     {
@@ -557,7 +554,7 @@
         "okonomiyaki (savory Japanese pancake)"
       ],
       "displayByJlpt": {
-        "N4": "お好みやき"
+        "N4": "おこのみやき"
       }
     },
     {

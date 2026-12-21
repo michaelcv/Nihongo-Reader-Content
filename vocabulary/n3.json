@@ -45,7 +45,7 @@
         "Jinbocho (Tokyo book district)"
       ],
       "displayByJlpt": {
-        "N3": "じんぼうちょう"
+        "N2": "じんぼうちょう"
       }
     },
     {
@@ -109,7 +109,7 @@
         "landscape"
       ],
       "displayByJlpt": {
-        "N3": "ふうけい"
+        "N4": "ふうけい"
       }
     },
     {
@@ -129,7 +129,7 @@
         "sunset"
       ],
       "displayByJlpt": {
-        "N4": "ゆうひ"
+        "N5": "ゆうひ"
       }
     },
     {
@@ -147,7 +147,7 @@
         "sun"
       ],
       "displayByJlpt": {
-        "N3": "たいよう"
+        "N4": "たいよう"
       }
     },
     {
@@ -183,7 +183,7 @@
         "mountain path"
       ],
       "displayByJlpt": {
-        "N4": "山みち"
+        "N5": "山みち"
       }
     },
     {
@@ -203,7 +203,7 @@
         "open square"
       ],
       "displayByJlpt": {
-        "N4": "ひろば"
+        "N5": "ひろば"
       }
     },
     {
@@ -304,7 +304,7 @@
         "middle of the night"
       ],
       "displayByJlpt": {
-        "N4": "よなか"
+        "N5": "よなか"
       }
     },
     {
@@ -324,7 +324,7 @@
         "daybreak"
       ],
       "displayByJlpt": {
-        "N3": "よあけ"
+        "N5": "よあけ"
       }
     },
     {
@@ -341,10 +341,7 @@
       ],
       "meaningEn": [
         "heavy rain"
-      ],
-      "displayByJlpt": {
-        "N4": "おおあめ"
-      }
+      ]
     },
     {
       "word": "小屋",
@@ -364,7 +361,7 @@
         "cabin"
       ],
       "displayByJlpt": {
-        "N4": "こや"
+        "N5": "こや"
       }
     },
     {
@@ -382,10 +379,7 @@
       "meaningEn": [
         "human being",
         "person"
-      ],
-      "displayByJlpt": {
-        "N4": "にんげん"
-      }
+      ]
     },
     {
       "word": "人々",
@@ -401,10 +395,7 @@
       ],
       "meaningEn": [
         "people"
-      ],
-      "displayByJlpt": {
-        "N4": "ひとびと"
-      }
+      ]
     },
     {
       "word": "若者",
@@ -443,7 +434,7 @@
         "best friend"
       ],
       "displayByJlpt": {
-        "N3": "しんゆう"
+        "N5": "しんゆう"
       }
     },
     {
@@ -478,7 +469,7 @@
         "suspect"
       ],
       "displayByJlpt": {
-        "N3": "ようぎしゃ"
+        "N4": "ようぎしゃ"
       }
     },
     {
@@ -511,7 +502,7 @@
         "traveler"
       ],
       "displayByJlpt": {
-        "N4": "たびびと"
+        "N5": "たびびと"
       }
     },
     {
@@ -530,7 +521,7 @@
         "map"
       ],
       "displayByJlpt": {
-        "N4": "ちず"
+        "N5": "ちず"
       }
     },
     {
@@ -583,7 +574,7 @@
         "secret"
       ],
       "displayByJlpt": {
-        "N3": "ひみつ"
+        "N2": "ひみつ"
       }
     },
     {
@@ -602,7 +593,7 @@
         "magic"
       ],
       "displayByJlpt": {
-        "N3": "まほう"
+        "N2": "まほう"
       }
     },
     {
@@ -641,7 +632,7 @@
         "destiny"
       ],
       "displayByJlpt": {
-        "N3": "うんめい"
+        "N4": "うんめい"
       }
     },
     {
@@ -697,7 +688,7 @@
         "environment"
       ],
       "displayByJlpt": {
-        "N3": "かんきょう"
+        "N2": "かんきょう"
       }
     },
     {
@@ -716,7 +707,7 @@
         "information"
       ],
       "displayByJlpt": {
-        "N3": "じょうほう"
+        "N4": "じょうほう"
       }
     },
     {
@@ -756,7 +747,7 @@
         "goal"
       ],
       "displayByJlpt": {
-        "N3": "もくてき"
+        "N4": "もくてき"
       }
     },
     {
@@ -776,7 +767,7 @@
         "cause"
       ],
       "displayByJlpt": {
-        "N3": "りゆう"
+        "N4": "りゆう"
       }
     },
     {
@@ -796,7 +787,7 @@
         "outcome"
       ],
       "displayByJlpt": {
-        "N3": "けっか"
+        "N2": "けっか"
       }
     },
     {
@@ -816,7 +807,7 @@
         "origin"
       ],
       "displayByJlpt": {
-        "N3": "げんいん"
+        "N4": "げんいん"
       }
     },
     {
@@ -836,7 +827,7 @@
         "question"
       ],
       "displayByJlpt": {
-        "N4": "もんだい"
+        "N5": "もんだい"
       }
     },
     {
@@ -857,7 +848,7 @@
         "way"
       ],
       "displayByJlpt": {
-        "N3": "ほうほう"
+        "N4": "ほうほう"
       }
     },
     {
@@ -894,7 +885,7 @@
         "terror"
       ],
       "displayByJlpt": {
-        "N3": "きょうふ"
+        "N4": "きょうふ"
       }
     },
     {
@@ -948,7 +939,7 @@
         "to confirm"
       ],
       "displayByJlpt": {
-        "N3": "かくにん"
+        "N4": "かくにん"
       }
     },
     {
@@ -968,7 +959,7 @@
         "to discover"
       ],
       "displayByJlpt": {
-        "N3": "はっけん"
+        "N5": "はっけん"
       }
     },
     {
@@ -989,7 +980,7 @@
         "to judge"
       ],
       "displayByJlpt": {
-        "N3": "はんだん"
+        "N4": "はんだん"
       }
     },
     {
@@ -1011,7 +1002,7 @@
         "to choose"
       ],
       "displayByJlpt": {
-        "N3": "せんたく"
+        "N2": "せんたく"
       }
     },
     {
@@ -1033,7 +1024,7 @@
         "to act"
       ],
       "displayByJlpt": {
-        "N3": "こうどう"
+        "N5": "こうどう"
       }
     },
     {
@@ -1053,7 +1044,7 @@
         "to make an effort"
       ],
       "displayByJlpt": {
-        "N3": "どりょく"
+        "N4": "どりょく"
       }
     },
     {
@@ -1074,7 +1065,7 @@
         "to succeed"
       ],
       "displayByJlpt": {
-        "N3": "せいこう"
+        "N2": "せいこう"
       }
     },
     {
@@ -1096,7 +1087,7 @@
         "to fail"
       ],
       "displayByJlpt": {
-        "N3": "しっぱい"
+        "N4": "しっぱい"
       }
     },
     {
@@ -1173,7 +1164,7 @@
         "to express"
       ],
       "displayByJlpt": {
-        "N3": "ひょうげん"
+        "N4": "ひょうげん"
       }
     },
     {
@@ -1213,7 +1204,7 @@
         "to be moved"
       ],
       "displayByJlpt": {
-        "N3": "かんどう"
+        "N4": "かんどう"
       }
     },
     {
@@ -1233,7 +1224,7 @@
         "to thank"
       ],
       "displayByJlpt": {
-        "N3": "かんしゃ"
+        "N2": "かんしゃ"
       }
     },
     {
@@ -1253,7 +1244,7 @@
         "to trust"
       ],
       "displayByJlpt": {
-        "N3": "しんらい"
+        "N4": "しんらい"
       }
     },
     {
@@ -1273,7 +1264,7 @@
         "to observe"
       ],
       "displayByJlpt": {
-        "N2": "かんさつ"
+        "N4": "かんさつ"
       }
     },
     {
@@ -1315,7 +1306,7 @@
         "to solve"
       ],
       "displayByJlpt": {
-        "N3": "かいけつ"
+        "N4": "かいけつ"
       }
     },
     {
@@ -1335,7 +1326,7 @@
         "to understand"
       ],
       "displayByJlpt": {
-        "N3": "りかい"
+        "N4": "りかい"
       }
     },
     {
@@ -1356,7 +1347,7 @@
         "to memorize"
       ],
       "displayByJlpt": {
-        "N3": "きおく"
+        "N2": "きおく"
       }
     },
     {
@@ -1376,7 +1367,7 @@
         "to venture"
       ],
       "displayByJlpt": {
-        "N3": "ぼうけん"
+        "N2": "ぼうけん"
       }
     },
     {
@@ -1445,7 +1436,7 @@
         "to stand in a row"
       ],
       "displayByJlpt": {
-        "N4": "ならぶ"
+        "N3": "ならぶ"
       }
     },
     {
@@ -1468,7 +1459,7 @@
         "to suspect"
       ],
       "displayByJlpt": {
-        "N3": "うたがう"
+        "N4": "うたがう"
       }
     },
     {
@@ -1492,7 +1483,7 @@
         "to rob"
       ],
       "displayByJlpt": {
-        "N3": "うばう"
+        "N2": "うばう"
       }
     },
     {
@@ -1516,7 +1507,7 @@
         "to sparkle"
       ],
       "displayByJlpt": {
-        "N3": "かがやく"
+        "N2": "かがやく"
       }
     },
     {
@@ -1539,7 +1530,7 @@
         "to conceal"
       ],
       "displayByJlpt": {
-        "N3": "かくす"
+        "N2": "かくす"
       }
     },
     {
@@ -1562,10 +1553,7 @@
         "to talk",
         "to tell",
         "to narrate"
-      ],
-      "displayByJlpt": {
-        "N3": "かたる"
-      }
+      ]
     },
     {
       "word": "気づく",
@@ -1585,10 +1573,7 @@
       "meaningEn": [
         "to notice",
         "to realize"
-      ],
-      "displayByJlpt": {
-        "N4": "きづく"
-      }
+      ]
     },
     {
       "word": "救う",
@@ -1610,7 +1595,7 @@
         "to save"
       ],
       "displayByJlpt": {
-        "N3": "すくう"
+        "N2": "すくう"
       }
     },
     {
@@ -1657,7 +1642,7 @@
         "to indicate"
       ],
       "displayByJlpt": {
-        "N3": "しめす"
+        "N4": "しめす"
       }
     },
     {
@@ -1705,7 +1690,7 @@
         "to test"
       ],
       "displayByJlpt": {
-        "N4": "ためす"
+        "N5": "ためす"
       }
     },
     {
@@ -1728,7 +1713,7 @@
         "to vow"
       ],
       "displayByJlpt": {
-        "N3": "ちかう"
+        "N2": "ちかう"
       }
     },
     {
@@ -1774,7 +1759,7 @@
         "to arrive"
       ],
       "displayByJlpt": {
-        "N4": "とどく"
+        "N3": "とどく"
       }
     },
     {
@@ -1821,7 +1806,7 @@
         "to grip"
       ],
       "displayByJlpt": {
-        "N3": "にぎる"
+        "N2": "にぎる"
       }
     },
     {
@@ -1845,7 +1830,7 @@
         "to desire"
       ],
       "displayByJlpt": {
-        "N3": "ねがう"
+        "N4": "ねがう"
       }
     },
     {
@@ -1915,7 +1900,7 @@
         "to bind"
       ],
       "displayByJlpt": {
-        "N3": "むすぶ"
+        "N2": "むすぶ"
       }
     },
     {
@@ -1939,7 +1924,7 @@
         "to allow"
       ],
       "displayByJlpt": {
-        "N3": "ゆるす"
+        "N4": "ゆるす"
       }
     },
     {
@@ -1961,7 +1946,7 @@
         "to give up"
       ],
       "displayByJlpt": {
-        "N3": "あきらめる"
+        "N2": "あきらめる"
       }
     },
     {
@@ -1983,7 +1968,7 @@
         "to appear"
       ],
       "displayByJlpt": {
-        "N3": "あらわれる"
+        "N4": "あらわれる"
       }
     },
     {
@@ -2007,7 +1992,7 @@
         "to bestow"
       ],
       "displayByJlpt": {
-        "N3": "あたえる"
+        "N4": "あたえる"
       }
     },
     {
@@ -2031,7 +2016,7 @@
         "to match"
       ],
       "displayByJlpt": {
-        "N3": "あわせる"
+        "N4": "あわせる"
       }
     },
     {
@@ -2052,7 +2037,7 @@
         "to hide oneself"
       ],
       "displayByJlpt": {
-        "N3": "かくれる"
+        "N2": "かくれる"
       }
     },
     {
@@ -2075,7 +2060,7 @@
         "to sense"
       ],
       "displayByJlpt": {
-        "N3": "かんじる"
+        "N4": "かんじる"
       }
     },
     {
@@ -2123,7 +2108,7 @@
         "to exceed"
       ],
       "displayByJlpt": {
-        "N3": "こえる"
+        "N4": "こえる"
       }
     },
     {
@@ -2145,7 +2130,7 @@
         "to support"
       ],
       "displayByJlpt": {
-        "N3": "ささえる"
+        "N4": "ささえる"
       }
     },
     {
@@ -2238,7 +2223,7 @@
         "to verify"
       ],
       "displayByJlpt": {
-        "N3": "たしかめる"
+        "N4": "たしかめる"
       }
     },
     {
@@ -2260,7 +2245,7 @@
         "to shut"
       ],
       "displayByJlpt": {
-        "N3": "とじる"
+        "N4": "とじる"
       }
     },
     {
@@ -2284,7 +2269,7 @@
         "to leave"
       ],
       "displayByJlpt": {
-        "N3": "はなれる"
+        "N2": "はなれる"
       }
     },
     {
@@ -2308,7 +2293,7 @@
         "to widen"
       ],
       "displayByJlpt": {
-        "N4": "ひろげる"
+        "N5": "ひろげる"
       }
     },
     {
@@ -2329,7 +2314,7 @@
         "to deepen"
       ],
       "displayByJlpt": {
-        "N3": "ふかめる"
+        "N4": "ふかめる"
       }
     },
     {
@@ -2375,7 +2360,7 @@
         "to admit"
       ],
       "displayByJlpt": {
-        "N3": "みとめる"
+        "N4": "みとめる"
       }
     },
     {
@@ -2399,7 +2384,7 @@
         "to request"
       ],
       "displayByJlpt": {
-        "N3": "もとめる"
+        "N4": "もとめる"
       }
     },
     {
@@ -2423,7 +2408,7 @@
         "dubious"
       ],
       "displayByJlpt": {
-        "N3": "あやしい"
+        "N2": "あやしい"
       }
     },
     {
@@ -2487,7 +2472,7 @@
         "dreadful"
       ],
       "displayByJlpt": {
-        "N3": "おそろしい"
+        "N4": "おそろしい"
       }
     },
     {
@@ -2583,7 +2568,7 @@
         "knowledgeable"
       ],
       "displayByJlpt": {
-        "N3": "くわしい"
+        "N2": "くわしい"
       }
     },
     {
@@ -2629,7 +2614,7 @@
         "intimate"
       ],
       "displayByJlpt": {
-        "N3": "したしい"
+        "N5": "したしい"
       }
     },
     {
@@ -2674,7 +2659,7 @@
         "reassuring"
       ],
       "displayByJlpt": {
-        "N3": "ちからづよい"
+        "N5": "ちからづよい"
       }
     },
     {
@@ -2722,7 +2707,7 @@
         "dear"
       ],
       "displayByJlpt": {
-        "N3": "なつかしい"
+        "N2": "なつかしい"
       }
     },
     {
@@ -2765,7 +2750,7 @@
         "fierce"
       ],
       "displayByJlpt": {
-        "N3": "はげしい"
+        "N2": "はげしい"
       }
     },
     {
@@ -2808,7 +2793,7 @@
         "needy"
       ],
       "displayByJlpt": {
-        "N3": "まずしい"
+        "N4": "まずしい"
       }
     },
     {
@@ -2878,7 +2863,7 @@
         "obvious"
       ],
       "displayByJlpt": {
-        "N3": "あきらか"
+        "N5": "あきらか"
       }
     },
     {
@@ -2920,7 +2905,7 @@
         "peaceful"
       ],
       "displayByJlpt": {
-        "N3": "おだやか"
+        "N2": "おだやか"
       }
     },
     {
@@ -2940,7 +2925,7 @@
         "pleasant"
       ],
       "displayByJlpt": {
-        "N2": "かいてき"
+        "N3": "かいてき"
       }
     },
     {
@@ -3020,7 +3005,7 @@
         "exact"
       ],
       "displayByJlpt": {
-        "N3": "せいかく"
+        "N4": "せいかく"
       }
     },
     {
@@ -3041,7 +3026,7 @@
         "frank"
       ],
       "displayByJlpt": {
-        "N3": "しょうじき"
+        "N4": "しょうじき"
       }
     },
     {
@@ -3061,7 +3046,7 @@
         "grave"
       ],
       "displayByJlpt": {
-        "N2": "しんこく"
+        "N4": "しんこく"
       }
     },
     {
@@ -3080,7 +3065,7 @@
         "fresh"
       ],
       "displayByJlpt": {
-        "N3": "しんせん"
+        "N2": "しんせん"
       }
     },
     {
@@ -3105,7 +3090,7 @@
         "meek"
       ],
       "displayByJlpt": {
-        "N3": "すなお"
+        "N2": "すなお"
       }
     },
     {
@@ -3231,7 +3216,7 @@
         "complicated"
       ],
       "displayByJlpt": {
-        "N2": "ふくざつ"
+        "N3": "ふくざつ"
       }
     },
     {
@@ -3308,7 +3293,7 @@
         "with each other"
       ],
       "displayByJlpt": {
-        "N3": "おたがいに"
+        "N4": "おたがいに"
       }
     },
     {
@@ -3332,7 +3317,7 @@
         "involuntarily"
       ],
       "displayByJlpt": {
-        "N3": "おもわず"
+        "N5": "おもわず"
       }
     },
     {
@@ -3546,7 +3531,7 @@
         "abruptly"
       ],
       "displayByJlpt": {
-        "N3": "とつぜん"
+        "N4": "とつぜん"
       }
     },
     {

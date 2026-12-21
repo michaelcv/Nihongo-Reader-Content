@@ -83,7 +83,7 @@
         "bicycle"
       ],
       "displayByJlpt": {
-        "N4": "じてんしゃ"
+        "N5": "じてんしゃ"
       }
     },
     {
@@ -143,7 +143,7 @@
         "ticket"
       ],
       "displayByJlpt": {
-        "N4": "きっぷ"
+        "N3": "きっぷ"
       }
     },
     {
@@ -280,7 +280,7 @@
         "post office"
       ],
       "displayByJlpt": {
-        "N4": "ゆうびんきょく"
+        "N3": "ゆうびんきょく"
       }
     },
     {
@@ -301,7 +301,7 @@
         "hospital"
       ],
       "displayByJlpt": {
-        "N4": "びょういん"
+        "N5": "びょういん"
       }
     },
     {
@@ -319,7 +319,7 @@
         "library"
       ],
       "displayByJlpt": {
-        "N4": "としょかん"
+        "N5": "としょかん"
       }
     },
     {
@@ -409,7 +409,7 @@
         "classroom"
       ],
       "displayByJlpt": {
-        "N4": "きょうしつ"
+        "N5": "きょうしつ"
       }
     },
     {
@@ -466,7 +466,6 @@
         "friend"
       ],
       "displayByJlpt": {
-        "N5": "ともだち",
         "N4": "友だち"
       }
     },
@@ -521,7 +520,7 @@
         "English language"
       ],
       "displayByJlpt": {
-        "N4": "えいご"
+        "N5": "えいご"
       }
     },
     {
@@ -697,7 +696,7 @@
         "family"
       ],
       "displayByJlpt": {
-        "N4": "かぞく"
+        "N5": "かぞく"
       }
     },
     {
@@ -812,7 +811,7 @@
         "room"
       ],
       "displayByJlpt": {
-        "N5": "へや"
+        "N4": "へや"
       }
     },
     {
@@ -884,7 +883,7 @@
         "chair"
       ],
       "displayByJlpt": {
-        "N3": "いす"
+        "N2": "いす"
       }
     },
     {
@@ -931,7 +930,7 @@
         "newspaper"
       ],
       "displayByJlpt": {
-        "N4": "しんぶん"
+        "N5": "しんぶん"
       }
     },
     {
@@ -988,7 +987,7 @@
         "photo"
       ],
       "displayByJlpt": {
-        "N4": "しゃしん"
+        "N5": "しゃしん"
       }
     },
     {
@@ -1037,7 +1036,7 @@
         "pencil"
       ],
       "displayByJlpt": {
-        "N3": "えんぴつ"
+        "N2": "えんぴつ"
       }
     },
     {
@@ -1099,7 +1098,7 @@
         "umbrella"
       ],
       "displayByJlpt": {
-        "N3": "かさ"
+        "N2": "かさ"
       }
     },
     {
@@ -1182,7 +1181,7 @@
         "glasses"
       ],
       "displayByJlpt": {
-        "N3": "めがね"
+        "N2": "めがね"
       }
     },
     {
@@ -1219,7 +1218,7 @@
         "shoes"
       ],
       "displayByJlpt": {
-        "N3": "くつ"
+        "N4": "くつ"
       }
     },
     {
@@ -1303,7 +1302,7 @@
         "black tea"
       ],
       "displayByJlpt": {
-        "N4": "こうちゃ"
+        "N3": "こうちゃ"
       }
     },
     {
@@ -1335,7 +1334,7 @@
         "milk"
       ],
       "displayByJlpt": {
-        "N4": "ぎゅうにゅう"
+        "N3": "ぎゅうにゅう"
       }
     },
     {
@@ -1358,7 +1357,7 @@
         "meal"
       ],
       "displayByJlpt": {
-        "N4": "ごはん"
+        "N5": "ごはん"
       }
     },
     {
@@ -1380,7 +1379,7 @@
         "breakfast"
       ],
       "displayByJlpt": {
-        "N4": "朝ごはん"
+        "N5": "あさごはん"
       }
     },
     {
@@ -1402,7 +1401,7 @@
         "lunch"
       ],
       "displayByJlpt": {
-        "N4": "昼ごはん"
+        "N5": "ひるごはん"
       }
     },
     {
@@ -1424,7 +1423,8 @@
         "dinner"
       ],
       "displayByJlpt": {
-        "N4": "晩ごはん"
+        "N5": "ばんごはん",
+        "N4": "ばんご飯"
       }
     },
     {
@@ -1463,7 +1463,7 @@
         "boxed lunch"
       ],
       "displayByJlpt": {
-        "N4": "おべんとう"
+        "N2": "おべんとう"
       }
     },
     {
@@ -1488,7 +1488,7 @@
         "snacks"
       ],
       "displayByJlpt": {
-        "N4": "おかし"
+        "N3": "おかし"
       }
     },
     {
@@ -1539,7 +1539,7 @@
         "vegetable"
       ],
       "displayByJlpt": {
-        "N4": "やさい"
+        "N3": "やさい"
       }
     },
     {
@@ -1578,7 +1578,7 @@
         "egg"
       ],
       "displayByJlpt": {
-        "N4": "たまご"
+        "N3": "たまご"
       }
     },
     {
@@ -1599,7 +1599,7 @@
         "chopsticks"
       ],
       "displayByJlpt": {
-        "N3": "おはし"
+        "N2": "おはし"
       }
     },
     {
@@ -1882,7 +1882,7 @@
         "film"
       ],
       "displayByJlpt": {
-        "N4": "えいが"
+        "N5": "えいが"
       }
     },
     {
@@ -1900,7 +1900,7 @@
         "music"
       ],
       "displayByJlpt": {
-        "N4": "おんがく"
+        "N5": "おんがく"
       }
     },
     {
@@ -2249,7 +2249,7 @@
         "dusk"
       ],
       "displayByJlpt": {
-        "N4": "ゆうがた"
+        "N5": "ゆうがた"
       }
     },
     {
@@ -2291,7 +2291,7 @@
         "yesterday"
       ],
       "displayByJlpt": {
-        "N5": "きのう"
+        "N4": "きのう"
       }
     },
     {
@@ -2333,7 +2333,7 @@
         "this morning"
       ],
       "displayByJlpt": {
-        "N4": "けさ"
+        "N5": "けさ"
       }
     },
     {
@@ -2383,10 +2383,7 @@
       ],
       "meaningEn": [
         "next year"
-      ],
-      "displayByJlpt": {
-        "N5": "らいねん"
-      }
+      ]
     },
     {
       "word": "去年",
@@ -2403,7 +2400,7 @@
         "last year"
       ],
       "displayByJlpt": {
-        "N4": "きょねん"
+        "N5": "きょねん"
       }
     },
     {
@@ -2646,7 +2643,7 @@
         "neighbor"
       ],
       "displayByJlpt": {
-        "N3": "となり"
+        "N2": "となり"
       }
     },
     {
@@ -2822,7 +2819,7 @@
         "job"
       ],
       "displayByJlpt": {
-        "N4": "しごと"
+        "N5": "しごと"
       }
     },
     {
@@ -2901,7 +2898,7 @@
         "to cook"
       ],
       "displayByJlpt": {
-        "N4": "りょうり"
+        "N5": "りょうり"
       }
     },
     {
@@ -2925,7 +2922,7 @@
         "to shop"
       ],
       "displayByJlpt": {
-        "N4": "買いもの"
+        "N5": "かいもの"
       }
     },
     {
@@ -2972,7 +2969,7 @@
         "to ask a question"
       ],
       "displayByJlpt": {
-        "N4": "しつもん"
+        "N5": "しつもん"
       }
     },
     {
@@ -2993,7 +2990,7 @@
         "to travel"
       ],
       "displayByJlpt": {
-        "N4": "りょこう"
+        "N5": "りょこう"
       }
     },
     {
@@ -3014,7 +3011,7 @@
         "to practice"
       ],
       "displayByJlpt": {
-        "N4": "れんしゅう"
+        "N3": "れんしゅう"
       }
     },
     {
@@ -3034,7 +3031,7 @@
         "to marry"
       ],
       "displayByJlpt": {
-        "N3": "けっこん"
+        "N2": "けっこん"
       }
     },
     {
@@ -3054,7 +3051,7 @@
         "to have a meal"
       ],
       "displayByJlpt": {
-        "N4": "しょくじ"
+        "N5": "しょくじ"
       }
     },
     {
@@ -3166,10 +3163,7 @@
       ],
       "meaningEn": [
         "to read"
-      ],
-      "displayByJlpt": {
-        "N5": "よむ"
-      }
+      ]
     },
     {
       "word": "書く",
@@ -3188,10 +3182,7 @@
       ],
       "meaningEn": [
         "to write"
-      ],
-      "displayByJlpt": {
-        "N5": "かく"
-      }
+      ]
     },
     {
       "word": "聞く",
@@ -3213,10 +3204,7 @@
         "to listen",
         "to ask",
         "to hear"
-      ],
-      "displayByJlpt": {
-        "N5": "きく"
-      }
+      ]
     },
     {
       "word": "話す",
@@ -3236,10 +3224,7 @@
       "meaningEn": [
         "to speak",
         "to talk"
-      ],
-      "displayByJlpt": {
-        "N5": "はなす"
-      }
+      ]
     },
     {
       "word": "言う",
@@ -3581,7 +3566,7 @@
         "to take"
       ],
       "displayByJlpt": {
-        "N5": "とる"
+        "N4": "とる"
       }
     },
     {
@@ -3621,7 +3606,7 @@
         "to get on"
       ],
       "displayByJlpt": {
-        "N5": "のる"
+        "N4": "のる"
       }
     },
     {
@@ -3726,10 +3711,7 @@
       ],
       "meaningEn": [
         "to understand"
-      ],
-      "displayByJlpt": {
-        "N5": "わかる"
-      }
+      ]
     },
     {
       "word": "会う",
@@ -3768,7 +3750,7 @@
         "to lend"
       ],
       "displayByJlpt": {
-        "N4": "かす"
+        "N5": "かす"
       }
     },
     {
@@ -3790,7 +3772,7 @@
         "to return (something)"
       ],
       "displayByJlpt": {
-        "N5": "かえす"
+        "N4": "かえす"
       }
     },
     {
@@ -3898,7 +3880,7 @@
         "to finish"
       ],
       "displayByJlpt": {
-        "N4": "おわる"
+        "N5": "おわる"
       }
     },
     {
@@ -3919,7 +3901,7 @@
         "to begin"
       ],
       "displayByJlpt": {
-        "N4": "はじまる"
+        "N5": "はじまる"
       }
     },
     {
@@ -4012,7 +3994,7 @@
         "to go to bed"
       ],
       "displayByJlpt": {
-        "N5": "ねる"
+        "N4": "ねる"
       }
     },
     {
@@ -4076,10 +4058,7 @@
       "meaningEn": [
         "to put in",
         "to insert"
-      ],
-      "displayByJlpt": {
-        "N5": "いれる"
-      }
+      ]
     },
     {
       "word": "開ける",
@@ -4163,7 +4142,7 @@
         "to bathe in"
       ],
       "displayByJlpt": {
-        "N4": "あびる"
+        "N3": "あびる"
       }
     },
     {
@@ -4186,7 +4165,7 @@
         "to rent"
       ],
       "displayByJlpt": {
-        "N4": "かりる"
+        "N5": "かりる"
       }
     },
     {
@@ -4274,10 +4253,7 @@
       ],
       "meaningEn": [
         "to show"
-      ],
-      "displayByJlpt": {
-        "N5": "みせる"
-      }
+      ]
     },
     {
       "word": "上げる",
@@ -4298,10 +4274,7 @@
       "meaningEn": [
         "to give",
         "to raise"
-      ],
-      "displayByJlpt": {
-        "N5": "あげる"
-      }
+      ]
     },
     {
       "word": "降りる",
@@ -4341,10 +4314,7 @@
       ],
       "meaningEn": [
         "to go out"
-      ],
-      "displayByJlpt": {
-        "N5": "でかける"
-      }
+      ]
     },
     {
       "word": "疲れる",
@@ -4384,10 +4354,7 @@
       ],
       "meaningEn": [
         "to be born"
-      ],
-      "displayByJlpt": {
-        "N5": "うまれる"
-      }
+      ]
     },
     {
       "word": "できる",
@@ -4880,7 +4847,7 @@
         "warm"
       ],
       "displayByJlpt": {
-        "N4": "あたたかい"
+        "N2": "あたたかい"
       }
     },
     {
@@ -4902,7 +4869,7 @@
         "refreshing"
       ],
       "displayByJlpt": {
-        "N4": "すずしい"
+        "N3": "すずしい"
       }
     },
     {
@@ -4968,7 +4935,7 @@
         "enjoyable"
       ],
       "displayByJlpt": {
-        "N4": "たのしい"
+        "N5": "たのしい"
       }
     },
     {
@@ -5208,7 +5175,7 @@
         "sore"
       ],
       "displayByJlpt": {
-        "N5": "いたい"
+        "N4": "いたい"
       }
     },
     {
@@ -5255,7 +5222,7 @@
         "fond of"
       ],
       "displayByJlpt": {
-        "N5": "すき"
+        "N4": "すき"
       }
     },
     {
@@ -5278,7 +5245,7 @@
         "hated"
       ],
       "displayByJlpt": {
-        "N4": "きらい"
+        "N2": "きらい"
       }
     },
     {
@@ -5392,7 +5359,7 @@
         "bustling"
       ],
       "displayByJlpt": {
-        "N3": "にぎやか"
+        "N2": "にぎやか"
       }
     },
     {
@@ -5453,7 +5420,7 @@
         "helpful"
       ],
       "displayByJlpt": {
-        "N4": "しんせつ"
+        "N5": "しんせつ"
       }
     },
     {
@@ -5517,7 +5484,7 @@
         "safe"
       ],
       "displayByJlpt": {
-        "N4": "だいじょうぶ"
+        "N3": "だいじょうぶ"
       }
     },
     {
@@ -5658,7 +5625,7 @@
         "healthy"
       ],
       "displayByJlpt": {
-        "N4": "じょうぶ"
+        "N3": "じょうぶ"
       }
     },
     {
@@ -6525,7 +6492,7 @@
         "who"
       ],
       "displayByJlpt": {
-        "N4": "だれ"
+        "N2": "だれ"
       }
     },
     {
@@ -6956,7 +6923,7 @@
         "food"
       ],
       "displayByJlpt": {
-        "N4": "食べもの"
+        "N5": "食べもの"
       }
     },
     {
@@ -6979,7 +6946,7 @@
         "beverage"
       ],
       "displayByJlpt": {
-        "N4": "飲みもの"
+        "N5": "のみもの"
       }
     },
     {
