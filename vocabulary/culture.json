@@ -6,11 +6,22 @@
       "kanji": "荷物",
       "reading": "にもつ",
       "romaji": "nimotsu",
-      "aliases": ["にもつ"],
+      "aliases": [
+        "にもつ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["bagage", "colis"],
-      "meaningEn": ["luggage", "baggage"]
+      "meaningFr": [
+        "bagage",
+        "colis"
+      ],
+      "meaningEn": [
+        "luggage",
+        "baggage"
+      ],
+      "displayByJlpt": {
+        "N4": "にもつ"
+      }
     },
     {
       "word": "桜",
@@ -18,11 +29,19 @@
       "kanji": "桜",
       "reading": "さくら",
       "romaji": "sakura",
-      "aliases": ["さくら"],
+      "aliases": [
+        "さくら"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["cerisier (en fleurs)", "fleur de cerisier"],
-      "meaningEn": ["cherry blossom", "cherry tree"]
+      "meaningFr": [
+        "cerisier (en fleurs)",
+        "fleur de cerisier"
+      ],
+      "meaningEn": [
+        "cherry blossom",
+        "cherry tree"
+      ]
     },
     {
       "word": "富士山",
@@ -32,8 +51,15 @@
       "romaji": "fujisan",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["mont Fuji"],
-      "meaningEn": ["Mount Fuji"]
+      "meaningFr": [
+        "mont Fuji"
+      ],
+      "meaningEn": [
+        "Mount Fuji"
+      ],
+      "displayByJlpt": {
+        "N4": "ふじさん"
+      }
     },
     {
       "word": "寿司",
@@ -41,11 +67,21 @@
       "kanji": "寿司",
       "reading": "すし",
       "romaji": "sushi",
-      "aliases": ["すし", "お寿司"],
+      "aliases": [
+        "すし",
+        "お寿司"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["sushi"],
-      "meaningEn": ["sushi"]
+      "meaningFr": [
+        "sushi"
+      ],
+      "meaningEn": [
+        "sushi"
+      ],
+      "displayByJlpt": {
+        "N3": "すし"
+      }
     },
     {
       "word": "天ぷら",
@@ -53,11 +89,20 @@
       "kanji": "天ぷら",
       "reading": "てんぷら",
       "romaji": "tenpura",
-      "aliases": ["てんぷら"],
+      "aliases": [
+        "てんぷら"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["tenpura (beignets frits japonais)"],
-      "meaningEn": ["tempura"]
+      "meaningFr": [
+        "tenpura (beignets frits japonais)"
+      ],
+      "meaningEn": [
+        "tempura"
+      ],
+      "displayByJlpt": {
+        "N4": "てんぷら"
+      }
     },
     {
       "word": "うどん",
@@ -66,19 +111,29 @@
       "romaji": "udon",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["udon (nouilles épaisses de blé)"],
-      "meaningEn": ["udon noodles"]
+      "meaningFr": [
+        "udon (nouilles épaisses de blé)"
+      ],
+      "meaningEn": [
+        "udon noodles"
+      ]
     },
     {
       "word": "そば",
       "basicForm": "そば",
       "reading": "そば",
       "romaji": "soba",
-      "aliases": ["蕎麦"],
+      "aliases": [
+        "蕎麦"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["soba (nouilles de sarrasin)"],
-      "meaningEn": ["soba (buckwheat noodles)"]
+      "meaningFr": [
+        "soba (nouilles de sarrasin)"
+      ],
+      "meaningEn": [
+        "soba (buckwheat noodles)"
+      ]
     },
     {
       "word": "味噌",
@@ -86,11 +141,20 @@
       "kanji": "味噌",
       "reading": "みそ",
       "romaji": "miso",
-      "aliases": ["みそ"],
+      "aliases": [
+        "みそ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["miso (pâte de soja fermentée)"],
-      "meaningEn": ["miso (fermented soybean paste)"]
+      "meaningFr": [
+        "miso (pâte de soja fermentée)"
+      ],
+      "meaningEn": [
+        "miso (fermented soybean paste)"
+      ],
+      "displayByJlpt": {
+        "N2": "みそ"
+      }
     },
     {
       "word": "醤油",
@@ -98,11 +162,20 @@
       "kanji": "醤油",
       "reading": "しょうゆ",
       "romaji": "shouyu",
-      "aliases": ["しょうゆ"],
+      "aliases": [
+        "しょうゆ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["sauce soja"],
-      "meaningEn": ["soy sauce"]
+      "meaningFr": [
+        "sauce soja"
+      ],
+      "meaningEn": [
+        "soy sauce"
+      ],
+      "displayByJlpt": {
+        "N2": "しょうゆ"
+      }
     },
     {
       "word": "豆腐",
@@ -110,11 +183,20 @@
       "kanji": "豆腐",
       "reading": "とうふ",
       "romaji": "toufu",
-      "aliases": ["とうふ"],
+      "aliases": [
+        "とうふ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["tofu"],
-      "meaningEn": ["tofu"]
+      "meaningFr": [
+        "tofu"
+      ],
+      "meaningEn": [
+        "tofu"
+      ],
+      "displayByJlpt": {
+        "N3": "とうふ"
+      }
     },
     {
       "word": "抹茶",
@@ -122,11 +204,20 @@
       "kanji": "抹茶",
       "reading": "まっちゃ",
       "romaji": "matcha",
-      "aliases": ["まっちゃ"],
+      "aliases": [
+        "まっちゃ"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["matcha (thé vert en poudre)"],
-      "meaningEn": ["matcha (powdered green tea)"]
+      "meaningFr": [
+        "matcha (thé vert en poudre)"
+      ],
+      "meaningEn": [
+        "matcha (powdered green tea)"
+      ],
+      "displayByJlpt": {
+        "N3": "まっちゃ"
+      }
     },
     {
       "word": "浴衣",
@@ -134,11 +225,20 @@
       "kanji": "浴衣",
       "reading": "ゆかた",
       "romaji": "yukata",
-      "aliases": ["ゆかた"],
+      "aliases": [
+        "ゆかた"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["yukata (kimono léger d'été ou de ryokan)"],
-      "meaningEn": ["yukata (casual summer kimono)"]
+      "meaningFr": [
+        "yukata (kimono léger d'été ou de ryokan)"
+      ],
+      "meaningEn": [
+        "yukata (casual summer kimono)"
+      ],
+      "displayByJlpt": {
+        "N3": "ゆかた"
+      }
     },
     {
       "word": "タオル",
@@ -147,8 +247,12 @@
       "romaji": "taoru",
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["serviette (de toilette)"],
-      "meaningEn": ["towel"]
+      "meaningFr": [
+        "serviette (de toilette)"
+      ],
+      "meaningEn": [
+        "towel"
+      ]
     },
     {
       "word": "城",
@@ -156,11 +260,19 @@
       "kanji": "城",
       "reading": "しろ",
       "romaji": "shiro",
-      "aliases": ["しろ", "お城"],
+      "aliases": [
+        "しろ",
+        "お城"
+      ],
       "pos": "Nom",
       "jlpt": "N4",
-      "meaningFr": ["château", "forteresse"],
-      "meaningEn": ["castle"]
+      "meaningFr": [
+        "château",
+        "forteresse"
+      ],
+      "meaningEn": [
+        "castle"
+      ]
     },
     {
       "word": "平ら",
@@ -168,11 +280,21 @@
       "kanji": "平ら",
       "reading": "たいら",
       "romaji": "taira",
-      "aliases": ["たいら"],
+      "aliases": [
+        "たいら"
+      ],
       "pos": "Adjectif en -na",
       "jlpt": "N3",
-      "meaningFr": ["plat", "uni", "plan"],
-      "meaningEn": ["flat", "level", "even"]
+      "meaningFr": [
+        "plat",
+        "uni",
+        "plan"
+      ],
+      "meaningEn": [
+        "flat",
+        "level",
+        "even"
+      ]
     },
     {
       "word": "古本",
@@ -182,8 +304,17 @@
       "romaji": "furuhon",
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["livre d'occasion", "bouquin"],
-      "meaningEn": ["secondhand book", "used book"]
+      "meaningFr": [
+        "livre d'occasion",
+        "bouquin"
+      ],
+      "meaningEn": [
+        "secondhand book",
+        "used book"
+      ],
+      "displayByJlpt": {
+        "N4": "ふるほん"
+      }
     },
     {
       "word": "紅葉",
@@ -191,11 +322,22 @@
       "kanji": "紅葉",
       "reading": "こうよう",
       "romaji": "kouyou",
-      "aliases": ["もみじ"],
+      "aliases": [
+        "もみじ"
+      ],
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["feuillage d'automne", "érables rouges"],
-      "meaningEn": ["autumn leaves", "autumn colors"]
+      "meaningFr": [
+        "feuillage d'automne",
+        "érables rouges"
+      ],
+      "meaningEn": [
+        "autumn leaves",
+        "autumn colors"
+      ],
+      "displayByJlpt": {
+        "N4": "こうよう"
+      }
     },
     {
       "word": "鳥居",
@@ -203,11 +345,20 @@
       "kanji": "鳥居",
       "reading": "とりい",
       "romaji": "torii",
-      "aliases": ["とりい"],
+      "aliases": [
+        "とりい"
+      ],
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["torii (portique sacré d'un sanctuaire shintō)"],
-      "meaningEn": ["torii (Shinto shrine gate)"]
+      "meaningFr": [
+        "torii (portique sacré d'un sanctuaire shintō)"
+      ],
+      "meaningEn": [
+        "torii (Shinto shrine gate)"
+      ],
+      "displayByJlpt": {
+        "N3": "とりい"
+      }
     },
     {
       "word": "お守り",
@@ -215,11 +366,22 @@
       "kanji": "お守り",
       "reading": "おまもり",
       "romaji": "omamori",
-      "aliases": ["おまもり"],
+      "aliases": [
+        "おまもり"
+      ],
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["amulette", "talisman porte-bonheur"],
-      "meaningEn": ["amulet", "lucky charm"]
+      "meaningFr": [
+        "amulette",
+        "talisman porte-bonheur"
+      ],
+      "meaningEn": [
+        "amulet",
+        "lucky charm"
+      ],
+      "displayByJlpt": {
+        "N4": "おまもり"
+      }
     },
     {
       "word": "おみくじ",
@@ -228,8 +390,13 @@
       "romaji": "omikuji",
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["papier divinatoire (tiré au temple ou sanctuaire)"],
-      "meaningEn": ["written oracle", "fortune slip"]
+      "meaningFr": [
+        "papier divinatoire (tiré au temple ou sanctuaire)"
+      ],
+      "meaningEn": [
+        "written oracle",
+        "fortune slip"
+      ]
     },
     {
       "word": "妖怪",
@@ -237,11 +404,22 @@
       "kanji": "妖怪",
       "reading": "ようかい",
       "romaji": "youkai",
-      "aliases": ["ようかい"],
+      "aliases": [
+        "ようかい"
+      ],
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["yōkai", "créature surnaturelle du folklore japonais"],
-      "meaningEn": ["yokai", "Japanese folklore spirit"]
+      "meaningFr": [
+        "yōkai",
+        "créature surnaturelle du folklore japonais"
+      ],
+      "meaningEn": [
+        "yokai",
+        "Japanese folklore spirit"
+      ],
+      "displayByJlpt": {
+        "N2": "ようかい"
+      }
     },
     {
       "word": "狐",
@@ -249,11 +427,20 @@
       "kanji": "狐",
       "reading": "きつね",
       "romaji": "kitsune",
-      "aliases": ["きつね"],
+      "aliases": [
+        "きつね"
+      ],
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["renard"],
-      "meaningEn": ["fox"]
+      "meaningFr": [
+        "renard"
+      ],
+      "meaningEn": [
+        "fox"
+      ],
+      "displayByJlpt": {
+        "N2": "きつね"
+      }
     },
     {
       "word": "狸",
@@ -261,11 +448,22 @@
       "kanji": "狸",
       "reading": "たぬき",
       "romaji": "tanuki",
-      "aliases": ["たぬき"],
+      "aliases": [
+        "たぬき"
+      ],
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["tanuki", "chien viverrin"],
-      "meaningEn": ["raccoon dog", "tanuki"]
+      "meaningFr": [
+        "tanuki",
+        "chien viverrin"
+      ],
+      "meaningEn": [
+        "raccoon dog",
+        "tanuki"
+      ],
+      "displayByJlpt": {
+        "N2": "たぬき"
+      }
     },
     {
       "word": "王冠",
@@ -275,8 +473,15 @@
       "romaji": "oukan",
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["couronne"],
-      "meaningEn": ["crown"]
+      "meaningFr": [
+        "couronne"
+      ],
+      "meaningEn": [
+        "crown"
+      ],
+      "displayByJlpt": {
+        "N3": "おうかん"
+      }
     },
     {
       "word": "騎士",
@@ -286,8 +491,15 @@
       "romaji": "kishi",
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["chevalier"],
-      "meaningEn": ["knight"]
+      "meaningFr": [
+        "chevalier"
+      ],
+      "meaningEn": [
+        "knight"
+      ],
+      "displayByJlpt": {
+        "N2": "きし"
+      }
     },
     {
       "word": "剣",
@@ -295,11 +507,18 @@
       "kanji": "剣",
       "reading": "けん",
       "romaji": "ken",
-      "aliases": ["つるぎ"],
+      "aliases": [
+        "つるぎ"
+      ],
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["épée", "glaive"],
-      "meaningEn": ["sword"]
+      "meaningFr": [
+        "épée",
+        "glaive"
+      ],
+      "meaningEn": [
+        "sword"
+      ]
     },
     {
       "word": "紋章",
@@ -309,8 +528,19 @@
       "romaji": "monshou",
       "pos": "Nom",
       "jlpt": "N3",
-      "meaningFr": ["blason", "emblème", "armoiries"],
-      "meaningEn": ["crest", "emblem", "coat of arms"]
+      "meaningFr": [
+        "blason",
+        "emblème",
+        "armoiries"
+      ],
+      "meaningEn": [
+        "crest",
+        "emblem",
+        "coat of arms"
+      ],
+      "displayByJlpt": {
+        "N2": "もんしょう"
+      }
     },
     {
       "word": "お好み焼き",
@@ -320,8 +550,15 @@
       "romaji": "okonomiyaki",
       "pos": "Nom",
       "jlpt": "Autre",
-      "meaningFr": ["okonomiyaki (galette salée japonaise garnie)"],
-      "meaningEn": ["okonomiyaki (savory Japanese pancake)"]
+      "meaningFr": [
+        "okonomiyaki (galette salée japonaise garnie)"
+      ],
+      "meaningEn": [
+        "okonomiyaki (savory Japanese pancake)"
+      ],
+      "displayByJlpt": {
+        "N4": "お好みやき"
+      }
     },
     {
       "word": "たこ焼き",
@@ -331,8 +568,15 @@
       "romaji": "takoyaki",
       "pos": "Nom",
       "jlpt": "Autre",
-      "meaningFr": ["takoyaki (boulettes de pâte au poulpe)"],
-      "meaningEn": ["takoyaki (octopus balls)"]
+      "meaningFr": [
+        "takoyaki (boulettes de pâte au poulpe)"
+      ],
+      "meaningEn": [
+        "takoyaki (octopus balls)"
+      ],
+      "displayByJlpt": {
+        "N4": "たこやき"
+      }
     }
   ]
 }

@@ -93,7 +93,7 @@
       "titleFr": "Chapitre 1 : Le Village de la Montagne et le Vieux Torii",
       "titleEn": "Chapter 1: The Mountain Village and Old Torii",
       "imageUrl": "images/rpg_n5_village_cover.jpg",
-      "text": "ゆうがた、あなた は {山|やま} の むら の ふるい とりい の {前|まえ} に {来|き}ました。\nそば に {小|ちい}さな {白|しろ}い きつね が すわって います。\n「たいへん です！ むら の たいせつ な きいろい ランプ を、おおきな たぬき が {山|やま} の {上|うえ} へ もって {行|い}きました。」\n{右|みぎ} の みち に あたたかい おみせ が あります。おみせ で かいもの が できます。\n{左|ひだり} の ふるい いし の {上|うえ} に、ふるい じ が {書|か}いて あります。",
+      "text": "{夕方|ゆうがた}、あなた は {山|やま} の むら の {古|ふる}い {鳥居|とりい} の {前|まえ} に {来|き}ました。\nそば に {小|ちい}さな {白|しろ}い {狐|きつね} が すわって います。\n「{大変|たいへん} です！ むら の {大切|たいせつ} な きいろい ランプ を、おおきな {狸|たぬき} が {山|やま} の {上|うえ} へ もって {行|い}きました。」\n{右|みぎ} の みち に あたたかい おみせ が あります。おみせ で {買|か}い{物|もの} が できます。\n{左|ひだり} の {古|ふる}い いし の {上|うえ} に、{古|ふる}い じ が {書|か}いて あります。",
       "translationsFr": [
         "En fin d'après-midi, vous arrivez devant le vieux torii d'un village de montagne.",
         "À vos côtés est assis un petit renard blanc.",
@@ -152,7 +152,7 @@
       "titleJa": "二：いし の 下 の 小さな はこ",
       "titleFr": "Chapitre 2 : Le Petit Coffret sous la Pierre",
       "titleEn": "Chapter 2: The Small Box Beneath the Stone",
-      "text": "ふるい いし の じ を ゆっくり {読|よ}みました！\nいし の {下|した} から {小|ちい}さな はこ が {出|で}ました。\nはこ の {中|なか} に お{金|かね} と、きれい な {白|しろ}い「ほし の いし」が ありました。",
+      "text": "{古|ふる}い いし の じ を ゆっくり {読|よ}みました！\nいし の {下|した} から {小|ちい}さな はこ が {出|で}ました。\nはこ の {中|なか} に お{金|かね} と、{綺麗|きれい} な {白|しろ}い「ほし の いし」が ありました。",
       "translationsFr": [
         "Vous parvenez à lire lentement les anciens caractères sur la pierre !",
         "Sous la pierre apparaît un petit coffret.",
@@ -207,7 +207,7 @@
       "titleFr": "Chapitre 3 : La Boutique du Village et la Gentille Grand-Mère",
       "titleEn": "Chapter 3: The Village Shop and Kind Grandmother",
       "imageUrl": "images/rpg_n5_village_shop.jpg",
-      "text": "あたたかい おみせ の {中|なか} に、やさしい おばあさん が います。\n「いらっしゃい、そら さん。{山|やま} に は わるい どうぶつ が います よ。いい もの を もって {行|い}きましょう。」\nテーブル の {上|うえ} に、じょうぶ な {長|なが}い {木|き} の ぼう と、あたたかい おちゃ が あります。",
+      "text": "あたたかい おみせ の {中|なか} に、{優|やさ}しい おばあさん が います。\n「いらっしゃい、そら さん。{山|やま} に は わるい {動物|どうぶつ} が います よ。いい もの を もって {行|い}きましょう。」\nテーブル の {上|うえ} に、じょうぶ な {長|なが}い {木|き} の ぼう と、あたたかい おちゃ が あります。",
       "translationsFr": [
         "Dans la boutique chaleureuse vous accueille une gentille grand-mère.",
         "« Bienvenue, Sora. Il y a des animaux farceurs dans la montagne, emportons du bon matériel ! »",
@@ -296,7 +296,7 @@
       "titleFr": "Chapitre 4 : Le Sentier Sombre et le Piège des Bois",
       "titleEn": "Chapter 4: The Dark Forest Path & Branch Trap",
       "imageUrl": "images/rpg_n5_forest_trap.jpg",
-      "text": "{山|やま} の くらい {木|き} の みち に {入|はい}りました。\nその とき、あし の {下|した} で パチン！ と きこえました。\n{上|うえ} の {木|き} から、おおきい {木|き} の えだ が たくさん とんで きます。\nはやく {右|みぎ} か {左|ひだり} へ とんで、あぶない わな を よけましょう！",
+      "text": "{山|やま} の {暗|くら}い {木|き} の みち に {入|はい}りました。\nその とき、あし の {下|した} で パチン！ と きこえました。\n{上|うえ} の {木|き} から、{大|おお}きい {木|き} の えだ が たくさん とんで きます。\nはやく {右|みぎ} か {左|ひだり} へ とんで、{危|あぶ}ない わな を よけましょう！",
       "translationsFr": [
         "Vous pénétrez sur le sombre sentier boisé de la montagne.",
         "À ce moment-là, un bruit sec retentit sous votre pied !",
@@ -352,7 +352,7 @@
       "titleFr": "Chapitre 5 : Le Pont de la Rivière et le Grand Singe",
       "titleEn": "Chapter 5: The River Bridge & Big Monkey",
       "imageUrl": "images/rpg_n5_river_monkey.jpg",
-      "text": "きれいな {川|かわ} の {上|うえ} に、ふるい {木|き} の はし が あります。\nはし の {上|うえ} に、おおきな サル が たって います！\n「こら、そら！ この はし を わたる {前|まえ} に、わたし と あそぼう！」\nサル は {長|なが}い {木|き} の ぼう を もって、こちら へ {来|き}ます。",
+      "text": "{綺麗|きれい}な {川|かわ} の {上|うえ} に、{古|ふる}い {木|き} の はし が あります。\nはし の {上|うえ} に、おおきな サル が たって います！\n「こら、そら！ この はし を わたる {前|まえ} に、わたし と あそぼう！」\nサル は {長|なが}い {木|き} の ぼう を もって、こちら へ {来|き}ます。",
       "translationsFr": [
         "Au-dessus d'une jolie rivière claire s'étend un vieux pont de bois.",
         "Sur le pont se dresse un grand singe !",
@@ -418,7 +418,7 @@
       "titleFr": "Chapitre 6 : Le Sommet et le Grand Tanuki",
       "titleEn": "Chapter 6: The Mountaintop & Big Tanuki",
       "imageUrl": "images/rpg_n5_hilltop_tanuki.jpg",
-      "text": "ほし の きれいな よる に、{山|やま} の {上|うえ} の ふるい ところ に つきました。\nいし の {上|うえ} に、むら の たいせつ な「きいろい ランプ」が あります。\nその {前|まえ} に、おおきな たぬき が {木|き} の ぼう を もって たって います！\n「わたし の きれい な ランプ だ！ ほしい なら、わたし と やって みましょう！」",
+      "text": "ほし の {綺麗|きれい}な よる に、{山|やま} の {上|うえ} の {古|ふる}い ところ に つきました。\nいし の {上|うえ} に、むら の {大切|たいせつ} な「きいろい ランプ」が あります。\nその {前|まえ} に、おおきな {狸|たぬき} が {木|き} の ぼう を もって たって います！\n「わたし の {綺麗|きれい} な ランプ だ！ ほしい なら、わたし と やって みましょう！」",
       "translationsFr": [
         "Sous une belle nuit étoilée, vous atteignez l'ancien sanctuaire au sommet de la montagne.",
         "Sur un piédestal de pierre brille la précieuse « lanterne jaune » du village.",
@@ -480,7 +480,7 @@
       "titleFr": "Chapitre Final : Le Village Illuminé et le Petit Renard",
       "titleEn": "Final Chapter: The Lit Village & Little Fox",
       "imageUrl": "images/rpg_n5_village_cover.jpg",
-      "text": "おおきな たぬき は 「すみません、もう かえします」と いいました。\nあなた が「きいろい ランプ」を もつ と、{山|やま} の {下|した} まで あかるく なりました。\n{小|ちい}さな {白|しろ}い きつね は うれしそう で、むら の みんな も「ありがとう！」と いいました。\nそれから、そら の はじめて の りょこう は とても たのしく おわりました！",
+      "text": "おおきな {狸|たぬき} は 「すみません、もう かえします」と いいました。\nあなた が「きいろい ランプ」を もつ と、{山|やま} の {下|した} まで あかるく なりました。\n{小|ちい}さな {白|しろ}い {狐|きつね} は うれしそう で、むら の みんな も「ありがとう！」と いいました。\nそれから、そら の はじめて の {旅行|りょこう} は とても たのしく おわりました！",
       "translationsFr": [
         "Le grand tanuki dit alors : « Pardon, je vais vous la rendre tout de suite. »",
         "Lorsque vous prenez la « lanterne jaune », la lumière éclaire jusqu'au pied de la montagne.",

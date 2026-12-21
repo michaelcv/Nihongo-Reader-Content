@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "words": [
     {
       "word": "会う",
@@ -109,7 +109,10 @@
       ],
       "meaningEn": [
         "to open"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "あける"
+      }
     },
     {
       "word": "上げる",
@@ -130,7 +133,10 @@
       "meaningEn": [
         "to give",
         "to raise"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "あげる"
+      }
     },
     {
       "word": "朝",
@@ -164,7 +170,10 @@
       ],
       "meaningEn": [
         "breakfast"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "朝ごはん"
+      }
     },
     {
       "word": "足",
@@ -202,7 +211,10 @@
       ],
       "meaningEn": [
         "tomorrow"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "あした"
+      }
     },
     {
       "word": "あそこ",
@@ -236,7 +248,10 @@
       "meaningEn": [
         "to play",
         "to hang out"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あそぶ"
+      }
     },
     {
       "word": "暖かい",
@@ -257,7 +272,10 @@
       ],
       "meaningEn": [
         "warm"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あたたかい"
+      }
     },
     {
       "word": "頭",
@@ -395,7 +413,10 @@
       "meaningEn": [
         "to take (a shower)",
         "to bathe in"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あびる"
+      }
     },
     {
       "word": "甘い",
@@ -462,7 +483,10 @@
       ],
       "meaningEn": [
         "to wash"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あらう"
+      }
     },
     {
       "word": "ありがとう",
@@ -525,7 +549,10 @@
       ],
       "meaningEn": [
         "to walk"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "あるく"
+      }
     },
     {
       "word": "あれ",
@@ -669,7 +696,10 @@
       ],
       "meaningEn": [
         "chair"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "いす"
+      }
     },
     {
       "word": "忙しい",
@@ -687,7 +717,10 @@
       ],
       "meaningEn": [
         "busy"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "いそがしい"
+      }
     },
     {
       "word": "痛い",
@@ -707,7 +740,10 @@
       "meaningEn": [
         "painful",
         "sore"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "いたい"
+      }
     },
     {
       "word": "いただきます",
@@ -760,7 +796,10 @@
       ],
       "meaningEn": [
         "together"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "いっしょに"
+      }
     },
     {
       "word": "いつも",
@@ -857,7 +896,10 @@
       "meaningEn": [
         "to put in",
         "to insert"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "いれる"
+      }
     },
     {
       "word": "色",
@@ -891,7 +933,10 @@
       ],
       "meaningEn": [
         "various"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "いろいろ"
+      }
     },
     {
       "word": "上",
@@ -967,7 +1012,10 @@
       ],
       "meaningEn": [
         "to sing"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "うたう"
+      }
     },
     {
       "word": "うち",
@@ -1004,7 +1052,10 @@
       ],
       "meaningEn": [
         "to be born"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "うまれる"
+      }
     },
     {
       "word": "海",
@@ -1042,7 +1093,10 @@
       ],
       "meaningEn": [
         "to sell"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "うる"
+      }
     },
     {
       "word": "絵",
@@ -1080,7 +1134,10 @@
       "meaningEn": [
         "movie",
         "film"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "えいが"
+      }
     },
     {
       "word": "英語",
@@ -1099,7 +1156,10 @@
       ],
       "meaningEn": [
         "English language"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "えいご"
+      }
     },
     {
       "word": "駅",
@@ -1135,7 +1195,10 @@
       ],
       "meaningEn": [
         "pencil"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "えんぴつ"
+      }
     },
     {
       "word": "美味しい",
@@ -1155,7 +1218,10 @@
       "meaningEn": [
         "delicious",
         "tasty"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おいしい"
+      }
     },
     {
       "word": "多い",
@@ -1215,7 +1281,10 @@
       "meaningEn": [
         "mother",
         "mom"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "おかあさん"
+      }
     },
     {
       "word": "お菓子",
@@ -1237,7 +1306,10 @@
       "meaningEn": [
         "sweets",
         "snacks"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おかし"
+      }
     },
     {
       "word": "お金",
@@ -1276,7 +1348,10 @@
       "meaningEn": [
         "to wake up",
         "to get up"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "おきる"
+      }
     },
     {
       "word": "教える",
@@ -1297,7 +1372,10 @@
       "meaningEn": [
         "to teach",
         "to tell"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "おしえる"
+      }
     },
     {
       "word": "遅い",
@@ -1371,7 +1449,10 @@
       "meaningEn": [
         "father",
         "dad"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "おとうさん"
+      }
     },
     {
       "word": "男",
@@ -1425,7 +1506,10 @@
       ],
       "meaningEn": [
         "chopsticks"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おはし"
+      }
     },
     {
       "word": "おはよう",
@@ -1475,7 +1559,10 @@
       "meaningEn": [
         "bento",
         "boxed lunch"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おべんとう"
+      }
     },
     {
       "word": "覚える",
@@ -1496,7 +1583,10 @@
       "meaningEn": [
         "to memorize",
         "to remember"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おぼえる"
+      }
     },
     {
       "word": "面白い",
@@ -1516,7 +1606,10 @@
       "meaningEn": [
         "interesting",
         "funny"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おもしろい"
+      }
     },
     {
       "word": "泳ぐ",
@@ -1534,7 +1627,10 @@
       ],
       "meaningEn": [
         "to swim"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "およぐ"
+      }
     },
     {
       "word": "降りる",
@@ -1553,7 +1649,10 @@
       "meaningEn": [
         "to get off",
         "to go down"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おりる"
+      }
     },
     {
       "word": "終わる",
@@ -1573,7 +1672,10 @@
       "meaningEn": [
         "to end",
         "to finish"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おわる"
+      }
     },
     {
       "word": "音楽",
@@ -1588,7 +1690,10 @@
       ],
       "meaningEn": [
         "music"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おんがく"
+      }
     },
     {
       "word": "女",
@@ -1669,7 +1774,10 @@
       "meaningEn": [
         "shopping",
         "to shop"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "買いもの"
+      }
     },
     {
       "word": "買う",
@@ -1687,7 +1795,10 @@
       ],
       "meaningEn": [
         "to buy"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "かう"
+      }
     },
     {
       "word": "返す",
@@ -1706,7 +1817,10 @@
       ],
       "meaningEn": [
         "to return (something)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "かえす"
+      }
     },
     {
       "word": "帰る",
@@ -1723,7 +1837,10 @@
       "meaningEn": [
         "to return home",
         "to go back"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "かえる"
+      }
     },
     {
       "word": "鍵",
@@ -1741,7 +1858,10 @@
       ],
       "meaningEn": [
         "key"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "かぎ"
+      }
     },
     {
       "word": "書く",
@@ -1760,7 +1880,10 @@
       ],
       "meaningEn": [
         "to write"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "かく"
+      }
     },
     {
       "word": "学生",
@@ -1794,7 +1917,10 @@
       ],
       "meaningEn": [
         "umbrella"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かさ"
+      }
     },
     {
       "word": "貸す",
@@ -1812,7 +1938,10 @@
       ],
       "meaningEn": [
         "to lend"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かす"
+      }
     },
     {
       "word": "風",
@@ -1842,7 +1971,10 @@
       ],
       "meaningEn": [
         "family"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かぞく"
+      }
     },
     {
       "word": "学校",
@@ -1895,7 +2027,10 @@
       ],
       "meaningEn": [
         "bag"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "かばん"
+      }
     },
     {
       "word": "カメラ",
@@ -1961,7 +2096,10 @@
       "meaningEn": [
         "to borrow",
         "to rent"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かりる"
+      }
     },
     {
       "word": "川",
@@ -2016,7 +2154,10 @@
         "to listen",
         "to ask",
         "to hear"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "きく"
+      }
     },
     {
       "word": "切符",
@@ -2035,7 +2176,10 @@
       ],
       "meaningEn": [
         "ticket"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きっぷ"
+      }
     },
     {
       "word": "昨日",
@@ -2053,7 +2197,10 @@
       ],
       "meaningEn": [
         "yesterday"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "きのう"
+      }
     },
     {
       "word": "牛乳",
@@ -2068,7 +2215,10 @@
       ],
       "meaningEn": [
         "milk"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ぎゅうにゅう"
+      }
     },
     {
       "word": "今日",
@@ -2086,7 +2236,10 @@
       ],
       "meaningEn": [
         "today"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "きょう"
+      }
     },
     {
       "word": "教室",
@@ -2101,7 +2254,10 @@
       ],
       "meaningEn": [
         "classroom"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きょうしつ"
+      }
     },
     {
       "word": "去年",
@@ -2116,7 +2272,10 @@
       ],
       "meaningEn": [
         "last year"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きょねん"
+      }
     },
     {
       "word": "嫌い",
@@ -2136,7 +2295,10 @@
       "meaningEn": [
         "disliked",
         "hated"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きらい"
+      }
     },
     {
       "word": "切る",
@@ -2151,7 +2313,10 @@
       ],
       "meaningEn": [
         "to cut"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "きる"
+      }
     },
     {
       "word": "着る",
@@ -2168,7 +2333,10 @@
       "meaningEn": [
         "to wear",
         "to put on"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "きる"
+      }
     },
     {
       "word": "綺麗",
@@ -2189,7 +2357,10 @@
       "meaningEn": [
         "pretty",
         "clean"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "きれい"
+      }
     },
     {
       "word": "銀行",
@@ -2219,7 +2390,10 @@
       ],
       "meaningEn": [
         "fruit"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "くだもの"
+      }
     },
     {
       "word": "口",
@@ -2252,7 +2426,10 @@
       ],
       "meaningEn": [
         "shoes"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "くつ"
+      }
     },
     {
       "word": "国",
@@ -2365,7 +2542,10 @@
       ],
       "meaningEn": [
         "this morning"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "けさ"
+      }
     },
     {
       "word": "結構",
@@ -2401,7 +2581,10 @@
       "meaningEn": [
         "marriage",
         "to marry"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "けっこん"
+      }
     },
     {
       "word": "元気",
@@ -2440,7 +2623,10 @@
       ],
       "meaningEn": [
         "park"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こうえん"
+      }
     },
     {
       "word": "紅茶",
@@ -2458,7 +2644,10 @@
       ],
       "meaningEn": [
         "black tea"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こうちゃ"
+      }
     },
     {
       "word": "声",
@@ -2535,7 +2724,10 @@
       "meaningEn": [
         "thing",
         "matter"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "こと"
+      }
     },
     {
       "word": "今年",
@@ -2550,7 +2742,10 @@
       ],
       "meaningEn": [
         "this year"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "ことし"
+      }
     },
     {
       "word": "子供",
@@ -2604,7 +2799,10 @@
       "meaningEn": [
         "cooked rice",
         "meal"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ごはん"
+      }
     },
     {
       "word": "コピー",
@@ -2698,7 +2896,10 @@
       ],
       "meaningEn": [
         "magazine"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ざっし"
+      }
     },
     {
       "word": "寒い",
@@ -2751,7 +2952,10 @@
         "walk",
         "stroll",
         "to take a walk"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "さんぽ"
+      }
     },
     {
       "word": "しかし",
@@ -2806,7 +3010,10 @@
       "meaningEn": [
         "work",
         "job"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しごと"
+      }
     },
     {
       "word": "辞書",
@@ -2821,7 +3028,10 @@
       ],
       "meaningEn": [
         "dictionary"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "じしょ"
+      }
     },
     {
       "word": "静か",
@@ -2842,7 +3052,10 @@
       "meaningEn": [
         "quiet",
         "peaceful"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しずか"
+      }
     },
     {
       "word": "下",
@@ -2881,7 +3094,10 @@
       "meaningEn": [
         "question",
         "to ask a question"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しつもん"
+      }
     },
     {
       "word": "自転車",
@@ -2897,7 +3113,10 @@
       ],
       "meaningEn": [
         "bicycle"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "じてんしゃ"
+      }
     },
     {
       "word": "閉める",
@@ -2915,7 +3134,10 @@
       ],
       "meaningEn": [
         "to close"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しめる"
+      }
     },
     {
       "word": "写真",
@@ -2932,7 +3154,10 @@
       "meaningEn": [
         "photograph",
         "photo"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しゃしん"
+      }
     },
     {
       "word": "上手",
@@ -2953,7 +3178,10 @@
       "meaningEn": [
         "skillful",
         "good at"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "じょうず"
+      }
     },
     {
       "word": "丈夫",
@@ -2972,7 +3200,10 @@
         "strong",
         "sturdy",
         "healthy"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "じょうぶ"
+      }
     },
     {
       "word": "食事",
@@ -2989,7 +3220,10 @@
       "meaningEn": [
         "meal",
         "to have a meal"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しょくじ"
+      }
     },
     {
       "word": "知る",
@@ -3008,7 +3242,10 @@
       ],
       "meaningEn": [
         "to know"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "しる"
+      }
     },
     {
       "word": "白い",
@@ -3044,7 +3281,10 @@
       "meaningEn": [
         "kind",
         "helpful"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しんせつ"
+      }
     },
     {
       "word": "新聞",
@@ -3059,7 +3299,10 @@
       ],
       "meaningEn": [
         "newspaper"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しんぶん"
+      }
     },
     {
       "word": "好き",
@@ -3080,7 +3323,10 @@
       "meaningEn": [
         "liked",
         "fond of"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "すき"
+      }
     },
     {
       "word": "すぐ",
@@ -3153,7 +3399,10 @@
       "meaningEn": [
         "cool",
         "refreshing"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "すずしい"
+      }
     },
     {
       "word": "すみません",
@@ -3190,7 +3439,10 @@
       "meaningEn": [
         "to live",
         "to reside"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "すむ"
+      }
     },
     {
       "word": "する",
@@ -3223,7 +3475,10 @@
       ],
       "meaningEn": [
         "to sit"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "すわる"
+      }
     },
     {
       "word": "狭い",
@@ -3276,7 +3531,10 @@
       ],
       "meaningEn": [
         "not at all"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ぜんぜん"
+      }
     },
     {
       "word": "洗濯",
@@ -3293,7 +3551,10 @@
       "meaningEn": [
         "laundry",
         "to do laundry"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "せんたく"
+      }
     },
     {
       "word": "掃除",
@@ -3310,7 +3571,10 @@
       "meaningEn": [
         "cleaning",
         "to clean"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "そうじ"
+      }
     },
     {
       "word": "そこ",
@@ -3489,7 +3753,10 @@
         "all right",
         "okay",
         "safe"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "だいじょうぶ"
+      }
     },
     {
       "word": "大切",
@@ -3615,7 +3882,10 @@
       ],
       "meaningEn": [
         "to stand"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "たつ"
+      }
     },
     {
       "word": "建物",
@@ -3655,7 +3925,33 @@
       "meaningEn": [
         "fun",
         "enjoyable"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たのしい"
+      }
+    },
+    {
+      "word": "食べ物",
+      "basicForm": "食べ物",
+      "kanji": "食べ物",
+      "reading": "たべもの",
+      "romaji": "tabemono",
+      "aliases": [
+        "食べもの",
+        "たべもの"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "nourriture",
+        "aliment"
+      ],
+      "meaningEn": [
+        "food"
+      ],
+      "displayByJlpt": {
+        "N4": "食べもの"
+      }
     },
     {
       "word": "食べる",
@@ -3691,7 +3987,10 @@
       ],
       "meaningEn": [
         "egg"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たまご"
+      }
     },
     {
       "word": "誰",
@@ -3709,7 +4008,10 @@
       ],
       "meaningEn": [
         "who"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "だれ"
+      }
     },
     {
       "word": "だんだん",
@@ -3849,7 +4151,10 @@
       ],
       "meaningEn": [
         "to use"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "つかう"
+      }
     },
     {
       "word": "疲れる",
@@ -3868,7 +4173,10 @@
       ],
       "meaningEn": [
         "to get tired"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "つかれる"
+      }
     },
     {
       "word": "机",
@@ -3908,7 +4216,10 @@
       "meaningEn": [
         "to make",
         "to create"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "つくる"
+      }
     },
     {
       "word": "冷たい",
@@ -3988,7 +4299,10 @@
       ],
       "meaningEn": [
         "to go out"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "でかける"
+      }
     },
     {
       "word": "手紙",
@@ -4304,7 +4618,10 @@
       ],
       "meaningEn": [
         "sometimes"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "ときどき"
+      }
     },
     {
       "word": "時計",
@@ -4324,7 +4641,10 @@
       "meaningEn": [
         "clock",
         "watch"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "とけい"
+      }
     },
     {
       "word": "どこ",
@@ -4358,7 +4678,10 @@
       "meaningEn": [
         "place",
         "spot"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ところ"
+      }
     },
     {
       "word": "図書館",
@@ -4373,7 +4696,10 @@
       ],
       "meaningEn": [
         "library"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "としょかん"
+      }
     },
     {
       "word": "とても",
@@ -4409,7 +4735,10 @@
       "meaningEn": [
         "next to",
         "neighbor"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "となり"
+      }
     },
     {
       "word": "どの",
@@ -4444,7 +4773,11 @@
       ],
       "meaningEn": [
         "friend"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "ともだち",
+        "N4": "友だち"
+      }
     },
     {
       "word": "鳥",
@@ -4481,7 +4814,10 @@
       ],
       "meaningEn": [
         "to take"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "とる"
+      }
     },
     {
       "word": "どれ",
@@ -4633,7 +4969,10 @@
       "meaningEn": [
         "lively",
         "bustling"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "にぎやか"
+      }
     },
     {
       "word": "肉",
@@ -4734,7 +5073,10 @@
       "meaningEn": [
         "to sleep",
         "to go to bed"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "ねる"
+      }
     },
     {
       "word": "の",
@@ -4765,6 +5107,29 @@
       ]
     },
     {
+      "word": "飲み物",
+      "basicForm": "飲み物",
+      "kanji": "飲み物",
+      "reading": "のみもの",
+      "romaji": "nomimono",
+      "aliases": [
+        "飲みもの",
+        "のみもの"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "boisson"
+      ],
+      "meaningEn": [
+        "drink",
+        "beverage"
+      ],
+      "displayByJlpt": {
+        "N4": "飲みもの"
+      }
+    },
+    {
       "word": "飲む",
       "basicForm": "飲む",
       "kanji": "飲む",
@@ -4781,7 +5146,10 @@
       ],
       "meaningEn": [
         "to drink"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "のむ"
+      }
     },
     {
       "word": "乗る",
@@ -4800,7 +5168,10 @@
       "meaningEn": [
         "to ride",
         "to get on"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "のる"
+      }
     },
     {
       "word": "は",
@@ -4864,7 +5235,10 @@
       ],
       "meaningEn": [
         "to begin"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "はじまる"
+      }
     },
     {
       "word": "はじめまして",
@@ -4899,7 +5273,10 @@
       ],
       "meaningEn": [
         "to run"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "はしる"
+      }
     },
     {
       "word": "バス",
@@ -4932,7 +5309,10 @@
       ],
       "meaningEn": [
         "to work"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "はたらく"
+      }
     },
     {
       "word": "花",
@@ -4970,7 +5350,10 @@
       "meaningEn": [
         "to speak",
         "to talk"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "はなす"
+      }
     },
     {
       "word": "母",
@@ -5066,7 +5449,10 @@
       ],
       "meaningEn": [
         "dinner"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "晩ごはん"
+      }
     },
     {
       "word": "低い",
@@ -5101,7 +5487,10 @@
       ],
       "meaningEn": [
         "airplane"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ひこうき"
+      }
     },
     {
       "word": "左",
@@ -5174,7 +5563,10 @@
       ],
       "meaningEn": [
         "hospital"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "びょういん"
+      }
     },
     {
       "word": "昼",
@@ -5210,7 +5602,10 @@
       ],
       "meaningEn": [
         "lunch"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "昼ごはん"
+      }
     },
     {
       "word": "広い",
@@ -5267,7 +5662,10 @@
       "meaningEn": [
         "bag",
         "sack"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ふくろ"
+      }
     },
     {
       "word": "冬",
@@ -5314,7 +5712,10 @@
       ],
       "meaningEn": [
         "to fall (rain, snow)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ふる"
+      }
     },
     {
       "word": "古い",
@@ -5367,7 +5768,10 @@
       "meaningEn": [
         "unskillful",
         "poor at"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "へた"
+      }
     },
     {
       "word": "部屋",
@@ -5386,7 +5790,10 @@
       ],
       "meaningEn": [
         "room"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "へや"
+      }
     },
     {
       "word": "ペン",
@@ -5436,7 +5843,10 @@
       ],
       "meaningEn": [
         "convenient"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "べんり"
+      }
     },
     {
       "word": "帽子",
@@ -5456,7 +5866,10 @@
       "meaningEn": [
         "hat",
         "cap"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ぼうし"
+      }
     },
     {
       "word": "欲しい",
@@ -5476,7 +5889,10 @@
       "meaningEn": [
         "wanted",
         "desired"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ほしい"
+      }
     },
     {
       "word": "ホテル",
@@ -5508,6 +5924,30 @@
       ]
     },
     {
+      "word": "本当",
+      "basicForm": "本当",
+      "kanji": "本当",
+      "reading": "ほんとう",
+      "romaji": "hontou",
+      "aliases": [
+        "ほんとう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "vérité",
+        "vrai",
+        "réalité"
+      ],
+      "meaningEn": [
+        "truth",
+        "reality"
+      ],
+      "displayByJlpt": {
+        "N4": "ほんとう"
+      }
+    },
+    {
       "word": "本当に",
       "basicForm": "本当に",
       "kanji": "本当に",
@@ -5525,7 +5965,10 @@
       "meaningEn": [
         "really",
         "truly"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ほんとうに"
+      }
     },
     {
       "word": "毎日",
@@ -5632,7 +6075,10 @@
       ],
       "meaningEn": [
         "to wait"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "まつ"
+      }
     },
     {
       "word": "真っ直ぐ",
@@ -5651,7 +6097,10 @@
       ],
       "meaningEn": [
         "straight"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "まっすぐ"
+      }
     },
     {
       "word": "まで",
@@ -5776,7 +6225,10 @@
       ],
       "meaningEn": [
         "to show"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "みせる"
+      }
     },
     {
       "word": "道",
@@ -5815,7 +6267,10 @@
       "meaningEn": [
         "everyone (polite)",
         "ladies and gentlemen"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "みなさん"
+      }
     },
     {
       "word": "耳",
@@ -5887,7 +6342,10 @@
       ],
       "meaningEn": [
         "difficult"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "むずかしい"
+      }
     },
     {
       "word": "目",
@@ -5921,7 +6379,10 @@
       ],
       "meaningEn": [
         "glasses"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "めがね"
+      }
     },
     {
       "word": "も",
@@ -5974,7 +6435,10 @@
       "meaningEn": [
         "to hold",
         "to have"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "もつ"
+      }
     },
     {
       "word": "もっと",
@@ -6009,7 +6473,10 @@
       "meaningEn": [
         "thing",
         "object"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "もの"
+      }
     },
     {
       "word": "や",
@@ -6038,7 +6505,10 @@
       ],
       "meaningEn": [
         "vegetable"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "やさい"
+      }
     },
     {
       "word": "安い",
@@ -6110,7 +6580,10 @@
       "meaningEn": [
         "evening",
         "dusk"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ゆうがた"
+      }
     },
     {
       "word": "郵便局",
@@ -6125,7 +6598,10 @@
       ],
       "meaningEn": [
         "post office"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ゆうびんきょく"
+      }
     },
     {
       "word": "有名",
@@ -6220,7 +6696,10 @@
       ],
       "meaningEn": [
         "to read"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "よむ"
+      }
     },
     {
       "word": "より",
@@ -6271,7 +6750,10 @@
       "meaningEn": [
         "please treat me well",
         "thank you in advance"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "よろしくおねがいします"
+      }
     },
     {
       "word": "来年",
@@ -6286,7 +6768,10 @@
       ],
       "meaningEn": [
         "next year"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "らいねん"
+      }
     },
     {
       "word": "ラジオ",
@@ -6322,7 +6807,10 @@
         "cooking",
         "dish",
         "to cook"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "りょうり"
+      }
     },
     {
       "word": "旅行",
@@ -6340,7 +6828,10 @@
         "travel",
         "trip",
         "to travel"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "りょこう"
+      }
     },
     {
       "word": "レストラン",
@@ -6372,7 +6863,10 @@
       "meaningEn": [
         "practice",
         "to practice"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "れんしゅう"
+      }
     },
     {
       "word": "分かる",
@@ -6391,7 +6885,10 @@
       ],
       "meaningEn": [
         "to understand"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "わかる"
+      }
     },
     {
       "word": "忘れる",
@@ -6409,7 +6906,10 @@
       ],
       "meaningEn": [
         "to forget"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "わすれる"
+      }
     },
     {
       "word": "私",
@@ -6449,7 +6949,10 @@
       ],
       "meaningEn": [
         "to hand over"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "わたす"
+      }
     },
     {
       "word": "渡る",
@@ -6467,7 +6970,10 @@
       ],
       "meaningEn": [
         "to cross"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "わたる"
+      }
     },
     {
       "word": "悪い",
@@ -6519,7 +7025,10 @@
       "meaningEn": [
         "greeting",
         "to greet"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "あいさつ"
+      }
     },
     {
       "word": "浅い",
@@ -6559,7 +7068,10 @@
       "meaningEn": [
         "to collect",
         "to gather"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あつめる"
+      }
     },
     {
       "word": "危ない",
@@ -6577,7 +7089,10 @@
       ],
       "meaningEn": [
         "dangerous"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あぶない"
+      }
     },
     {
       "word": "安心",
@@ -6597,7 +7112,10 @@
       "meaningEn": [
         "relief",
         "peace of mind"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あんしん"
+      }
     },
     {
       "word": "安全",
@@ -6614,7 +7132,10 @@
       "meaningEn": [
         "safe",
         "secure"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "あんぜん"
+      }
     },
     {
       "word": "案内",
@@ -6684,7 +7205,10 @@
       ],
       "meaningEn": [
         "to hurry"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "いそぐ"
+      }
     },
     {
       "word": "祈る",
@@ -6703,7 +7227,10 @@
       ],
       "meaningEn": [
         "to pray"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "いのる"
+      }
     },
     {
       "word": "入口",
@@ -6738,7 +7265,10 @@
       "meaningEn": [
         "to need",
         "to require"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "いる"
+      }
     },
     {
       "word": "インターネット",
@@ -6772,7 +7302,10 @@
       "meaningEn": [
         "to receive",
         "to take (an exam)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "うける"
+      }
     },
     {
       "word": "動く",
@@ -6793,7 +7326,10 @@
       "meaningEn": [
         "to move",
         "to operate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "うごく"
+      }
     },
     {
       "word": "うどん",
@@ -6828,7 +7364,10 @@
       "meaningEn": [
         "happy",
         "glad"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "うれしい"
+      }
     },
     {
       "word": "運転",
@@ -6845,7 +7384,10 @@
       "meaningEn": [
         "driving",
         "to drive"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "うんてん"
+      }
     },
     {
       "word": "運動",
@@ -6862,7 +7404,10 @@
       "meaningEn": [
         "exercise",
         "to exercise"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "うんどう"
+      }
     },
     {
       "word": "選ぶ",
@@ -6882,7 +7427,10 @@
       "meaningEn": [
         "to choose",
         "to select"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "えらぶ"
+      }
     },
     {
       "word": "お帰りなさい",
@@ -6900,7 +7448,10 @@
       ],
       "meaningEn": [
         "welcome home"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おかえりなさい"
+      }
     },
     {
       "word": "送る",
@@ -6920,7 +7471,10 @@
       "meaningEn": [
         "to send",
         "to see off"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おくる"
+      }
     },
     {
       "word": "お大事に",
@@ -6940,7 +7494,10 @@
       "meaningEn": [
         "take care of yourself",
         "get well soon"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おだいじに"
+      }
     },
     {
       "word": "落ちる",
@@ -6960,7 +7517,10 @@
       "meaningEn": [
         "to fall",
         "to fail"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おちる"
+      }
     },
     {
       "word": "お寺",
@@ -6979,7 +7539,10 @@
       ],
       "meaningEn": [
         "Buddhist temple"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おてら"
+      }
     },
     {
       "word": "落とす",
@@ -6999,7 +7562,10 @@
       "meaningEn": [
         "to drop",
         "to lose"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おとす"
+      }
     },
     {
       "word": "踊る",
@@ -7017,7 +7583,10 @@
       ],
       "meaningEn": [
         "to dance"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おどる"
+      }
     },
     {
       "word": "驚く",
@@ -7036,7 +7605,10 @@
       ],
       "meaningEn": [
         "to be surprised"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おどろく"
+      }
     },
     {
       "word": "おにぎり",
@@ -7075,7 +7647,10 @@
       ],
       "meaningEn": [
         "festival"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おまつり"
+      }
     },
     {
       "word": "お土産",
@@ -7095,7 +7670,10 @@
       ],
       "meaningEn": [
         "souvenir"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おみやげ"
+      }
     },
     {
       "word": "思い出す",
@@ -7115,7 +7693,10 @@
       "meaningEn": [
         "to remember",
         "to recall"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おもいだす"
+      }
     },
     {
       "word": "思う",
@@ -7136,7 +7717,10 @@
       "meaningEn": [
         "to think",
         "to feel"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おもう"
+      }
     },
     {
       "word": "お湯",
@@ -7154,7 +7738,10 @@
       ],
       "meaningEn": [
         "hot water"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おゆ"
+      }
     },
     {
       "word": "温泉",
@@ -7174,7 +7761,10 @@
       "meaningEn": [
         "hot spring",
         "onsen"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おんせん"
+      }
     },
     {
       "word": "会社",
@@ -7206,7 +7796,10 @@
       ],
       "meaningEn": [
         "to change (something)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かえる"
+      }
     },
     {
       "word": "鏡",
@@ -7243,7 +7836,10 @@
       ],
       "meaningEn": [
         "to decorate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かざる"
+      }
     },
     {
       "word": "風邪",
@@ -7258,7 +7854,10 @@
       ],
       "meaningEn": [
         "cold (illness)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かぜ"
+      }
     },
     {
       "word": "片付ける",
@@ -7277,7 +7876,10 @@
       ],
       "meaningEn": [
         "to tidy up"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かたづける"
+      }
     },
     {
       "word": "勝つ",
@@ -7296,7 +7898,10 @@
       ],
       "meaningEn": [
         "to win"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かつ"
+      }
     },
     {
       "word": "悲しい",
@@ -7314,7 +7919,10 @@
       ],
       "meaningEn": [
         "sad"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かなしい"
+      }
     },
     {
       "word": "必ず",
@@ -7335,7 +7943,10 @@
       "meaningEn": [
         "certainly",
         "without fail"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かならず"
+      }
     },
     {
       "word": "彼女",
@@ -7376,7 +7987,10 @@
       "meaningEn": [
         "to commute",
         "to attend regularly"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かよう"
+      }
     },
     {
       "word": "彼",
@@ -7418,7 +8032,10 @@
       "meaningEn": [
         "cute",
         "adorable"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かわいい"
+      }
     },
     {
       "word": "変わる",
@@ -7436,7 +8053,10 @@
       ],
       "meaningEn": [
         "to change"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かわる"
+      }
     },
     {
       "word": "考える",
@@ -7456,7 +8076,10 @@
       "meaningEn": [
         "to think",
         "to consider"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かんがえる"
+      }
     },
     {
       "word": "簡単",
@@ -7476,7 +8099,10 @@
       "meaningEn": [
         "simple",
         "easy"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "かんたん"
+      }
     },
     {
       "word": "危険",
@@ -7492,7 +8118,10 @@
       ],
       "meaningEn": [
         "dangerous"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きけん"
+      }
     },
     {
       "word": "聞こえる",
@@ -7512,7 +8141,10 @@
       "meaningEn": [
         "to be audible",
         "to be heard"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きこえる"
+      }
     },
     {
       "word": "きっと",
@@ -7549,7 +8181,10 @@
       "meaningEn": [
         "strict",
         "severe"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きびしい"
+      }
     },
     {
       "word": "決める",
@@ -7568,7 +8203,10 @@
       ],
       "meaningEn": [
         "to decide"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きめる"
+      }
     },
     {
       "word": "気持ち",
@@ -7605,7 +8243,10 @@
       ],
       "meaningEn": [
         "kimono"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きもの"
+      }
     },
     {
       "word": "急",
@@ -7640,7 +8281,10 @@
       ],
       "meaningEn": [
         "suddenly"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きゅうに"
+      }
     },
     {
       "word": "近所",
@@ -7656,7 +8300,10 @@
       ],
       "meaningEn": [
         "neighborhood"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きんじょ"
+      }
     },
     {
       "word": "空気",
@@ -7673,7 +8320,10 @@
       "meaningEn": [
         "air",
         "atmosphere"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "くうき"
+      }
     },
     {
       "word": "空港",
@@ -7688,7 +8338,10 @@
       ],
       "meaningEn": [
         "airport"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "くうこう"
+      }
     },
     {
       "word": "薬",
@@ -7726,7 +8379,10 @@
       "meaningEn": [
         "to live",
         "to make a living"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "くらす"
+      }
     },
     {
       "word": "比べる",
@@ -7744,7 +8400,10 @@
       ],
       "meaningEn": [
         "to compare"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "くらべる"
+      }
     },
     {
       "word": "苦しい",
@@ -7765,7 +8424,10 @@
       "meaningEn": [
         "painful",
         "hard"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "くるしい"
+      }
     },
     {
       "word": "くれる",
@@ -7796,7 +8458,10 @@
       "meaningEn": [
         "experience",
         "to experience"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "けいけん"
+      }
     },
     {
       "word": "見物",
@@ -7813,7 +8478,10 @@
       "meaningEn": [
         "sightseeing",
         "to sightsee"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "けんぶつ"
+      }
     },
     {
       "word": "心",
@@ -7855,7 +8523,10 @@
       "meaningEn": [
         "word",
         "language"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ことば"
+      }
     },
     {
       "word": "細かい",
@@ -7877,7 +8548,10 @@
         "small",
         "detailed",
         "fine"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こまかい"
+      }
     },
     {
       "word": "困る",
@@ -7897,7 +8571,10 @@
       "meaningEn": [
         "to be troubled",
         "to have difficulty"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こまる"
+      }
     },
     {
       "word": "怖い",
@@ -7917,7 +8594,10 @@
       "meaningEn": [
         "scary",
         "frightening"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こわい"
+      }
     },
     {
       "word": "壊れる",
@@ -7937,7 +8617,10 @@
       "meaningEn": [
         "to break",
         "to be broken"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こわれる"
+      }
     },
     {
       "word": "コンビニ",
@@ -7967,7 +8650,10 @@
       ],
       "meaningEn": [
         "tonight"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こんや"
+      }
     },
     {
       "word": "探す",
@@ -7987,7 +8673,10 @@
       "meaningEn": [
         "to search for",
         "to look for"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "さがす"
+      }
     },
     {
       "word": "桜",
@@ -8028,7 +8717,10 @@
       "meaningEn": [
         "lonely",
         "sad"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "さびしい"
+      }
     },
     {
       "word": "触る",
@@ -8046,7 +8738,10 @@
       ],
       "meaningEn": [
         "to touch"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "さわる"
+      }
     },
     {
       "word": "残念",
@@ -8195,7 +8890,10 @@
       ],
       "meaningEn": [
         "society"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しゃかい"
+      }
     },
     {
       "word": "自由",
@@ -8212,7 +8910,10 @@
       "meaningEn": [
         "free",
         "freedom"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "じゆう"
+      }
     },
     {
       "word": "習慣",
@@ -8229,7 +8930,10 @@
       "meaningEn": [
         "custom",
         "habit"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しゅうかん"
+      }
     },
     {
       "word": "十分",
@@ -8263,7 +8967,10 @@
       "meaningEn": [
         "departure",
         "to depart"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しゅっぱつ"
+      }
     },
     {
       "word": "準備",
@@ -8280,7 +8987,10 @@
       "meaningEn": [
         "preparation",
         "to prepare"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "じゅんび"
+      }
     },
     {
       "word": "紹介",
@@ -8297,7 +9007,10 @@
       "meaningEn": [
         "introduction",
         "to introduce"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しょうかい"
+      }
     },
     {
       "word": "正月",
@@ -8330,7 +9043,10 @@
       ],
       "meaningEn": [
         "soy sauce"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "しょうゆ"
+      }
     },
     {
       "word": "食堂",
@@ -8348,7 +9064,10 @@
       "meaningEn": [
         "dining hall",
         "cafeteria"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しょくどう"
+      }
     },
     {
       "word": "調べる",
@@ -8369,7 +9088,10 @@
       "meaningEn": [
         "to investigate",
         "to check"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しらべる"
+      }
     },
     {
       "word": "城",
@@ -8406,7 +9128,10 @@
       "meaningEn": [
         "bullet train",
         "Shinkansen"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しんかんせん"
+      }
     },
     {
       "word": "神社",
@@ -8424,7 +9149,10 @@
       ],
       "meaningEn": [
         "Shinto shrine"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "じんじゃ"
+      }
     },
     {
       "word": "心配",
@@ -8441,7 +9169,10 @@
       "meaningEn": [
         "worry",
         "to worry"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しんぱい"
+      }
     },
     {
       "word": "寿司",
@@ -8460,7 +9191,10 @@
       ],
       "meaningEn": [
         "sushi"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "すし"
+      }
     },
     {
       "word": "ずっと",
@@ -8496,7 +9230,10 @@
       ],
       "meaningEn": [
         "to throw away"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "すてる"
+      }
     },
     {
       "word": "素晴らしい",
@@ -8517,7 +9254,10 @@
       "meaningEn": [
         "wonderful",
         "splendid"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "すばらしい"
+      }
     },
     {
       "word": "世界",
@@ -8532,7 +9272,10 @@
       ],
       "meaningEn": [
         "world"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "せかい"
+      }
     },
     {
       "word": "石鹸",
@@ -8550,7 +9293,10 @@
       ],
       "meaningEn": [
         "soap"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "せっけん"
+      }
     },
     {
       "word": "説明",
@@ -8567,7 +9313,10 @@
       "meaningEn": [
         "explanation",
         "to explain"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "せつめい"
+      }
     },
     {
       "word": "ぜひ",
@@ -8604,7 +9353,10 @@
       "meaningEn": [
         "consultation",
         "to consult"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "そうだん"
+      }
     },
     {
       "word": "育てる",
@@ -8625,7 +9377,10 @@
       "meaningEn": [
         "to raise",
         "to bring up"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "そだてる"
+      }
     },
     {
       "word": "そば",
@@ -8759,7 +9514,10 @@
       "meaningEn": [
         "to help",
         "to save"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たすける"
+      }
     },
     {
       "word": "ただいま",
@@ -8812,7 +9570,10 @@
       ],
       "meaningEn": [
         "for example"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たとえば"
+      }
     },
     {
       "word": "たまに",
@@ -8843,7 +9604,10 @@
       ],
       "meaningEn": [
         "teahouse"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ちゃや"
+      }
     },
     {
       "word": "注意",
@@ -8862,7 +9626,10 @@
         "caution",
         "attention",
         "to be careful"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ちゅうい"
+      }
     },
     {
       "word": "注文",
@@ -8879,7 +9646,10 @@
       "meaningEn": [
         "order",
         "to order"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ちゅうもん"
+      }
     },
     {
       "word": "月",
@@ -8919,7 +9689,10 @@
       "meaningEn": [
         "to convey",
         "to tell"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "つたえる"
+      }
     },
     {
       "word": "続ける",
@@ -8937,7 +9710,10 @@
       ],
       "meaningEn": [
         "to continue"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "つづける"
+      }
     },
     {
       "word": "丁寧",
@@ -8958,7 +9734,10 @@
       "meaningEn": [
         "polite",
         "careful"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ていねい"
+      }
     },
     {
       "word": "適当",
@@ -9009,7 +9788,10 @@
       ],
       "meaningEn": [
         "tempura"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "てんぷら"
+      }
     },
     {
       "word": "道具",
@@ -9044,7 +9826,10 @@
       "meaningEn": [
         "arrival",
         "to arrive"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "とうちゃく"
+      }
     },
     {
       "word": "とうとう",
@@ -9078,7 +9863,10 @@
       ],
       "meaningEn": [
         "tofu"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "とうふ"
+      }
     },
     {
       "word": "動物",
@@ -9093,7 +9881,10 @@
       ],
       "meaningEn": [
         "animal"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "どうぶつ"
+      }
     },
     {
       "word": "特に",
@@ -9113,7 +9904,10 @@
       "meaningEn": [
         "especially",
         "particularly"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "とくに"
+      }
     },
     {
       "word": "特別",
@@ -9129,7 +9923,10 @@
       ],
       "meaningEn": [
         "special"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "とくべつ"
+      }
     },
     {
       "word": "ところで",
@@ -9165,7 +9962,10 @@
       "meaningEn": [
         "to deliver",
         "to report"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "とどける"
+      }
     },
     {
       "word": "なかなか",
@@ -9200,7 +10000,10 @@
       "meaningEn": [
         "to cry",
         "to weep"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "なく"
+      }
     },
     {
       "word": "なるほど",
@@ -9236,7 +10039,10 @@
       "meaningEn": [
         "luggage",
         "baggage"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "にもつ"
+      }
     },
     {
       "word": "庭",
@@ -9293,7 +10099,10 @@
       "meaningEn": [
         "enthusiastic",
         "eager"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ねっしん"
+      }
     },
     {
       "word": "運ぶ",
@@ -9313,7 +10122,10 @@
       "meaningEn": [
         "to carry",
         "to transport"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "はこぶ"
+      }
     },
     {
       "word": "橋",
@@ -9347,7 +10159,10 @@
       "meaningEn": [
         "to begin",
         "to start"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "はじめる"
+      }
     },
     {
       "word": "恥ずかしい",
@@ -9368,7 +10183,10 @@
       "meaningEn": [
         "embarrassed",
         "shy"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "はずかしい"
+      }
     },
     {
       "word": "パスポート",
@@ -9466,7 +10284,10 @@
       ],
       "meaningEn": [
         "to pay"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "はらう"
+      }
     },
     {
       "word": "火",
@@ -9521,7 +10342,10 @@
       "meaningEn": [
         "to shine",
         "to glitter"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ひかる"
+      }
     },
     {
       "word": "必要",
@@ -9538,7 +10362,10 @@
       "meaningEn": [
         "necessary",
         "essential"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ひつよう"
+      }
     },
     {
       "word": "病気",
@@ -9572,7 +10399,10 @@
       ],
       "meaningEn": [
         "to pick up"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ひろう"
+      }
     },
     {
       "word": "深い",
@@ -9605,7 +10435,10 @@
       ],
       "meaningEn": [
         "to blow"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ふく"
+      }
     },
     {
       "word": "富士山",
@@ -9620,7 +10453,10 @@
       ],
       "meaningEn": [
         "Mount Fuji"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ふじさん"
+      }
     },
     {
       "word": "太い",
@@ -9676,7 +10512,10 @@
       ],
       "meaningEn": [
         "inconvenient"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ふべん"
+      }
     },
     {
       "word": "文化",
@@ -9691,7 +10530,10 @@
       ],
       "meaningEn": [
         "culture"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ぶんか"
+      }
     },
     {
       "word": "変",
@@ -9725,7 +10567,10 @@
       "meaningEn": [
         "reply",
         "to reply"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "へんじ"
+      }
     },
     {
       "word": "僕",
@@ -9817,7 +10662,10 @@
       "meaningEn": [
         "to lose",
         "to be defeated"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "まける"
+      }
     },
     {
       "word": "真面目",
@@ -9838,7 +10686,10 @@
       "meaningEn": [
         "serious",
         "earnest"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "まじめ"
+      }
     },
     {
       "word": "まず",
@@ -9871,7 +10722,10 @@
       ],
       "meaningEn": [
         "matcha (powdered green tea)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "まっちゃ"
+      }
     },
     {
       "word": "間に合う",
@@ -9890,7 +10744,10 @@
       ],
       "meaningEn": [
         "to be in time"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "まにあう"
+      }
     },
     {
       "word": "丸い",
@@ -9963,7 +10820,10 @@
       ],
       "meaningEn": [
         "miso (fermented soybean paste)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "みそ"
+      }
     },
     {
       "word": "見つかる",
@@ -9982,7 +10842,10 @@
       ],
       "meaningEn": [
         "to be found"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "みつかる"
+      }
     },
     {
       "word": "見つける",
@@ -10001,7 +10864,10 @@
       ],
       "meaningEn": [
         "to find"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "みつける"
+      }
     },
     {
       "word": "向かう",
@@ -10021,7 +10887,10 @@
       "meaningEn": [
         "to head toward",
         "to face"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "むかう"
+      }
     },
     {
       "word": "迎える",
@@ -10041,7 +10910,10 @@
       "meaningEn": [
         "to welcome",
         "to meet"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "むかえる"
+      }
     },
     {
       "word": "無理",
@@ -10062,7 +10934,10 @@
       "meaningEn": [
         "impossible",
         "unreasonable"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "むり"
+      }
     },
     {
       "word": "珍しい",
@@ -10083,7 +10958,10 @@
       "meaningEn": [
         "rare",
         "unusual"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "めずらしい"
+      }
     },
     {
       "word": "もし",
@@ -10117,7 +10995,10 @@
       "meaningEn": [
         "to return",
         "to go back"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "もどる"
+      }
     },
     {
       "word": "森",
@@ -10176,7 +11057,10 @@
         "to grill",
         "to bake",
         "to burn"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "やく"
+      }
     },
     {
       "word": "約束",
@@ -10195,7 +11079,10 @@
         "promise",
         "appointment",
         "to promise"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "やくそく"
+      }
     },
     {
       "word": "優しい",
@@ -10216,7 +11103,10 @@
       "meaningEn": [
         "kind",
         "gentle"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "やさしい"
+      }
     },
     {
       "word": "やっと",
@@ -10273,7 +11163,10 @@
       "meaningEn": [
         "to quit",
         "to resign"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "やめる"
+      }
     },
     {
       "word": "柔らかい",
@@ -10294,7 +11187,10 @@
       "meaningEn": [
         "soft",
         "tender"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "やわらかい"
+      }
     },
     {
       "word": "浴衣",
@@ -10312,7 +11208,10 @@
       ],
       "meaningEn": [
         "yukata (casual summer kimono)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ゆかた"
+      }
     },
     {
       "word": "夢",
@@ -10350,7 +11249,10 @@
       "meaningEn": [
         "reservation",
         "to reserve"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "よやく"
+      }
     },
     {
       "word": "喜ぶ",
@@ -10370,7 +11272,10 @@
       "meaningEn": [
         "to be glad",
         "to rejoice"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "よろこぶ"
+      }
     },
     {
       "word": "ラーメン",
@@ -10423,7 +11328,10 @@
       "meaningEn": [
         "splendid",
         "fine"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "りっぱ"
+      }
     },
     {
       "word": "留学",
@@ -10440,7 +11348,10 @@
       "meaningEn": [
         "study abroad",
         "to study abroad"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "りゅうがく"
+      }
     },
     {
       "word": "利用",
@@ -10473,7 +11384,10 @@
       ],
       "meaningEn": [
         "traditional Japanese inn"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "りょかん"
+      }
     },
     {
       "word": "歴史",
@@ -10491,7 +11405,10 @@
       ],
       "meaningEn": [
         "history"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "れきし"
+      }
     },
     {
       "word": "レジ",
@@ -10523,7 +11440,10 @@
       "meaningEn": [
         "contact",
         "to contact"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "れんらく"
+      }
     },
     {
       "word": "若い",
@@ -10561,7 +11481,10 @@
       "meaningEn": [
         "to laugh",
         "to smile"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "わらう"
+      }
     },
     {
       "word": "明らか",
@@ -10582,7 +11505,10 @@
       "meaningEn": [
         "clear",
         "obvious"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "あきらか"
+      }
     },
     {
       "word": "諦める",
@@ -10601,7 +11527,10 @@
       ],
       "meaningEn": [
         "to give up"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "あきらめる"
+      }
     },
     {
       "word": "与える",
@@ -10622,7 +11551,10 @@
       "meaningEn": [
         "to give",
         "to bestow"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "あたえる"
+      }
     },
     {
       "word": "怪しい",
@@ -10643,7 +11575,10 @@
       "meaningEn": [
         "suspicious",
         "dubious"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "あやしい"
+      }
     },
     {
       "word": "現れる",
@@ -10662,7 +11597,10 @@
       ],
       "meaningEn": [
         "to appear"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "あらわれる"
+      }
     },
     {
       "word": "あるいは",
@@ -10699,7 +11637,10 @@
       "meaningEn": [
         "to combine",
         "to match"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "あわせる"
+      }
     },
     {
       "word": "意外",
@@ -10749,7 +11690,10 @@
       ],
       "meaningEn": [
         "before one knows it"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "いつのまにか"
+      }
     },
     {
       "word": "薄い",
@@ -10791,7 +11735,10 @@
       "meaningEn": [
         "to doubt",
         "to suspect"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "うたがう"
+      }
     },
     {
       "word": "美しい",
@@ -10831,7 +11778,10 @@
       "meaningEn": [
         "to snatch away",
         "to rob"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "うばう"
+      }
     },
     {
       "word": "羨ましい",
@@ -10851,7 +11801,10 @@
       "meaningEn": [
         "envious",
         "jealous"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "うらやましい"
+      }
     },
     {
       "word": "上着",
@@ -10885,7 +11838,10 @@
       "meaningEn": [
         "fate",
         "destiny"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "うんめい"
+      }
     },
     {
       "word": "笑顔",
@@ -10905,7 +11861,10 @@
       "meaningEn": [
         "smiling face",
         "smile"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "えがお"
+      }
     },
     {
       "word": "王冠",
@@ -10920,7 +11879,10 @@
       ],
       "meaningEn": [
         "crown"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おうかん"
+      }
     },
     {
       "word": "王国",
@@ -10951,7 +11913,10 @@
       ],
       "meaningEn": [
         "heavy rain"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おおあめ"
+      }
     },
     {
       "word": "恐ろしい",
@@ -10971,7 +11936,10 @@
       "meaningEn": [
         "terrible",
         "dreadful"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おそろしい"
+      }
     },
     {
       "word": "お互いに",
@@ -10988,7 +11956,10 @@
       "meaningEn": [
         "mutually",
         "with each other"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おたがいに"
+      }
     },
     {
       "word": "穏やか",
@@ -11010,7 +11981,10 @@
         "calm",
         "gentle",
         "peaceful"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おだやか"
+      }
     },
     {
       "word": "大人しい",
@@ -11032,7 +12006,10 @@
         "gentle",
         "quiet",
         "docile"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おとなしい"
+      }
     },
     {
       "word": "お守り",
@@ -11052,7 +12029,10 @@
       "meaningEn": [
         "amulet",
         "lucky charm"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "おまもり"
+      }
     },
     {
       "word": "おみくじ",
@@ -11088,7 +12068,10 @@
       "meaningEn": [
         "unintentionally",
         "involuntarily"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "おもわず"
+      }
     },
     {
       "word": "解決",
@@ -11105,7 +12088,10 @@
       "meaningEn": [
         "solution",
         "to solve"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かいけつ"
+      }
     },
     {
       "word": "快適",
@@ -11122,7 +12108,10 @@
       "meaningEn": [
         "comfortable",
         "pleasant"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "かいてき"
+      }
     },
     {
       "word": "輝く",
@@ -11143,7 +12132,10 @@
       "meaningEn": [
         "to shine",
         "to sparkle"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かがやく"
+      }
     },
     {
       "word": "隠す",
@@ -11163,7 +12155,10 @@
       "meaningEn": [
         "to hide",
         "to conceal"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かくす"
+      }
     },
     {
       "word": "確認",
@@ -11181,7 +12176,10 @@
       "meaningEn": [
         "confirmation",
         "to confirm"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かくにん"
+      }
     },
     {
       "word": "隠れる",
@@ -11199,7 +12197,10 @@
       ],
       "meaningEn": [
         "to hide oneself"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かくれる"
+      }
     },
     {
       "word": "賢い",
@@ -11220,7 +12221,10 @@
       "meaningEn": [
         "wise",
         "clever"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かしこい"
+      }
     },
     {
       "word": "硬い",
@@ -11265,7 +12269,10 @@
         "to talk",
         "to tell",
         "to narrate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かたる"
+      }
     },
     {
       "word": "かなり",
@@ -11297,7 +12304,10 @@
       ],
       "meaningEn": [
         "environment"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かんきょう"
+      }
     },
     {
       "word": "観察",
@@ -11314,7 +12324,10 @@
       "meaningEn": [
         "observation",
         "to observe"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "かんさつ"
+      }
     },
     {
       "word": "感謝",
@@ -11331,7 +12344,10 @@
       "meaningEn": [
         "gratitude",
         "to thank"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かんしゃ"
+      }
     },
     {
       "word": "感じる",
@@ -11351,7 +12367,10 @@
       "meaningEn": [
         "to feel",
         "to sense"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かんじる"
+      }
     },
     {
       "word": "感動",
@@ -11368,7 +12387,10 @@
       "meaningEn": [
         "deep emotion",
         "to be moved"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "かんどう"
+      }
     },
     {
       "word": "完璧",
@@ -11384,7 +12406,10 @@
       ],
       "meaningEn": [
         "perfect"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "かんぺき"
+      }
     },
     {
       "word": "消える",
@@ -11404,7 +12429,10 @@
       "meaningEn": [
         "to disappear",
         "to go out"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きえる"
+      }
     },
     {
       "word": "記憶",
@@ -11422,7 +12450,10 @@
       "meaningEn": [
         "memory",
         "to memorize"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "きおく"
+      }
     },
     {
       "word": "騎士",
@@ -11437,7 +12468,10 @@
       ],
       "meaningEn": [
         "knight"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "きし"
+      }
     },
     {
       "word": "技術",
@@ -11454,7 +12488,10 @@
       "meaningEn": [
         "technology",
         "skill"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ぎじゅつ"
+      }
     },
     {
       "word": "貴重",
@@ -11471,7 +12508,10 @@
       "meaningEn": [
         "precious",
         "valuable"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "きちょう"
+      }
     },
     {
       "word": "気づく",
@@ -11491,7 +12531,10 @@
       "meaningEn": [
         "to notice",
         "to realize"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "きづく"
+      }
     },
     {
       "word": "狐",
@@ -11509,7 +12552,10 @@
       ],
       "meaningEn": [
         "fox"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "きつね"
+      }
     },
     {
       "word": "希望",
@@ -11526,7 +12572,10 @@
       "meaningEn": [
         "hope",
         "wish"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "きぼう"
+      }
     },
     {
       "word": "京都",
@@ -11559,7 +12608,10 @@
       "meaningEn": [
         "fear",
         "terror"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "きょうふ"
+      }
     },
     {
       "word": "協力",
@@ -11576,7 +12628,10 @@
       "meaningEn": [
         "cooperation",
         "to cooperate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "きょうりょく"
+      }
     },
     {
       "word": "巨大",
@@ -11594,7 +12649,10 @@
       "meaningEn": [
         "huge",
         "gigantic"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "きょだい"
+      }
     },
     {
       "word": "金色",
@@ -11661,7 +12719,10 @@
       "meaningEn": [
         "detailed",
         "knowledgeable"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "くわしい"
+      }
     },
     {
       "word": "結果",
@@ -11678,7 +12739,10 @@
       "meaningEn": [
         "result",
         "outcome"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "けっか"
+      }
     },
     {
       "word": "剣",
@@ -11714,7 +12778,10 @@
       "meaningEn": [
         "cause",
         "origin"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "げんいん"
+      }
     },
     {
       "word": "濃い",
@@ -11755,7 +12822,10 @@
         "action",
         "behavior",
         "to act"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "こうどう"
+      }
     },
     {
       "word": "紅葉",
@@ -11775,7 +12845,10 @@
       "meaningEn": [
         "autumn leaves",
         "autumn colors"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こうよう"
+      }
     },
     {
       "word": "越える",
@@ -11797,7 +12870,10 @@
       "meaningEn": [
         "to cross over",
         "to exceed"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "こえる"
+      }
     },
     {
       "word": "こそ",
@@ -11829,7 +12905,10 @@
       "meaningEn": [
         "hut",
         "cabin"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "こや"
+      }
     },
     {
       "word": "最後",
@@ -11846,7 +12925,10 @@
       "meaningEn": [
         "last",
         "end"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "さいご"
+      }
     },
     {
       "word": "最初",
@@ -11863,7 +12945,10 @@
       "meaningEn": [
         "beginning",
         "first"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "さいしょ"
+      }
     },
     {
       "word": "叫ぶ",
@@ -11883,7 +12968,10 @@
       "meaningEn": [
         "to shout",
         "to scream"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "さけぶ"
+      }
     },
     {
       "word": "支える",
@@ -11902,7 +12990,10 @@
       ],
       "meaningEn": [
         "to support"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ささえる"
+      }
     },
     {
       "word": "参加",
@@ -11934,7 +13025,10 @@
       ],
       "meaningEn": [
         "nature"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しぜん"
+      }
     },
     {
       "word": "親しい",
@@ -11955,7 +13049,10 @@
       "meaningEn": [
         "close",
         "intimate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "したしい"
+      }
     },
     {
       "word": "じっと",
@@ -11989,7 +13086,10 @@
       "meaningEn": [
         "actually",
         "to tell the truth"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "じつは"
+      }
     },
     {
       "word": "失敗",
@@ -12008,7 +13108,10 @@
         "failure",
         "mistake",
         "to fail"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しっぱい"
+      }
     },
     {
       "word": "示す",
@@ -12029,7 +13132,10 @@
       "meaningEn": [
         "to show",
         "to indicate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しめす"
+      }
     },
     {
       "word": "地面",
@@ -12065,7 +13171,10 @@
       "meaningEn": [
         "honest",
         "frank"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しょうじき"
+      }
     },
     {
       "word": "情報",
@@ -12081,7 +13190,10 @@
       ],
       "meaningEn": [
         "information"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "じょうほう"
+      }
     },
     {
       "word": "深刻",
@@ -12098,7 +13210,10 @@
       "meaningEn": [
         "serious",
         "grave"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "しんこく"
+      }
     },
     {
       "word": "信じる",
@@ -12118,7 +13233,10 @@
       "meaningEn": [
         "to believe",
         "to trust"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "しんじる"
+      }
     },
     {
       "word": "新鮮",
@@ -12134,7 +13252,10 @@
       ],
       "meaningEn": [
         "fresh"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しんせん"
+      }
     },
     {
       "word": "神保町",
@@ -12149,7 +13270,10 @@
       ],
       "meaningEn": [
         "Jinbocho (Tokyo book district)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "じんぼうちょう"
+      }
     },
     {
       "word": "親友",
@@ -12166,7 +13290,10 @@
       "meaningEn": [
         "close friend",
         "best friend"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しんゆう"
+      }
     },
     {
       "word": "信頼",
@@ -12183,7 +13310,10 @@
       "meaningEn": [
         "trust",
         "to trust"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "しんらい"
+      }
     },
     {
       "word": "過ぎる",
@@ -12204,7 +13334,10 @@
       "meaningEn": [
         "to pass",
         "to exceed"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "すぎる"
+      }
     },
     {
       "word": "救う",
@@ -12224,7 +13357,10 @@
       "meaningEn": [
         "to rescue",
         "to save"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "すくう"
+      }
     },
     {
       "word": "進む",
@@ -12244,7 +13380,10 @@
       "meaningEn": [
         "to advance",
         "to proceed"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "すすむ"
+      }
     },
     {
       "word": "進める",
@@ -12264,7 +13403,10 @@
       "meaningEn": [
         "to advance",
         "to promote"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "すすめる"
+      }
     },
     {
       "word": "すでに",
@@ -12303,7 +13445,10 @@
         "obedient",
         "honest",
         "meek"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "すなお"
+      }
     },
     {
       "word": "すべて",
@@ -12343,7 +13488,10 @@
       "meaningEn": [
         "sharp",
         "keen"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "するどい"
+      }
     },
     {
       "word": "正確",
@@ -12360,7 +13508,10 @@
       "meaningEn": [
         "accurate",
         "exact"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "せいかく"
+      }
     },
     {
       "word": "成功",
@@ -12378,7 +13529,10 @@
       "meaningEn": [
         "success",
         "to succeed"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "せいこう"
+      }
     },
     {
       "word": "せっかく",
@@ -12414,7 +13568,10 @@
         "selection",
         "choice",
         "to choose"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "せんたく"
+      }
     },
     {
       "word": "全力",
@@ -12447,7 +13604,10 @@
       "meaningEn": [
         "imagination",
         "to imagine"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "そうぞう"
+      }
     },
     {
       "word": "そっと",
@@ -12480,7 +13640,10 @@
       ],
       "meaningEn": [
         "sun"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "たいよう"
+      }
     },
     {
       "word": "平ら",
@@ -12523,7 +13686,10 @@
       "meaningEn": [
         "certain",
         "sure"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たしか"
+      }
     },
     {
       "word": "確かめる",
@@ -12543,7 +13709,10 @@
       "meaningEn": [
         "to make sure",
         "to verify"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "たしかめる"
+      }
     },
     {
       "word": "たちまち",
@@ -12579,7 +13748,10 @@
       "meaningEn": [
         "raccoon dog",
         "tanuki"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "たぬき"
+      }
     },
     {
       "word": "頼む",
@@ -12600,7 +13772,10 @@
       "meaningEn": [
         "to ask",
         "to request"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たのむ"
+      }
     },
     {
       "word": "旅人",
@@ -12615,7 +13790,10 @@
       ],
       "meaningEn": [
         "traveler"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たびびと"
+      }
     },
     {
       "word": "試す",
@@ -12636,7 +13814,10 @@
       "meaningEn": [
         "to try",
         "to test"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ためす"
+      }
     },
     {
       "word": "誓う",
@@ -12656,7 +13837,10 @@
       "meaningEn": [
         "to swear",
         "to vow"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ちかう"
+      }
     },
     {
       "word": "力強い",
@@ -12674,7 +13858,10 @@
       "meaningEn": [
         "powerful",
         "reassuring"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ちからづよい"
+      }
     },
     {
       "word": "地図",
@@ -12690,7 +13877,10 @@
       ],
       "meaningEn": [
         "map"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ちず"
+      }
     },
     {
       "word": "調査",
@@ -12709,7 +13899,10 @@
         "investigation",
         "survey",
         "to investigate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ちょうさ"
+      }
     },
     {
       "word": "挑戦",
@@ -12726,7 +13919,10 @@
       "meaningEn": [
         "challenge",
         "to challenge"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "ちょうせん"
+      }
     },
     {
       "word": "ついに",
@@ -12762,7 +13958,10 @@
       ],
       "meaningEn": [
         "one after another"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "つぎつぎと"
+      }
     },
     {
       "word": "続く",
@@ -12782,7 +13981,10 @@
       "meaningEn": [
         "to continue",
         "to follow"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "つづく"
+      }
     },
     {
       "word": "つまり",
@@ -12821,7 +14023,10 @@
         "painful",
         "heartbreaking",
         "tough"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "つらい"
+      }
     },
     {
       "word": "東京",
@@ -12906,7 +14111,10 @@
       "meaningEn": [
         "to close",
         "to shut"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "とじる"
+      }
     },
     {
       "word": "途中",
@@ -12924,7 +14132,10 @@
       "meaningEn": [
         "on the way",
         "halfway"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "とちゅう"
+      }
     },
     {
       "word": "突然",
@@ -12941,7 +14152,10 @@
       "meaningEn": [
         "suddenly",
         "abruptly"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "とつぜん"
+      }
     },
     {
       "word": "届く",
@@ -12961,7 +14175,10 @@
       "meaningEn": [
         "to reach",
         "to arrive"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "とどく"
+      }
     },
     {
       "word": "とにかく",
@@ -12995,7 +14212,10 @@
       ],
       "meaningEn": [
         "torii (Shinto shrine gate)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "とりい"
+      }
     },
     {
       "word": "努力",
@@ -13012,7 +14232,10 @@
       "meaningEn": [
         "effort",
         "to make an effort"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "どりょく"
+      }
     },
     {
       "word": "懐かしい",
@@ -13032,7 +14255,10 @@
       "meaningEn": [
         "nostalgic",
         "dear"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "なつかしい"
+      }
     },
     {
       "word": "悩む",
@@ -13053,7 +14279,10 @@
       "meaningEn": [
         "to be worried",
         "to suffer"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "なやむ"
+      }
     },
     {
       "word": "並ぶ",
@@ -13073,7 +14302,10 @@
       "meaningEn": [
         "to line up",
         "to stand in a row"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ならぶ"
+      }
     },
     {
       "word": "苦い",
@@ -13111,7 +14343,10 @@
       "meaningEn": [
         "to grasp",
         "to grip"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "にぎる"
+      }
     },
     {
       "word": "人間",
@@ -13128,7 +14363,10 @@
       "meaningEn": [
         "human being",
         "person"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "にんげん"
+      }
     },
     {
       "word": "願う",
@@ -13149,7 +14387,10 @@
       "meaningEn": [
         "to wish",
         "to desire"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ねがう"
+      }
     },
     {
       "word": "ばかり",
@@ -13185,7 +14426,10 @@
         "intense",
         "violent",
         "fierce"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "はげしい"
+      }
     },
     {
       "word": "場所",
@@ -13203,7 +14447,10 @@
       "meaningEn": [
         "place",
         "location"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ばしょ"
+      }
     },
     {
       "word": "発見",
@@ -13220,7 +14467,10 @@
       "meaningEn": [
         "discovery",
         "to discover"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "はっけん"
+      }
     },
     {
       "word": "離れる",
@@ -13241,7 +14491,10 @@
       "meaningEn": [
         "to separate",
         "to leave"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "はなれる"
+      }
     },
     {
       "word": "判断",
@@ -13259,7 +14512,10 @@
       "meaningEn": [
         "judgment",
         "to judge"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "はんだん"
+      }
     },
     {
       "word": "犯人",
@@ -13312,7 +14568,10 @@
       ],
       "meaningEn": [
         "people"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ひとびと"
+      }
     },
     {
       "word": "秘密",
@@ -13330,7 +14589,10 @@
       ],
       "meaningEn": [
         "secret"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ひみつ"
+      }
     },
     {
       "word": "表現",
@@ -13347,7 +14609,10 @@
       "meaningEn": [
         "expression",
         "to express"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ひょうげん"
+      }
     },
     {
       "word": "広げる",
@@ -13368,7 +14633,10 @@
       "meaningEn": [
         "to spread",
         "to widen"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ひろげる"
+      }
     },
     {
       "word": "広場",
@@ -13385,7 +14653,10 @@
       "meaningEn": [
         "plaza",
         "open square"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ひろば"
+      }
     },
     {
       "word": "風景",
@@ -13402,7 +14673,10 @@
       "meaningEn": [
         "scenery",
         "landscape"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ふうけい"
+      }
     },
     {
       "word": "封筒",
@@ -13420,7 +14694,10 @@
       ],
       "meaningEn": [
         "envelope"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ふうとう"
+      }
     },
     {
       "word": "深める",
@@ -13438,7 +14715,10 @@
       ],
       "meaningEn": [
         "to deepen"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ふかめる"
+      }
     },
     {
       "word": "複雑",
@@ -13455,7 +14735,10 @@
       "meaningEn": [
         "complex",
         "complicated"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "ふくざつ"
+      }
     },
     {
       "word": "含める",
@@ -13474,7 +14757,10 @@
       ],
       "meaningEn": [
         "to include"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ふくめる"
+      }
     },
     {
       "word": "不思議",
@@ -13492,7 +14778,10 @@
       "meaningEn": [
         "mysterious",
         "wonderful"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ふしぎ"
+      }
     },
     {
       "word": "古本",
@@ -13509,7 +14798,10 @@
       "meaningEn": [
         "secondhand book",
         "used book"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ふるほん"
+      }
     },
     {
       "word": "平和",
@@ -13544,7 +14836,10 @@
       "meaningEn": [
         "adventure",
         "to venture"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ぼうけん"
+      }
     },
     {
       "word": "方法",
@@ -13562,7 +14857,10 @@
       "meaningEn": [
         "method",
         "way"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ほうほう"
+      }
     },
     {
       "word": "ほど",
@@ -13596,7 +14894,10 @@
       "meaningEn": [
         "poor",
         "needy"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "まずしい"
+      }
     },
     {
       "word": "または",
@@ -13656,7 +14957,10 @@
       "meaningEn": [
         "dazzling",
         "bright"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "まぶしい"
+      }
     },
     {
       "word": "魔法",
@@ -13672,7 +14976,10 @@
       ],
       "meaningEn": [
         "magic"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "まほう"
+      }
     },
     {
       "word": "守る",
@@ -13692,7 +14999,10 @@
       "meaningEn": [
         "to protect",
         "to obey"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "まもる"
+      }
     },
     {
       "word": "迷う",
@@ -13712,7 +15022,10 @@
       "meaningEn": [
         "to get lost",
         "to hesitate"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "まよう"
+      }
     },
     {
       "word": "見事",
@@ -13754,7 +15067,10 @@
       "meaningEn": [
         "to recognize",
         "to admit"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "みとめる"
+      }
     },
     {
       "word": "向く",
@@ -13774,7 +15090,10 @@
       "meaningEn": [
         "to turn toward",
         "to be suited to"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "むく"
+      }
     },
     {
       "word": "結ぶ",
@@ -13795,7 +15114,10 @@
       "meaningEn": [
         "to tie",
         "to bind"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "むすぶ"
+      }
     },
     {
       "word": "目的",
@@ -13812,7 +15134,10 @@
       "meaningEn": [
         "purpose",
         "goal"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "もくてき"
+      }
     },
     {
       "word": "求める",
@@ -13833,7 +15158,10 @@
       "meaningEn": [
         "to seek",
         "to request"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "もとめる"
+      }
     },
     {
       "word": "紋章",
@@ -13852,7 +15180,10 @@
         "crest",
         "emblem",
         "coat of arms"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "もんしょう"
+      }
     },
     {
       "word": "問題",
@@ -13869,7 +15200,10 @@
       "meaningEn": [
         "problem",
         "question"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "もんだい"
+      }
     },
     {
       "word": "山道",
@@ -13884,7 +15218,10 @@
       ],
       "meaningEn": [
         "mountain path"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "山みち"
+      }
     },
     {
       "word": "勇気",
@@ -13900,7 +15237,10 @@
       "meaningEn": [
         "courage",
         "bravery"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ゆうき"
+      }
     },
     {
       "word": "夕日",
@@ -13917,7 +15257,10 @@
       "meaningEn": [
         "evening sun",
         "sunset"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "ゆうひ"
+      }
     },
     {
       "word": "豊か",
@@ -13939,7 +15282,10 @@
         "abundant",
         "rich",
         "prosperous"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ゆたか"
+      }
     },
     {
       "word": "許す",
@@ -13960,7 +15306,10 @@
       "meaningEn": [
         "to forgive",
         "to allow"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ゆるす"
+      }
     },
     {
       "word": "夜明け",
@@ -13977,7 +15326,10 @@
       "meaningEn": [
         "dawn",
         "daybreak"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "よあけ"
+      }
     },
     {
       "word": "妖怪",
@@ -13997,7 +15349,10 @@
       "meaningEn": [
         "yokai",
         "Japanese folklore spirit"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "ようかい"
+      }
     },
     {
       "word": "容疑者",
@@ -14012,7 +15367,10 @@
       ],
       "meaningEn": [
         "suspect"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "ようぎしゃ"
+      }
     },
     {
       "word": "洋服",
@@ -14044,7 +15402,10 @@
       ],
       "meaningEn": [
         "middle of the night"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "よなか"
+      }
     },
     {
       "word": "理解",
@@ -14061,7 +15422,10 @@
       "meaningEn": [
         "understanding",
         "to understand"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "りかい"
+      }
     },
     {
       "word": "理由",
@@ -14078,7 +15442,10 @@
       "meaningEn": [
         "reason",
         "cause"
-      ]
+      ],
+      "displayByJlpt": {
+        "N3": "りゆう"
+      }
     },
     {
       "word": "若者",
@@ -14095,7 +15462,10 @@
       "meaningEn": [
         "young person",
         "youth"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "わかもの"
+      }
     },
     {
       "word": "わざと",
@@ -14146,7 +15516,10 @@
       ],
       "meaningEn": [
         "okonomiyaki (savory Japanese pancake)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "お好みやき"
+      }
     },
     {
       "word": "たこ焼き",
@@ -14161,7 +15534,10 @@
       ],
       "meaningEn": [
         "takoyaki (octopus balls)"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たこやき"
+      }
     }
   ]
 }

@@ -39,9 +39,58 @@ function validateLineTranslations(text, translationsFr, translationsEn, context)
   }
 }
 
+const DISPLAY_JLPT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
+const DISPLAY_JLPT_SET = new Set(DISPLAY_JLPT_LEVELS);
+
+function normalizeDisplayByJlpt(raw, word, sourceLabel) {
+  if (raw === undefined) return undefined;
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+    throw new Error(`Invalid "displayByJlpt" for "${word}" in ${sourceLabel}: expected object`);
+  }
+  const out = {};
+  for (const [level, value] of Object.entries(raw)) {
+    if (!DISPLAY_JLPT_SET.has(level)) {
+      throw new Error(`Invalid "displayByJlpt" key "${level}" for "${word}" in ${sourceLabel} (expected N5..N1)`);
+    }
+    if (typeof value !== 'string' || !value.trim()) {
+      throw new Error(`Invalid "displayByJlpt.${level}" for "${word}" in ${sourceLabel}: expected non-empty string`);
+    }
+    const trimmed = value.trim();
+    if (/\{[^|{}]*\|[^|{}]*\}|[{}|]/.test(trimmed)) {
+      throw new Error(`Invalid "displayByJlpt.${level}" for "${word}" in ${sourceLabel}: furigana braces are not allowed`);
+    }
+    out[level] = trimmed;
+  }
+  const ordered = {};
+  for (const level of DISPLAY_JLPT_LEVELS) {
+    if (Object.prototype.hasOwnProperty.call(out, level)) {
+      ordered[level] = out[level];
+    }
+  }
+  return Object.keys(ordered).length > 0 ? ordered : undefined;
+}
+
+function validateLocalVocabulary(vocab, context) {
+  if (!Array.isArray(vocab)) return;
+  for (const entry of vocab) {
+    const word = typeof entry?.word === 'string' ? entry.word.trim() : '<unknown>';
+    if (entry?.displayByJlpt !== undefined) {
+      normalizeDisplayByJlpt(entry.displayByJlpt, word, context);
+    }
+  }
+}
+
+function validateContentLevel(level, context) {
+  if (!DISPLAY_JLPT_SET.has(level)) {
+    throw new Error(`Invalid or missing content "level" "${level}" in ${context} (expected N5..N1)`);
+  }
+}
+
 const texts = readJsonFiles('texts').map(({ data, mtimeMs }) => {
+  validateContentLevel(data.level, `texts/${data.id}`);
   assertImageExists(data.imageUrl, `texts/${data.id}`);
   validateLineTranslations(data.text, data.translationsFr, data.translationsEn, `texts/${data.id}`);
+  validateLocalVocabulary(data.vocabulary, `texts/${data.id}`);
   return {
     id: data.id,
     titleJa: data.titleJa,
@@ -65,7 +114,9 @@ const texts = readJsonFiles('texts').map(({ data, mtimeMs }) => {
 });
 
 const books = readJsonFiles('books').map(({ data, mtimeMs }) => {
+  validateContentLevel(data.level, `books/${data.id}`);
   assertImageExists(data.coverImage, `books/${data.id}`);
+  validateLocalVocabulary(data.vocabulary, `books/${data.id}`);
   for (const ch of data.chapters || []) {
     assertImageExists(ch.imageUrl, `books/${data.id}/${ch.id}`);
     validateLineTranslations(ch.text, ch.translationsFr, ch.translationsEn, `books/${data.id}/${ch.id}`);
@@ -102,7 +153,9 @@ const books = readJsonFiles('books').map(({ data, mtimeMs }) => {
 });
 
 const gamebooks = readJsonFiles('gamebooks').map(({ data, mtimeMs }) => {
+  validateContentLevel(data.level, `gamebooks/${data.id}`);
   assertImageExists(data.coverImage, `gamebooks/${data.id}`);
+  validateLocalVocabulary(data.vocabulary, `gamebooks/${data.id}`);
   const chapters = data.chapters || {};
   if (!chapters[data.startChapterId]) {
     throw new Error(`Missing startChapterId "${data.startChapterId}" in gamebooks/${data.id}`);
@@ -139,7 +192,9 @@ const gamebooks = readJsonFiles('gamebooks').map(({ data, mtimeMs }) => {
 });
 
 const rpgGamebooks = readJsonFiles('rpg-gamebooks').map(({ data, mtimeMs }) => {
+  validateContentLevel(data.level, `rpg-gamebooks/${data.id}`);
   assertImageExists(data.coverImage, `rpg-gamebooks/${data.id}`);
+  validateLocalVocabulary(data.vocabulary, `rpg-gamebooks/${data.id}`);
   const chapters = data.chapters || {};
   if (!chapters[data.startChapterId]) {
     throw new Error(`Missing startChapterId "${data.startChapterId}" in rpg-gamebooks/${data.id}`);
@@ -243,6 +298,10 @@ function normalizeVocabularyEntry(raw, sourceLabel) {
   entry.jlpt = jlpt;
   entry.meaningFr = meaningFr;
   entry.meaningEn = meaningEn;
+  const displayByJlpt = normalizeDisplayByJlpt(raw.displayByJlpt, word, sourceLabel);
+  if (displayByJlpt) {
+    entry.displayByJlpt = displayByJlpt;
+  }
   if (typeof raw.notes === 'string' && raw.notes.trim()) {
     entry.notes = raw.notes.trim();
   }
@@ -281,6 +340,13 @@ function buildVocabulary() {
             (a) => a !== existing.word
           );
           if (mergedAliases.length > 0) existing.aliases = mergedAliases;
+        }
+        if (normalized.displayByJlpt) {
+          existing.displayByJlpt = normalizeDisplayByJlpt(
+            { ...(existing.displayByJlpt || {}), ...normalized.displayByJlpt },
+            existing.word,
+            sourceLabel
+          );
         }
         console.warn(`[Vocabulary] Deduplicated "${normalized.word}" from ${sourceLabel}`);
       } else {

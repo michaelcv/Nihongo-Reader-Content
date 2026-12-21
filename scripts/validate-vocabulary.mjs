@@ -12,6 +12,8 @@ const jsonOutput = args.has('--json');
 const strictMode = args.has('--strict');
 
 const CORPUS_DIRS = ['texts', 'books', 'gamebooks', 'rpg-gamebooks'];
+const DISPLAY_JLPT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
+const DISPLAY_JLPT_SET = new Set(DISPLAY_JLPT_LEVELS);
 const ALLOWED_ALIAS_CHAR_RE = /^[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}ー々ヶ ]+$/u;
 const FURIGANA_RE = /\{[^|{}]*\|[^|{}]*\}|[{}|]/;
 const ROMAJI_RE = /[A-Za-z]/;
@@ -185,6 +187,33 @@ function run() {
             addIssue(errors, 'ALIAS_PARASITE', word, trimmed, 'Contient de la ponctuation ou des caractères parasites', source);
           }
         }
+        if (raw.displayByJlpt !== undefined) {
+          if (!raw.displayByJlpt || typeof raw.displayByJlpt !== 'object' || Array.isArray(raw.displayByJlpt)) {
+            addIssue(errors, 'INVALID_DISPLAY_BY_JLPT', word, '', '"displayByJlpt" doit être un objet { N5..N1: string }', source);
+          } else {
+            const entries = Object.entries(raw.displayByJlpt);
+            if (entries.length === 0) {
+              addIssue(warnings, 'EMPTY_DISPLAY_BY_JLPT', word, '', '"displayByJlpt" est vide (supprimer la clé optionnelle)', source);
+            }
+            for (const [lvl, val] of entries) {
+              if (!DISPLAY_JLPT_SET.has(lvl)) {
+                addIssue(errors, 'DISPLAY_INVALID_LEVEL', word, lvl, `Clé JLPT invalide dans "displayByJlpt" : "${lvl}" (attendu : N5..N1)`, source);
+              } else if (typeof val !== 'string' || !val.trim()) {
+                addIssue(errors, 'DISPLAY_EMPTY_VALUE', word, lvl, `Valeur vide ou non textuelle pour displayByJlpt.${lvl}`, source);
+              } else {
+                const t = val.trim();
+                if (val !== t) {
+                  addIssue(errors, 'DISPLAY_WHITESPACE', word, `${lvl}:${JSON.stringify(val)}`, `Espaces superflus en début/fin dans displayByJlpt.${lvl}`, source);
+                }
+                if (FURIGANA_RE.test(t)) {
+                  addIssue(errors, 'DISPLAY_FURIGANA', word, `${lvl}:${t}`, `displayByJlpt.${lvl} contient des balises furigana ou accolades/pipe`, source);
+                } else if (ROMAJI_RE.test(t)) {
+                  addIssue(errors, 'DISPLAY_ROMAJI', word, `${lvl}:${t}`, `displayByJlpt.${lvl} contient du romaji`, source);
+                }
+              }
+            }
+          }
+        }
       }
     }
   }
@@ -204,6 +233,7 @@ function run() {
 
   let totalAliases = 0;
   let entriesWithAliases = 0;
+  let entriesWithDisplayByJlpt = 0;
 
   for (const entry of words) {
     const rawWord = typeof entry?.word === 'string' ? entry.word : '';
@@ -257,6 +287,58 @@ function run() {
         }
         pushMap(byAlias, trimmed, entry);
         allIndexed.add(trimmed);
+      }
+    }
+
+    if (entry.displayByJlpt !== undefined) {
+      entriesWithDisplayByJlpt++;
+      if (!entry.displayByJlpt || typeof entry.displayByJlpt !== 'object' || Array.isArray(entry.displayByJlpt)) {
+        addIssue(errors, 'INVALID_DISPLAY_BY_JLPT', word, '', '"displayByJlpt" doit être un objet { N5..N1: string }');
+      } else {
+        const presentLevels = DISPLAY_JLPT_LEVELS.filter((lvl) =>
+          Object.prototype.hasOwnProperty.call(entry.displayByJlpt, lvl)
+        );
+        for (const lvl of Object.keys(entry.displayByJlpt)) {
+          if (!DISPLAY_JLPT_SET.has(lvl)) {
+            addIssue(errors, 'DISPLAY_INVALID_LEVEL', word, lvl, `Clé JLPT invalide dans "displayByJlpt" : "${lvl}"`);
+          }
+        }
+        for (const lvl of presentLevels) {
+          const val = entry.displayByJlpt[lvl];
+          if (typeof val !== 'string' || !val.trim()) {
+            addIssue(errors, 'DISPLAY_EMPTY_VALUE', word, lvl, `Valeur vide ou non textuelle pour displayByJlpt.${lvl}`);
+            continue;
+          }
+          const t = val.trim();
+          if (val !== t) {
+            addIssue(errors, 'DISPLAY_WHITESPACE', word, `${lvl}:${JSON.stringify(val)}`, `Espaces superflus dans displayByJlpt.${lvl}`);
+          }
+          if (FURIGANA_RE.test(t)) {
+            addIssue(errors, 'DISPLAY_FURIGANA', word, `${lvl}:${t}`, `displayByJlpt.${lvl} contient des balises furigana ou accolades/pipe`);
+          } else if (ROMAJI_RE.test(t)) {
+            addIssue(errors, 'DISPLAY_ROMAJI', word, `${lvl}:${t}`, `displayByJlpt.${lvl} contient du romaji`);
+          }
+          if (t === word) {
+            addIssue(warnings, 'DISPLAY_EQUALS_WORD', word, `${lvl}:${t}`, `displayByJlpt.${lvl} est identique à la forme canonique "word" (redondant)`);
+          }
+        }
+        // Détection d'héritage descendant redondant (ex: N5 et N4 avec exactement la même chaîne)
+        for (let i = 0; i < presentLevels.length - 1; i++) {
+          const lower = presentLevels[i];
+          const higher = presentLevels[i + 1];
+          if (
+            typeof entry.displayByJlpt[lower] === 'string' &&
+            entry.displayByJlpt[lower].trim() === entry.displayByJlpt[higher]?.trim?.()
+          ) {
+            addIssue(
+              warnings,
+              'DISPLAY_REDUNDANT_INHERIT',
+              word,
+              `${lower}=${higher}:${entry.displayByJlpt[lower]}`,
+              `Héritage descendant redondant : "${lower}" répète "${higher}" (conserver uniquement "${higher}")`
+            );
+          }
+        }
       }
     }
   }
@@ -484,6 +566,7 @@ function run() {
     totalEntries: words.length,
     entriesWithAliases,
     totalAliases,
+    entriesWithDisplayByJlpt,
     corpusFiles: docs.length,
     errorsCount: errors.length,
     warningsCount: warnings.length,
@@ -496,7 +579,7 @@ function run() {
   } else {
     console.log('=== VALIDATION DES ALIASES (vocabulary.json) ===');
     console.log(
-      `Version: v${summary.vocabularyVersion} | Entrées: ${summary.totalEntries} (${summary.entriesWithAliases} avec aliases) | ` +
+      `Version: v${summary.vocabularyVersion} | Entrées: ${summary.totalEntries} (${summary.entriesWithAliases} avec aliases, ${summary.entriesWithDisplayByJlpt} avec displayByJlpt) | ` +
       `Aliases analysés: ${summary.totalAliases} | Corpus: ${summary.corpusFiles} fichiers`
     );
     console.log(

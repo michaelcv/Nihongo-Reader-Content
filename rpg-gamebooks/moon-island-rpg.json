@@ -91,7 +91,7 @@
       "titleFr": "Chapitre 1 : La Mer sous la Lune et le Vieux Torii",
       "titleEn": "Chapter 1: The Moonlit Sea and Ancient Torii",
       "imageUrl": "images/rpg_n4_moon_castle_cover_1795334771403.jpg",
-      "text": "{夕方|ゆうがた}、あなた は {海|うみ} の {見|み}える {小|ちい}さな {山|やま} の {上|うえ} に {着|つ}きました。\n{古|ふる}い とりい の むこう に、{静|しず}か な しま と {高|たか}く {立|た}つ やしろ が {見|み}えます。\nむら の {人|ひと} たち に よると、{今夜|こんや} は しま の「{月|つき} の {光|ひかり}」が きえて、みんな こまって います。\n{右|みぎ} の {道|みち} に は、あたたかい お{茶屋|ちゃや} が あります。{旅|たび} の {前|まえ} に じゅんび が できそうです。\n{左|ひだり} の {古|ふる}い {石|いし} の {上|うえ} に は、むずかしい {字|じ} が かいて あります。",
+      "text": "{夕方|ゆうがた}、あなた は {海|うみ} の {見|み}える {小|ちい}さな {山|やま} の {上|うえ} に {着|つ}きました。\n{古|ふる}い {鳥居|とりい} の むこう に、{静|しず}か な しま と {高|たか}く {立|た}つ やしろ が {見|み}えます。\nむら の {人|ひと} たち に よると、{今夜|こんや} は しま の「{月|つき} の {光|ひかり}」が きえて、みんな こまって います。\n{右|みぎ} の {道|みち} に は、あたたかい お{茶屋|ちゃや} が あります。{旅|たび} の {前|まえ} に {準備|じゅんび} が できそうです。\n{左|ひだり} の {古|ふる}い {石|いし} の {上|うえ} に は、{難|むずか}しい {字|じ} が かいて あります。",
       "translationsFr": [
         "En fin d'après-midi, vous arrivez sur une petite hauteur surplombant la mer.",
         "Au-delà du vieux torii, on aperçoit une île paisible et un haut sanctuaire.",
@@ -204,7 +204,7 @@
       "titleJa": "三：うみべ の お茶屋 と やさしい おばあさん",
       "titleFr": "Chapitre 3 : La Maison de Thé du Rivage",
       "titleEn": "Chapter 3: The Seaside Tea Shop",
-      "text": "あたたかい お{茶屋|ちゃや} の {中|なか} で、やさしい おばあさん が お{茶|ちゃ} を いれて {待|ま}って いました。\n「おお、はる さん かい？ しま の ようかい は なかなか {強|つよ}い から ね、いい もの を {持|も}って {行|い}きなさい。」\n{店|みせ} の {台|だい} に は、きれい な {銀|ぎん} の つえ と、{元気|げんき} が {出|で}る あつい お{茶|ちゃ} が ならんで います。",
+      "text": "あたたかい お{茶屋|ちゃや} の {中|なか} で、{優|やさ}しい おばあさん が お{茶|ちゃ} を いれて {待|ま}って いました。\n「おお、はる さん かい？ しま の {妖怪|ようかい} は なかなか {強|つよ}い から ね、いい もの を {持|も}って {行|い}きなさい。」\n{店|みせ} の {台|だい} に は、{綺麗|きれい} な {銀|ぎん} の つえ と、{元気|げんき} が {出|で}る あつい お{茶|ちゃ} が ならんで います。",
       "translationsFr": [
         "Dans la chaleureuse maison de thé, une aimable grand-mère vous attend avec une tasse fumante.",
         "« Oh, c'est toi Haru ? Les esprits de l'île sont plutôt coriaces, alors emporte du bon équipement. »",
@@ -293,7 +293,7 @@
       "titleFr": "Chapitre 4 : Le Couloir aux Runes Bleues",
       "titleEn": "Chapter 4: The Corridor of Blue Runes",
       "imageUrl": "images/rpg_n4_stone_trap_1795334771483.jpg",
-      "text": "しま の {中|なか} の {古|ふる}い {石|いし} の {道|みち} に {入|はい}る と、はしら に {青|あお}い {月|つき} の え が {光|ひか}って いました。\nその とき、あし の {下|した} の {石|いし} が {急|きゅう}に うごきました！\nかべ が {開|あ}いて、{小|ちい}さな {石|いし} や {木|き} の や が とんで きます。\nはやく とんで、あぶない しかけ を よけなければ なりません！",
+      "text": "しま の {中|なか} の {古|ふる}い {石|いし} の {道|みち} に {入|はい}る と、はしら に {青|あお}い {月|つき} の え が {光|ひか}って いました。\nその とき、あし の {下|した} の {石|いし} が {急|きゅう}に うごきました！\nかべ が {開|あ}いて、{小|ちい}さな {石|いし} や {木|き} の や が とんで きます。\nはやく とんで、{危|あぶ}ない しかけ を よけなければ なりません！",
       "translationsFr": [
         "En entrant dans l'ancien passage de pierre sur l'île, vous voyez des croissants de lune bleus briller sur les piliers.",
         "Soudain, une dalle sous votre pied s'enfonce brusquement !",
@@ -349,7 +349,7 @@
       "titleFr": "Chapitre 5 : Le Pont de Bambou et le Kappa",
       "titleEn": "Chapter 5: The Bamboo Bridge and River Kappa",
       "imageUrl": "images/rpg_n4_kappa_river_1795334770749.jpg",
-      "text": "きれい な たけ の {森|もり} の {中|なか} で、{川|かわ} に かかる {木|き} の はし を {見|み}つけました。\nわたろう と する と、みず から みどり{色|いろ} の かっぱ が {出|で}て きて {道|みち} を {止|と}めました！\n「おい、{旅|たび} の {人|ひと}！ ここ を {通|とお}りたかったら、ぼく と しょうぶ だ！」\nかっぱ は {長|なが}い {木|き} の ぼう を {持|も}って、わらって むかって きます。",
+      "text": "{綺麗|きれい} な たけ の {森|もり} の {中|なか} で、{川|かわ} に かかる {木|き} の はし を {見|み}つけました。\nわたろう と する と、みず から みどり{色|いろ} の かっぱ が {出|で}て きて {道|みち} を {止|と}めました！\n「おい、{旅|たび} の {人|ひと}！ ここ を {通|とお}りたかったら、ぼく と しょうぶ だ！」\nかっぱ は {長|なが}い {木|き} の ぼう を {持|も}って、わらって むかって きます。",
       "translationsFr": [
         "Au cœur d'une paisible forêt de bambous, vous trouvez un pont de bois qui traverse la rivière.",
         "Au moment de passer, un kappa vert surgit de l'eau et vous barre la route !",
@@ -415,7 +415,7 @@
       "titleFr": "Chapitre 6 : Le Sanctuaire Lunaire et le Tengu",
       "titleEn": "Chapter 6: The Moonlit Shrine & Tengu Guardian",
       "imageUrl": "images/rpg_n4_altar_guardian_1795334771695.jpg",
-      "text": "{大|おお}きい まるい {月|つき} の {光|ひかり} の {下|した} で、{山|やま} の {上|うえ} の りっぱ な やしろ に {着|つ}きました。\nまんなか の {台|だい} の {上|うえ} で、{光|ひか}る {銀色|ぎんいろ} の「{月|つき} の たま」が まわって います。\nその {前|まえ} に、{大|おお}きな {黒|くろ}い はね を {持|も}つ {赤|あか}い かお の てんぐ が {立|た}って いました！\n「よく {来|き}た な、はる よ！ この {光|ひかり} を ほしければ、わたし の テスト に かち なさい！」",
+      "text": "{大|おお}きい {丸|まる}い {月|つき} の {光|ひかり} の {下|した} で、{山|やま} の {上|うえ} の {立派|りっぱ} な やしろ に {着|つ}きました。\nまんなか の {台|だい} の {上|うえ} で、{光|ひか}る {銀色|ぎんいろ} の「{月|つき} の たま」が まわって います。\nその {前|まえ} に、{大|おお}きな {黒|くろ}い はね を {持|も}つ {赤|あか}い かお の てんぐ が {立|た}って いました！\n「よく {来|き}た な、はる よ！ この {光|ひかり} を ほしければ、わたし の テスト に かち なさい！」",
       "translationsFr": [
         "Sous l'éclat d'une immense pleine lune, vous atteignez le splendide sanctuaire au sommet.",
         "Sur l'autel central flotte la brillante « Perle de Lune » argentée.",
@@ -477,7 +477,7 @@
       "titleFr": "Chapitre Final : Le Retour de la Lumière",
       "titleEn": "Final Chapter: Return of the Moonlight",
       "imageUrl": "images/rpg_n4_moon_castle_cover_1795334771403.jpg",
-      "text": "てんぐ は やさしく わらって おじぎ を しました。「{見事|みごと} だ、わかい {旅|たび} の {人|ひと}。」\nあなた が「{月|つき} の たま」に さわる と、あたたかい {銀|ぎん} の {光|ひかり} が {夜|よる} の {空|そら} と {海|うみ} に {広|ひろ}がりました。\n{遠|とお}く の むら の {家|いえ} にも あかり が ともり、みんな の うれしそう な {声|こえ} が {風|かぜ} に のって {聞|き}こえます。\nこうして はる の しま の ぼうけん は、すばらしい かち で {終|お}わりました！",
+      "text": "てんぐ は やさしく わらって おじぎ を しました。「{見事|みごと} だ、{若|わか}い {旅|たび} の {人|ひと}。」\nあなた が「{月|つき} の たま」に さわる と、あたたかい {銀|ぎん} の {光|ひかり} が {夜|よる} の {空|そら} と {海|うみ} に {広|ひろ}がりました。\n{遠|とお}く の むら の {家|いえ} にも あかり が ともり、みんな の うれしそう な {声|こえ} が {風|かぜ} に のって {聞|き}こえます。\nこうして はる の しま の {冒険|ぼうけん} は、{素晴|すば}らしい かち で {終|お}わりました！",
       "translationsFr": [
         "Le Tengu sourit avec bienveillance et s'incline : « Magnifique combat, jeune voyageur. »",
         "Lorsque vous touchez la « Perle de Lune », une douce lumière argentée se répand dans le ciel nocturne et sur la mer.",
