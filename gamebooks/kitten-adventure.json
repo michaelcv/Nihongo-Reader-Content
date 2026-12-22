@@ -35,11 +35,11 @@
       "titleFr": "Chapitre 1 : La gare et le petit chat",
       "titleEn": "Chapter 1: The Station and the Little Cat",
       "imageUrl": "images/white_kitten_adventure_1793745010079.jpg",
-      "text": "{今日|きょう}は とても いい {天気|てんき}です。\n{九時|くじ}に、あなたは {小|ちい}さな えきに つきました。\nそらは あおく、あたたかい かぜが ふいています。\n\n「ニャー、ニャー」\nあしの そばを {見|み}ると、{小|ちい}さな {白|しろ}い ねこが います。\nねこには、あかい ハンカチが あります。\nねこは ご{飯|はん}が ほしいです。あなたを {見|み}て います。\nあなたは どうしますか？",
+      "text": "{今日|きょう}は とても いい {天気|てんき}です。\n{九時|くじ}に、あなたは {小|ちい}さな {駅|えき}に つきました。\n{空|そら}は あおく、{暖|あたた}かい {風|かぜ}が ふいています。\n\n「ニャー、ニャー」\nあしの そばを {見|み}ると、{小|ちい}さな {白|しろ}い {猫|ねこ}が います。\n{猫|ねこ}には、{赤|あか}い ハンカチが あります。\n{猫|ねこ}は ご{飯|はん}が ほしいです。あなたを {見|み}て います。\nあなたは どうしますか？",
       "choices": [
         {
           "id": "c_water",
-          "textJa": "かばんから 水を 出して、ねこに あげる",
+          "textJa": "鞄から 水を 出して、ねこに あげる",
           "textFr": "Sortir de l'eau de son sac pour la donner au chat",
           "textEn": "Take water from your bag and give the thirsty cat a drink",
           "targetChapterId": "node_park_bench",
@@ -49,7 +49,7 @@
         },
         {
           "id": "c_street",
-          "textJa": "ねこと いっしょに、にぎやかな みせへ 行く",
+          "textJa": "ねこと 一緒に、賑やかな 店へ 行く",
           "textFr": "Aller avec le chat vers les boutiques animées",
           "textEn": "Go together with the cat toward the lively shops",
           "targetChapterId": "node_shopping_street",
@@ -59,7 +59,7 @@
         },
         {
           "id": "c_koban",
-          "textJa": "えきの 前に ある 小さな こうばんへ 行く",
+          "textJa": "駅の 前に ある 小さな 交番へ 行く",
           "textFr": "Aller au petit poste de police devant la gare",
           "textEn": "Head to the police box (Koban) in front of the station",
           "targetChapterId": "node_koban",
@@ -98,11 +98,11 @@
       "titleFr": "Chapitre 2 : La chaise du parc et le foulard rouge",
       "titleEn": "Chapter 2: The Park Chair and the Red Handkerchief",
       "imageUrl": "images/japanese_park_pond_1793745023799.jpg",
-      "text": "あなたは ねこと ちかくの {公園|こうえん}へ {行|い}きました。\n{大|おお}きな {木|き}の {下|した}に、{古|ふる}い いすが あります。\n{綺麗|きれい}な はなが たくさん さいています。\n\nねこは {元気|げんき}に {水|みず}を のみました。\nよく {見|み}ると、あかい ハンカチに 「はな」と {書|か}いて あります。\n「この ねこの {名前|なまえ}は、はなですね。」\n\n{公園|こうえん}の そばに、はなの みせと、{子供|こども}が あそぶ いけが あります。\nどちらへ {行|い}きますか？",
+      "text": "あなたは ねこと {近|ちか}くの {公園|こうえん}へ {行|い}きました。\n{大|おお}きな {木|き}の {下|した}に、{古|ふる}い いすが あります。\n{綺麗|きれい}な はなが たくさん さいています。\n\n{猫|ねこ}は {元気|げんき}に {水|みず}を のみました。\nよく {見|み}ると、{赤|あか}い ハンカチに 「はな」と {書|か}いて あります。\n「この {猫|ねこ}の {名前|なまえ}は、はなですね。」\n\n{公園|こうえん}の {側|そば}に、はなの みせと、{子供|こども}が あそぶ いけが あります。\nどちらへ {行|い}きますか？",
       "choices": [
         {
           "id": "c_flower",
-          "textJa": "きれいな はなが ならぶ はなの みせへ 行く",
+          "textJa": "綺麗な はなが ならぶ 花の 店へ 行く",
           "textFr": "Aller vers la boutique où sont alignées de jolies fleurs",
           "textEn": "Head to the flower shop lined with pretty flowers",
           "targetChapterId": "node_flower_shop",
@@ -112,7 +112,7 @@
         },
         {
           "id": "c_pond",
-          "textJa": "こどもが あそんでいる いけの そばへ 行く",
+          "textJa": "こどもが あそんでいる 池の 側へ 行く",
           "textFr": "Aller près de l'étang où jouent des enfants",
           "textEn": "Walk near the pond where children are playing",
           "targetChapterId": "node_park_pond",
@@ -153,11 +153,11 @@
       "titleFr": "Chapitre 3 : Les boutiques animées et la boulangerie",
       "titleEn": "Chapter 3: The Bustling Shops and Bakery",
       "imageUrl": "images/white_kitten_adventure_1793745010079.jpg",
-      "text": "まちには たくさんの みせが あります。\nさかなの みせ、{本|ほん}の みせ、やおやが ならんでいます。\nみんなが「{可愛|かわい}い ねこですね」と いいます。\n\nねこは {前|まえ}を あるいて、{美味|おい}しい パンの みせの {前|まえ}で とまりました。\nみせの {中|なか}から、おばあさんが {出|で}ました。\n「その {白|しろ}い ねこは、{川|かわ}の ちかくに すむ さくらさんの ねこですね。」\n\nおばあさんは あなたに {美味|おい}しい パンを {一|ひと}つ わたしました。\nあなたは どうしますか？",
+      "text": "{町|まち}には たくさんの みせが あります。\nさかなの みせ、{本|ほん}の みせ、やおやが {並|なら}んでいます。\nみんなが「{可愛|かわい}い ねこですね」と いいます。\n\n{猫|ねこ}は {前|まえ}を {歩|ある}いて、{美味|おい}しい パンの みせの {前|まえ}で とまりました。\nみせの {中|なか}から、おばあさんが {出|で}ました。\n「その {白|しろ}い {猫|ねこ}は、{川|かわ}の {近|ちか}くに すむ {桜|さくら}さんの ねこですね。」\n\nおばあさんは あなたに {美味|おい}しい パンを {一|ひと}つ {渡|わた}しました。\nあなたは どうしますか？",
       "choices": [
         {
           "id": "c_river_from_shop",
-          "textJa": "川の ちかくに ある いえへ 行く",
+          "textJa": "川の 近くに ある 家へ 行く",
           "textFr": "Aller vers la maison près de la rivière",
           "textEn": "Go toward the house near the river",
           "targetChapterId": "node_river_path",
@@ -167,7 +167,7 @@
         },
         {
           "id": "c_quiet_lane_from_shop",
-          "textJa": "パンの みせの そばの しずかな みちへ 入る",
+          "textJa": "パンの みせの 側の 静かな 道へ 入る",
           "textFr": "Entrer dans le chemin calme à côté de la boulangerie",
           "textEn": "Enter the quiet path next to the bakery",
           "targetChapterId": "node_quiet_lane",
@@ -208,11 +208,11 @@
       "titleFr": "Chapitre 4 : Le poste de police et l'agent de quartier",
       "titleEn": "Chapter 4: The Station Koban and Police Officer",
       "imageUrl": "images/white_kitten_adventure_1793745010079.jpg",
-      "text": "えきの {前|まえ}の こうばんに {入|はい}ると、おまわりさんが いました。\n「こんにちは。どうしましたか？」\n\nあなたが {白|しろ}い ねこを {見|み}せると、おまわりさんは ノートを {見|み}ました。\n「{今朝|けさ}、{女|おんな}の{子|こ}と お{母|かあ}さんが『{白|しろ}い ねこが いません』と {来|き}ましたよ！\n{名前|なまえ}は『はな』で、{川|かわ}の そばの {大|おお}きな {白|しろ}い いえに すんでいます。」\n\nおまわりさんは ノートに まちの えを かいて わたしました。\n「{北|きた}の はしを わたると、ちかいですよ。」",
+      "text": "{駅|えき}の {前|まえ}の こうばんに {入|はい}ると、おまわりさんが いました。\n「こんにちは。どうしましたか？」\n\nあなたが {白|しろ}い {猫|ねこ}を {見|み}せると、おまわりさんは ノートを {見|み}ました。\n「{今朝|けさ}、{女|おんな}の{子|こ}と お{母|かあ}さんが『{白|しろ}い {猫|ねこ}が いません』と {来|き}ましたよ！\n{名前|なまえ}は『はな』で、{川|かわ}の {側|そば}の {大|おお}きな {白|しろ}い {家|いえ}に {住|す}んでいます。」\n\nおまわりさんは ノートに {町|まち}の えを かいて {渡|わた}しました。\n「{北|きた}の {橋|はし}を わたると、ちかいですよ。」",
       "choices": [
         {
           "id": "c_bridge_from_koban",
-          "textJa": "ノートを 見て、北の はしへ まっすぐ あるく",
+          "textJa": "ノートを 見て、北の 橋へ 真っ直ぐ あるく",
           "textFr": "Regarder le plan et marcher tout droit vers le pont du nord",
           "textEn": "Look at the sketch and walk straight toward the north bridge",
           "targetChapterId": "node_stone_bridge",
@@ -222,7 +222,7 @@
         },
         {
           "id": "c_hill_from_koban",
-          "textJa": "高い 山の みちを 行く",
+          "textJa": "高い 山の 道を 行く",
           "textFr": "Prendre le chemin de la haute colline",
           "textEn": "Take the path up the high hill",
           "targetChapterId": "node_hill_view",
@@ -261,11 +261,11 @@
       "titleFr": "Chapitre 5 : La dame du magasin de fleurs",
       "titleEn": "Chapter 5: The Kind Florist at the Flower Shop",
       "imageUrl": "images/japanese_park_pond_1793745023799.jpg",
-      "text": "はなの みせの {前|まえ}には、あか、{白|しろ}、きいろの {綺麗|きれい}な はなが たくさん あります。\nおばあさんが、はなに {水|みず}を あげて いました。\n\nねこが なくと、おばあさんは {大|おお}きな こえで いいました。\n「はな！ {元気|げんき}でしたか。\nさくらさんは けさから {公園|こうえん}や {山|やま}の {上|うえ}を あるいて いましたよ。」\n\nおばあさんは あなたに {美味|おい}しい {果物|くだもの}を わたしました。",
+      "text": "はなの みせの {前|まえ}には、あか、{白|しろ}、きいろの {綺麗|きれい}な はなが たくさん あります。\nおばあさんが、はなに {水|みず}を あげて いました。\n\n{猫|ねこ}が なくと、おばあさんは {大|おお}きな こえで いいました。\n「はな！ {元気|げんき}でしたか。\n{桜|さくら}さんは けさから {公園|こうえん}や {山|やま}の {上|うえ}を {歩|ある}いて いましたよ。」\n\nおばあさんは あなたに {美味|おい}しい {果物|くだもの}を {渡|わた}しました。",
       "choices": [
         {
           "id": "c_hill_from_flower",
-          "textJa": "さくらさんが いる 山の 上の こうえんへ 行く",
+          "textJa": "さくらさんが いる 山の 上の 公園へ 行く",
           "textFr": "Aller au parc en haut de la colline où se trouve Sakura",
           "textEn": "Go to the park atop the hill where Sakura is",
           "targetChapterId": "node_hill_view",
@@ -275,7 +275,7 @@
         },
         {
           "id": "c_bridge_from_flower",
-          "textJa": "川の はしを わたって いえへ 行く",
+          "textJa": "川の 橋を 渡って 家へ 行く",
           "textFr": "Traverser le pont de la rivière et aller vers la maison",
           "textEn": "Cross the river bridge and head toward the house",
           "targetChapterId": "node_stone_bridge",
@@ -312,11 +312,11 @@
       "titleFr": "Chapitre 6 : L'étang du parc et les amis",
       "titleEn": "Chapter 6: The Park Pond and Friends",
       "imageUrl": "images/japanese_park_pond_1793745023799.jpg",
-      "text": "{公園|こうえん}の いけでは、とりが およいで います。\nいけの そばで、{二人|ふたり}の {男|おとこ}の{子|こ}と {女|おんな}の{子|こ}が あそんで いました。\n\nねこを {見|み}た {女|おんな}の{子|こ}が いいました。\n「はなです！ {友達|ともだち}の さくらさんの ねこですよ！\nさくらさんは {川|かわ}の ちかくの いえから、{山|やま}の {上|うえ}へ はしって {行|い}きましたよ。」\n\n{男|おとこ}の{子|こ}も「あっちの {山|やま}の みちを のぼると、{上|うえ}へ {行|い}きますよ！」と おしえました。",
+      "text": "{公園|こうえん}の {池|いけ}では、とりが {泳|およ}いで います。\n{池|いけ}の {側|そば}で、{二人|ふたり}の {男|おとこ}の{子|こ}と {女|おんな}の{子|こ}が {遊|あそ}んで いました。\n\n{猫|ねこ}を {見|み}た {女|おんな}の{子|こ}が いいました。\n「はなです！ {友達|ともだち}の {桜|さくら}さんの ねこですよ！\n{桜|さくら}さんは {川|かわ}の {近|ちか}くの いえから、{山|やま}の {上|うえ}へ はしって {行|い}きましたよ。」\n\n{男|おとこ}の{子|こ}も「あっちの {山|やま}の {道|みち}を のぼると、{上|うえ}へ {行|い}きますよ！」と おしえました。",
       "choices": [
         {
           "id": "c_stairs_hill",
-          "textJa": "山の みちを のぼって、山の 上へ 行く",
+          "textJa": "山の 道を 登って、山の 上へ 行く",
           "textFr": "Monter le chemin et aller au sommet de la colline",
           "textEn": "Climb the path and go to the top of the hill",
           "targetChapterId": "node_hill_view",
@@ -326,7 +326,7 @@
         },
         {
           "id": "c_direct_river",
-          "textJa": "さくらさんの いえが ある 川の そばへ 行く",
+          "textJa": "さくらさんの 家が ある 川の 側へ 行く",
           "textFr": "Aller près de la rivière où se trouve la maison de Sakura",
           "textEn": "Go near the river where Sakura's house is",
           "targetChapterId": "node_river_path",
@@ -363,11 +363,11 @@
       "titleFr": "Chapitre 7 : Le vieux chemin calme",
       "titleEn": "Chapter 7: The Quiet Old Road",
       "imageUrl": "images/white_kitten_adventure_1793745010079.jpg",
-      "text": "ここは くるまが こない、しずかな みちです。\n{古|ふる}い {木|き}の いえが ならんで、いえの {木|き}から とりが {綺麗|きれい}な うたを うたって います。\n\nねこは たのしく あなたの {前|まえ}を あるいて います。\n{時々|ときどき} {後|うし}ろを {見|み}て、ちいさく なきます。\n\nみちの さきには、{綺麗|きれい}な {川|かわ}と、{小|ちい}さな はしが あります。\n{川|かわ}の そばの いえから、{人|ひと}の こえが します。",
+      "text": "ここは {車|くるま}が こない、しずかな みちです。\n{古|ふる}い {木|き}の {家|いえ}が {並|なら}んで、{家|いえ}の {木|き}から とりが {綺麗|きれい}な うたを {歌|うた}って います。\n\n{猫|ねこ}は {楽|たの}しく あなたの {前|まえ}を {歩|ある}いて います。\n{時々|ときどき} {後|うし}ろを {見|み}て、{小|ちい}さく なきます。\n\n{道|みち}の さきには、{綺麗|きれい}な {川|かわ}と、{小|ちい}さな {橋|はし}が あります。\n{川|かわ}の {側|そば}の いえから、{人|ひと}の こえが します。",
       "choices": [
         {
           "id": "c_stone_bridge_from_lane",
-          "textJa": "小さな はしを しずかに わたる",
+          "textJa": "小さな 橋を しずかに わたる",
           "textFr": "Traverser doucement le petit pont",
           "textEn": "Quietly cross the small bridge",
           "targetChapterId": "node_stone_bridge",
@@ -377,7 +377,7 @@
         },
         {
           "id": "c_follow_river_path",
-          "textJa": "川の そばの きれいな みちを あるく",
+          "textJa": "川の 側の 綺麗な 道を あるく",
           "textFr": "Marcher sur le joli chemin près de la rivière",
           "textEn": "Walk along the pretty path by the river",
           "targetChapterId": "node_river_path",
@@ -414,7 +414,7 @@
       "titleFr": "Chapitre 8 : La ville vue du haut de la colline",
       "titleEn": "Chapter 8: The Town Seen from the Hilltop",
       "imageUrl": "images/japanese_park_pond_1793745023799.jpg",
-      "text": "{山|やま}の {上|うえ}に のぼると、{広|ひろ}い まちと {綺麗|きれい}な {川|かわ}が あります。\nそらは とても あかるくて、{川|かわ}の{水|みず}が とても {綺麗|きれい}です。\n\nいすの ちかくに、きいろい {帽子|ぼうし}の {小|ちい}さな {女|おんな}の{子|こ}が たって います。\n{女|おんな}の{子|こ}は {下|した}を {見|み}て います。\n「はな、どこに いますか…。」\n\nねこは あなたの てから とんで、はしりました。\n{女|おんな}の{子|こ}が すぐに {前|まえ}を {見|み}ました。",
+      "text": "{山|やま}の {上|うえ}に のぼると、{広|ひろ}い まちと {綺麗|きれい}な {川|かわ}が あります。\n{空|そら}は とても {明|あか}るくて、{川|かわ}の{水|みず}が とても {綺麗|きれい}です。\n\nいすの {近|ちか}くに、{黄色|きいろ}い {帽子|ぼうし}の {小|ちい}さな {女|おんな}の{子|こ}が {立|た}って います。\n{女|おんな}の{子|こ}は {下|した}を {見|み}て います。\n「はな、どこに いますか…。」\n\n{猫|ねこ}は あなたの てから {飛|と}んで、はしりました。\n{女|おんな}の{子|こ}が すぐに {前|まえ}を {見|み}ました。",
       "choices": [
         {
           "id": "c_call_sakura",
@@ -428,7 +428,7 @@
         },
         {
           "id": "c_walk_family_home",
-          "textJa": "女の子と いっしょに、いえへ かえる",
+          "textJa": "女の子と 一緒に、家へ かえる",
           "textFr": "Rentrer à la maison avec la fillette",
           "textEn": "Go back home together with the girl",
           "targetChapterId": "node_grand_reunion",
@@ -467,7 +467,7 @@
       "titleFr": "Chapitre 9 : Le pont de la rivière et les jolis arbres",
       "titleEn": "Chapter 9: The River Bridge and Pretty Trees",
       "imageUrl": "images/japanese_park_pond_1793745023799.jpg",
-      "text": "{川|かわ}には たくさんの {大|おお}きな さかなが {元気|げんき}に およいで います。\n{川|かわ}の そばには {綺麗|きれい}な はなの {木|き}が ならんで います。\n\nはしを わたると、{大|おお}きな {木|き}の もんが ある {古|ふる}い {綺麗|きれい}な いえが ありました。\nもんの {前|まえ}に 「たなか」 と {書|か}いて あります。\n\nいえの なかから、{女|おんな}の{子|こ}の こえが します。\n「はな！ どこですか？」\nねこは ちいさく なきます。そして、もんの なかへ はしって {行|い}きました。",
+      "text": "{川|かわ}には たくさんの {大|おお}きな さかなが {元気|げんき}に {泳|およ}いで います。\n{川|かわ}の {側|そば}には {綺麗|きれい}な はなの {木|き}が {並|なら}んで います。\n\n{橋|はし}を わたると、{大|おお}きな {木|き}の {門|もん}が ある {古|ふる}い {綺麗|きれい}な {家|いえ}が ありました。\n{門|もん}の {前|まえ}に 「たなか」 と {書|か}いて あります。\n\n{家|いえ}の なかから、{女|おんな}の{子|こ}の こえが します。\n「はな！ どこですか？」\n{猫|ねこ}は {小|ちい}さく なきます。そして、{門|もん}の なかへ はしって {行|い}きました。",
       "choices": [
         {
           "id": "c_open_gate",
@@ -520,11 +520,11 @@
       "titleFr": "Chapitre 10 : Le chemin au bord de la rivière",
       "titleEn": "Chapter 10: The Path Beside the River",
       "imageUrl": "images/happy_kitten_reunion_1793745036650.jpg",
-      "text": "{川|かわ}の そばの みちを あるいていると、むこうから はしって くる お{母|かあ}さんと {小|ちい}さな {女|おんな}の{子|こ}が いました。\n{女|おんな}の{子|こ}は みちを よく {見|み}て います。\n\nあなたの ての なかの {白|しろ}い ねこを {見|み}て、{女|おんな}の{子|こ}は とまりました。\n「はな！！」\n\nねこも {大|おお}きな こえで なきました。とても {元気|げんき}です。\nお{母|かあ}さんも「{本当|ほんとう}に いい ひです！」と いいました。",
+      "text": "{川|かわ}の {側|そば}の {道|みち}を {歩|ある}いていると、むこうから はしって くる お{母|かあ}さんと {小|ちい}さな {女|おんな}の{子|こ}が いました。\n{女|おんな}の{子|こ}は {道|みち}を よく {見|み}て います。\n\nあなたの ての なかの {白|しろ}い {猫|ねこ}を {見|み}て、{女|おんな}の{子|こ}は とまりました。\n「はな！！」\n\nねこも {大|おお}きな こえで なきました。とても {元気|げんき}です。\nお{母|かあ}さんも「{本当|ほんとう}に いい ひです！」と いいました。",
       "choices": [
         {
           "id": "c_hand_cat",
-          "textJa": "「どうぞ」と いって、ねこを 女の子に わたす",
+          "textJa": "「どうぞ」と いって、ねこを 女の子に 渡す",
           "textFr": "Dire « Tenez » et remettre le chat à la petite fille",
           "textEn": "Say \"Here you go\" and hand the cat to the little girl",
           "targetChapterId": "node_happy_reunion",
@@ -534,7 +534,7 @@
         },
         {
           "id": "c_follow_home_tea",
-          "textJa": "お父さんと お母さんの いえへ いっしょに 行く",
+          "textJa": "お父さんと お母さんの 家へ 一緒に 行く",
           "textFr": "Aller avec la famille vers leur maison toute proche",
           "textEn": "Go together to the parents' nearby house",
           "targetChapterId": "node_grand_reunion",
@@ -578,7 +578,7 @@
       "endingBadgeEn": "Happy Ending · Friend of Kittens (ねこの ともだち)",
       "endingSummaryFr": "Félicitations ! Grâce à votre gentillesse et à votre sens de l'observation, la petite Hana a retrouvé sa maîtresse Sakura dans la joie et la sérénité.",
       "endingSummaryEn": "Congratulations! Thanks to your kindness and observation skills, little Hana is back safe with Sakura.",
-      "text": "「はな！ {本当|ほんとう}に よかったです！」\n{女|おんな}の{子|こ}の さくらさんは、ねこを よく みました。\nねこも {元気|げんき}に なきます。さくらさんの ての そばに います。\n\n「どうも ありがとう ございます！」\nお{母|かあ}さんと さくらさんは、また「どうも ありがとう！」と いいました。\n\n{三人|さんにん}は {部屋|へや}で すわって、{冷|つめ}たい {水|みず}と {美味|おい}しい お{菓子|かし}を たべました。\n{涼|すず}しい かぜが ふいて、とても いい {天気|てんき}です。\n{今日|きょう}、あなたは とても いい {友達|ともだち}が できました。",
+      "text": "「はな！ {本当|ほんとう}に よかったです！」\n{女|おんな}の{子|こ}の {桜|さくら}さんは、{猫|ねこ}を よく みました。\nねこも {元気|げんき}に なきます。{桜|さくら}さんの ての {側|そば}に います。\n\n「どうも ありがとう ございます！」\nお{母|かあ}さんと {桜|さくら}さんは、また「どうも ありがとう！」と いいました。\n\n{三人|さんにん}は {部屋|へや}で {座|すわ}って、{冷|つめ}たい {水|みず}と {美味|おい}しい お{菓子|かし}を たべました。\n{涼|すず}しい かぜが ふいて、とても いい {天気|てんき}です。\n{今日|きょう}、あなたは とても いい {友達|ともだち}が できました。",
       "choices": [],
       "translationsFr": [
         "« Hana ! Quel bonheur, vraiment ! »",
@@ -619,7 +619,7 @@
       "endingBadgeEn": "Perfect Victory · Honored Family Friend (いい ともだち)",
       "endingSummaryFr": "Victoire Parfaite ! La famille de Sakura vous accueille chaleureusement chez elle et partage un délicieux repas maison pour vous remercier.",
       "endingSummaryEn": "Grand Victory! Sakura's family warmly welcomes you as an honored guest, sharing a delicious homemade meal to express their gratitude.",
-      "text": "もんを {入|はい}ると、さくらさんと お{父|とう}さんと お{母|かあ}さんが {外|そと}に いました。\nいえへ {来|き}た はなを {見|み}て、みんな たのしく なりました！\nお{父|とう}さんも お{母|かあ}さんも、「よく {来|き}ましたね！」と いいました。\n\n「{本当|ほんとう}に ありがとう ございます。とても いい {人|ひと}ですね。」\nみんな あなたを {部屋|へや}に よんで、{美味|おい}しい ご{飯|はん}と {料理|りょうり}を あげました。\n\nはなは あなたの あしの {上|うえ}で よく ねています。\nあなたは みんなと たのしく たくさん はなしました。とても {楽|たの}しい {時間|じかん}でした。\n「また あそびに {来|き}て くださいね！」",
+      "text": "{門|もん}を {入|はい}ると、{桜|さくら}さんと お{父|とう}さんと お{母|かあ}さんが {外|そと}に いました。\n{家|いえ}へ {来|き}た はなを {見|み}て、みんな {楽|たの}しく なりました！\nお{父|とう}さんも お{母|かあ}さんも、「よく {来|き}ましたね！」と いいました。\n\n「{本当|ほんとう}に ありがとう ございます。とても いい {人|ひと}ですね。」\nみんな あなたを {部屋|へや}に よんで、{美味|おい}しい ご{飯|はん}と {料理|りょうり}を あげました。\n\nはなは あなたの あしの {上|うえ}で よく ねています。\nあなたは みんなと {楽|たの}しく たくさん はなしました。とても {楽|たの}しい {時間|じかん}でした。\n「また あそびに {来|き}て くださいね！」",
       "choices": [],
       "translationsFr": [
         "En franchissant le portail, Sakura, son père et sa mère sont dehors.",

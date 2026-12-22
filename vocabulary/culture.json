@@ -574,6 +574,66 @@
       "displayByJlpt": {
         "N4": "たこやき"
       }
+    },
+    {
+      "word": "お地蔵様",
+      "basicForm": "お地蔵様",
+      "kanji": "お地蔵様",
+      "reading": "おじぞうさま",
+      "romaji": "ojizousama",
+      "aliases": [
+        "おじぞうさま"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "statue de Jizō (divinité protectrice)"
+      ],
+      "meaningEn": [
+        "Jizo statue (guardian deity)"
+      ],
+      "displayByJlpt": {
+        "N3": "おじぞうさま"
+      }
+    },
+    {
+      "word": "お釈迦様",
+      "basicForm": "お釈迦様",
+      "kanji": "お釈迦様",
+      "reading": "おしゃかさま",
+      "romaji": "oshakasama",
+      "aliases": [
+        "おしゃかさま"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Bouddha (Shakyamuni)"
+      ],
+      "meaningEn": [
+        "Buddha (Shakyamuni)"
+      ],
+      "displayByJlpt": {
+        "N2": "おしゃかさま"
+      }
+    },
+    {
+      "word": "雪女",
+      "basicForm": "雪女",
+      "kanji": "雪女",
+      "reading": "ゆきおんな",
+      "romaji": "yukionna",
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "femme des neiges (yōkai)"
+      ],
+      "meaningEn": [
+        "snow woman (yokai)"
+      ],
+      "displayByJlpt": {
+        "N4": "ゆき女"
+      }
     }
   ]
 }

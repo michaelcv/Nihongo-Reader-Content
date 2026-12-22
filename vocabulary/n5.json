@@ -248,7 +248,10 @@
       ],
       "meaningEn": [
         "building"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "たてもの"
+      }
     },
     {
       "word": "銀行",
@@ -263,7 +266,10 @@
       ],
       "meaningEn": [
         "bank"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "ぎんこう"
+      }
     },
     {
       "word": "郵便局",
@@ -280,7 +286,8 @@
         "post office"
       ],
       "displayByJlpt": {
-        "N3": "ゆうびんきょく"
+        "N4": "ゆうびんきょく",
+        "N3": "ゆうびん局"
       }
     },
     {
@@ -679,7 +686,10 @@
       ],
       "meaningEn": [
         "child"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "子ども"
+      }
     },
     {
       "word": "家族",
@@ -968,7 +978,10 @@
       ],
       "meaningEn": [
         "letter"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "てがみ"
+      }
     },
     {
       "word": "写真",
@@ -2800,7 +2813,10 @@
       "meaningEn": [
         "study",
         "to study"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "べんきょう"
+      }
     },
     {
       "word": "仕事",
@@ -3292,9 +3308,6 @@
       "kanji": "待つ",
       "reading": "まつ",
       "romaji": "matsu",
-      "aliases": [
-        "まつ"
-      ],
       "pos": "Verbe Godan",
       "jlpt": "N5",
       "meaningFr": [
@@ -3553,9 +3566,6 @@
       "kanji": "取る",
       "reading": "とる",
       "romaji": "toru",
-      "aliases": [
-        "とる"
-      ],
       "pos": "Verbe Godan",
       "jlpt": "N5",
       "meaningFr": [
@@ -3719,9 +3729,6 @@
       "kanji": "会う",
       "reading": "あう",
       "romaji": "au",
-      "aliases": [
-        "あう"
-      ],
       "pos": "Verbe Godan",
       "jlpt": "N5",
       "meaningFr": [
@@ -5313,7 +5320,10 @@
       "meaningEn": [
         "healthy",
         "energetic"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "げんき"
+      }
     },
     {
       "word": "静か",
@@ -5400,7 +5410,10 @@
       ],
       "meaningEn": [
         "famous"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "ゆうめい"
+      }
     },
     {
       "word": "親切",
@@ -5502,7 +5515,10 @@
       "meaningEn": [
         "important",
         "precious"
-      ]
+      ],
+      "displayByJlpt": {
+        "N5": "たいせつ"
+      }
     },
     {
       "word": "大変",
@@ -5521,7 +5537,10 @@
         "hard",
         "tough",
         "terrible"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "たいへん"
+      }
     },
     {
       "word": "同じ",
@@ -5604,7 +5623,10 @@
         "fine",
         "no thank you",
         "quite"
-      ]
+      ],
+      "displayByJlpt": {
+        "N2": "けっこう"
+      }
     },
     {
       "word": "丈夫",
@@ -5899,7 +5921,10 @@
         "most",
         "best",
         "number one"
-      ]
+      ],
+      "displayByJlpt": {
+        "N4": "一ばん"
+      }
     },
     {
       "word": "本当に",
@@ -6971,6 +6996,2428 @@
       ],
       "displayByJlpt": {
         "N4": "ほんとう"
+      }
+    },
+    {
+      "word": "大好き",
+      "basicForm": "大好き",
+      "kanji": "大好き",
+      "reading": "だいすき",
+      "romaji": "daisuki",
+      "aliases": [
+        "だいすき"
+      ],
+      "pos": "Adjectif en -na",
+      "jlpt": "N5",
+      "meaningFr": [
+        "adorer",
+        "aimer beaucoup"
+      ],
+      "meaningEn": [
+        "to love",
+        "to like very much"
+      ],
+      "displayByJlpt": {
+        "N4": "大すき"
+      }
+    },
+    {
+      "word": "兄",
+      "basicForm": "兄",
+      "kanji": "兄",
+      "reading": "あに",
+      "romaji": "ani",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "grand frère (le mien)"
+      ],
+      "meaningEn": [
+        "older brother (own)"
+      ],
+      "displayByJlpt": {
+        "N5": "あに"
+      }
+    },
+    {
+      "word": "姉",
+      "basicForm": "姉",
+      "kanji": "姉",
+      "reading": "あね",
+      "romaji": "ane",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "grande sœur (la mienne)"
+      ],
+      "meaningEn": [
+        "older sister (own)"
+      ],
+      "displayByJlpt": {
+        "N5": "あね"
+      }
+    },
+    {
+      "word": "弟",
+      "basicForm": "弟",
+      "kanji": "弟",
+      "reading": "おとうと",
+      "romaji": "otouto",
+      "aliases": [
+        "おとうと"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "petit frère"
+      ],
+      "meaningEn": [
+        "younger brother"
+      ],
+      "displayByJlpt": {
+        "N5": "おとうと"
+      }
+    },
+    {
+      "word": "妹",
+      "basicForm": "妹",
+      "kanji": "妹",
+      "reading": "いもうと",
+      "romaji": "imouto",
+      "aliases": [
+        "いもうと"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "petite sœur"
+      ],
+      "meaningEn": [
+        "younger sister"
+      ],
+      "displayByJlpt": {
+        "N5": "いもうと"
+      }
+    },
+    {
+      "word": "お兄さん",
+      "basicForm": "お兄さん",
+      "kanji": "お兄さん",
+      "reading": "おにいさん",
+      "romaji": "oniisan",
+      "aliases": [
+        "おにいさん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "grand frère (d'autrui)"
+      ],
+      "meaningEn": [
+        "older brother (someone else's)"
+      ],
+      "displayByJlpt": {
+        "N5": "おにいさん"
+      }
+    },
+    {
+      "word": "お姉さん",
+      "basicForm": "お姉さん",
+      "kanji": "お姉さん",
+      "reading": "おねえさん",
+      "romaji": "oneesan",
+      "aliases": [
+        "おねえさん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "grande sœur (d'autrui)"
+      ],
+      "meaningEn": [
+        "older sister (someone else's)"
+      ],
+      "displayByJlpt": {
+        "N5": "おねえさん"
+      }
+    },
+    {
+      "word": "両親",
+      "basicForm": "両親",
+      "kanji": "両親",
+      "reading": "りょうしん",
+      "romaji": "ryoushin",
+      "aliases": [
+        "りょうしん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "parents"
+      ],
+      "meaningEn": [
+        "parents"
+      ],
+      "displayByJlpt": {
+        "N5": "りょうしん",
+        "N4": "りょう親"
+      }
+    },
+    {
+      "word": "兄弟",
+      "basicForm": "兄弟",
+      "kanji": "兄弟",
+      "reading": "きょうだい",
+      "romaji": "kyoudai",
+      "aliases": [
+        "きょうだい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "frères et sœurs"
+      ],
+      "meaningEn": [
+        "siblings",
+        "brothers and sisters"
+      ],
+      "displayByJlpt": {
+        "N5": "きょうだい"
+      }
+    },
+    {
+      "word": "毎朝",
+      "basicForm": "毎朝",
+      "kanji": "毎朝",
+      "reading": "まいあさ",
+      "romaji": "maiasa",
+      "aliases": [
+        "まいあさ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "chaque matin"
+      ],
+      "meaningEn": [
+        "every morning"
+      ],
+      "displayByJlpt": {
+        "N5": "毎あさ"
+      }
+    },
+    {
+      "word": "毎晩",
+      "basicForm": "毎晩",
+      "kanji": "毎晩",
+      "reading": "まいばん",
+      "romaji": "maiban",
+      "aliases": [
+        "まいばん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "chaque soir"
+      ],
+      "meaningEn": [
+        "every night",
+        "every evening"
+      ],
+      "displayByJlpt": {
+        "N4": "毎ばん"
+      }
+    },
+    {
+      "word": "毎月",
+      "basicForm": "毎月",
+      "kanji": "毎月",
+      "reading": "まいつき",
+      "romaji": "maitsuki",
+      "aliases": [
+        "まいつき"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "chaque mois"
+      ],
+      "meaningEn": [
+        "every month"
+      ]
+    },
+    {
+      "word": "毎年",
+      "basicForm": "毎年",
+      "kanji": "毎年",
+      "reading": "まいとし",
+      "romaji": "maitoshi",
+      "aliases": [
+        "まいとし"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "chaque année"
+      ],
+      "meaningEn": [
+        "every year"
+      ]
+    },
+    {
+      "word": "一昨日",
+      "basicForm": "一昨日",
+      "kanji": "一昨日",
+      "reading": "おととい",
+      "romaji": "ototoi",
+      "aliases": [
+        "おととい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "avant-hier"
+      ],
+      "meaningEn": [
+        "day before yesterday"
+      ],
+      "displayByJlpt": {
+        "N4": "おととい"
+      }
+    },
+    {
+      "word": "明後日",
+      "basicForm": "明後日",
+      "kanji": "明後日",
+      "reading": "あさって",
+      "romaji": "asatte",
+      "aliases": [
+        "あさって"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "après-demain"
+      ],
+      "meaningEn": [
+        "day after tomorrow"
+      ],
+      "displayByJlpt": {
+        "N5": "あさって"
+      }
+    },
+    {
+      "word": "先月",
+      "basicForm": "先月",
+      "kanji": "先月",
+      "reading": "せんげつ",
+      "romaji": "sengetsu",
+      "aliases": [
+        "せんげつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le mois dernier"
+      ],
+      "meaningEn": [
+        "last month"
+      ]
+    },
+    {
+      "word": "今月",
+      "basicForm": "今月",
+      "kanji": "今月",
+      "reading": "こんげつ",
+      "romaji": "kongetsu",
+      "aliases": [
+        "こんげつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "ce mois-ci"
+      ],
+      "meaningEn": [
+        "this month"
+      ]
+    },
+    {
+      "word": "来月",
+      "basicForm": "来月",
+      "kanji": "来月",
+      "reading": "らいげつ",
+      "romaji": "raigetsu",
+      "aliases": [
+        "らいげつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le mois prochain"
+      ],
+      "meaningEn": [
+        "next month"
+      ]
+    },
+    {
+      "word": "再来年",
+      "basicForm": "再来年",
+      "kanji": "再来年",
+      "reading": "さらいねん",
+      "romaji": "sarainen",
+      "aliases": [
+        "さらいねん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "dans deux ans"
+      ],
+      "meaningEn": [
+        "the year after next"
+      ],
+      "displayByJlpt": {
+        "N3": "さ来年"
+      }
+    },
+    {
+      "word": "月曜日",
+      "basicForm": "月曜日",
+      "kanji": "月曜日",
+      "reading": "げつようび",
+      "romaji": "getsuyoubi",
+      "aliases": [
+        "げつようび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "lundi"
+      ],
+      "meaningEn": [
+        "Monday"
+      ],
+      "displayByJlpt": {
+        "N5": "月よう日"
+      }
+    },
+    {
+      "word": "火曜日",
+      "basicForm": "火曜日",
+      "kanji": "火曜日",
+      "reading": "かようび",
+      "romaji": "kayoubi",
+      "aliases": [
+        "かようび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "mardi"
+      ],
+      "meaningEn": [
+        "Tuesday"
+      ],
+      "displayByJlpt": {
+        "N5": "火よう日"
+      }
+    },
+    {
+      "word": "水曜日",
+      "basicForm": "水曜日",
+      "kanji": "水曜日",
+      "reading": "すいようび",
+      "romaji": "suiyoubi",
+      "aliases": [
+        "すいようび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "mercredi"
+      ],
+      "meaningEn": [
+        "Wednesday"
+      ],
+      "displayByJlpt": {
+        "N5": "水よう日"
+      }
+    },
+    {
+      "word": "木曜日",
+      "basicForm": "木曜日",
+      "kanji": "木曜日",
+      "reading": "もくようび",
+      "romaji": "mokuyoubi",
+      "aliases": [
+        "もくようび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "jeudi"
+      ],
+      "meaningEn": [
+        "Thursday"
+      ],
+      "displayByJlpt": {
+        "N5": "木よう日"
+      }
+    },
+    {
+      "word": "金曜日",
+      "basicForm": "金曜日",
+      "kanji": "金曜日",
+      "reading": "きんようび",
+      "romaji": "kinyoubi",
+      "aliases": [
+        "きんようび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "vendredi"
+      ],
+      "meaningEn": [
+        "Friday"
+      ],
+      "displayByJlpt": {
+        "N5": "金よう日"
+      }
+    },
+    {
+      "word": "土曜日",
+      "basicForm": "土曜日",
+      "kanji": "土曜日",
+      "reading": "どようび",
+      "romaji": "doyoubi",
+      "aliases": [
+        "どようび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "samedi"
+      ],
+      "meaningEn": [
+        "Saturday"
+      ],
+      "displayByJlpt": {
+        "N5": "土よう日"
+      }
+    },
+    {
+      "word": "日曜日",
+      "basicForm": "日曜日",
+      "kanji": "日曜日",
+      "reading": "にちようび",
+      "romaji": "nichiyoubi",
+      "aliases": [
+        "にちようび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "dimanche"
+      ],
+      "meaningEn": [
+        "Sunday"
+      ],
+      "displayByJlpt": {
+        "N5": "日よう日"
+      }
+    },
+    {
+      "word": "午前",
+      "basicForm": "午前",
+      "kanji": "午前",
+      "reading": "ごぜん",
+      "romaji": "gozen",
+      "aliases": [
+        "ごぜん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "matin (avant midi)",
+        "AM"
+      ],
+      "meaningEn": [
+        "morning",
+        "a.m."
+      ]
+    },
+    {
+      "word": "午後",
+      "basicForm": "午後",
+      "kanji": "午後",
+      "reading": "ごご",
+      "romaji": "gogo",
+      "aliases": [
+        "ごご"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "après-midi",
+        "PM"
+      ],
+      "meaningEn": [
+        "afternoon",
+        "p.m."
+      ]
+    },
+    {
+      "word": "何時",
+      "basicForm": "何時",
+      "kanji": "何時",
+      "reading": "なんじ",
+      "romaji": "nanji",
+      "aliases": [
+        "なんじ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "quelle heure"
+      ],
+      "meaningEn": [
+        "what time"
+      ]
+    },
+    {
+      "word": "一日",
+      "basicForm": "一日",
+      "kanji": "一日",
+      "reading": "いちにち",
+      "romaji": "ichinichi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "une journée",
+        "un jour"
+      ],
+      "meaningEn": [
+        "one day",
+        "all day"
+      ]
+    },
+    {
+      "word": "二人",
+      "basicForm": "二人",
+      "kanji": "二人",
+      "reading": "ふたり",
+      "romaji": "futari",
+      "aliases": [
+        "ふたり"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "deux personnes"
+      ],
+      "meaningEn": [
+        "two people"
+      ]
+    },
+    {
+      "word": "全部",
+      "basicForm": "全部",
+      "kanji": "全部",
+      "reading": "ぜんぶ",
+      "romaji": "zenbu",
+      "aliases": [
+        "ぜんぶ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "tout",
+        "la totalité"
+      ],
+      "meaningEn": [
+        "all",
+        "everything"
+      ],
+      "displayByJlpt": {
+        "N4": "ぜんぶ"
+      }
+    },
+    {
+      "word": "紙",
+      "basicForm": "紙",
+      "kanji": "紙",
+      "reading": "かみ",
+      "romaji": "kami",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "papier"
+      ],
+      "meaningEn": [
+        "paper"
+      ],
+      "displayByJlpt": {
+        "N5": "かみ"
+      }
+    },
+    {
+      "word": "歯",
+      "basicForm": "歯",
+      "kanji": "歯",
+      "reading": "は",
+      "romaji": "ha",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "dent"
+      ],
+      "meaningEn": [
+        "tooth",
+        "teeth"
+      ],
+      "displayByJlpt": {
+        "N4": "は"
+      }
+    },
+    {
+      "word": "塩",
+      "basicForm": "塩",
+      "kanji": "塩",
+      "reading": "しお",
+      "romaji": "shio",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sel"
+      ],
+      "meaningEn": [
+        "salt"
+      ],
+      "displayByJlpt": {
+        "N3": "しお"
+      }
+    },
+    {
+      "word": "砂糖",
+      "basicForm": "砂糖",
+      "kanji": "砂糖",
+      "reading": "さとう",
+      "romaji": "satou",
+      "aliases": [
+        "さとう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sucre"
+      ],
+      "meaningEn": [
+        "sugar"
+      ],
+      "displayByJlpt": {
+        "N3": "さとう",
+        "N2": "砂とう"
+      }
+    },
+    {
+      "word": "東",
+      "basicForm": "東",
+      "kanji": "東",
+      "reading": "ひがし",
+      "romaji": "higashi",
+      "aliases": [
+        "ひがし"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "est"
+      ],
+      "meaningEn": [
+        "east"
+      ]
+    },
+    {
+      "word": "西",
+      "basicForm": "西",
+      "kanji": "西",
+      "reading": "にし",
+      "romaji": "nishi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "ouest"
+      ],
+      "meaningEn": [
+        "west"
+      ]
+    },
+    {
+      "word": "南",
+      "basicForm": "南",
+      "kanji": "南",
+      "reading": "みなみ",
+      "romaji": "minami",
+      "aliases": [
+        "みなみ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sud"
+      ],
+      "meaningEn": [
+        "south"
+      ]
+    },
+    {
+      "word": "北",
+      "basicForm": "北",
+      "kanji": "北",
+      "reading": "きた",
+      "romaji": "kita",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "nord"
+      ],
+      "meaningEn": [
+        "north"
+      ]
+    },
+    {
+      "word": "漢字",
+      "basicForm": "漢字",
+      "kanji": "漢字",
+      "reading": "かんじ",
+      "romaji": "kanji",
+      "aliases": [
+        "かんじ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "kanji",
+        "caractère chinois"
+      ],
+      "meaningEn": [
+        "kanji",
+        "Chinese character"
+      ],
+      "displayByJlpt": {
+        "N5": "かんじ"
+      }
+    },
+    {
+      "word": "お風呂",
+      "basicForm": "お風呂",
+      "kanji": "お風呂",
+      "reading": "おふろ",
+      "romaji": "ofuro",
+      "aliases": [
+        "おふろ",
+        "風呂"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "bain",
+        "salle de bain"
+      ],
+      "meaningEn": [
+        "bath",
+        "bathtub"
+      ],
+      "displayByJlpt": {
+        "N2": "おふろ"
+      }
+    },
+    {
+      "word": "お手洗い",
+      "basicForm": "お手洗い",
+      "kanji": "お手洗い",
+      "reading": "おてあらい",
+      "romaji": "otearai",
+      "aliases": [
+        "おてあらい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "toilettes"
+      ],
+      "meaningEn": [
+        "restroom",
+        "toilet"
+      ],
+      "displayByJlpt": {
+        "N5": "おてあらい",
+        "N4": "お手あらい"
+      }
+    },
+    {
+      "word": "台所",
+      "basicForm": "台所",
+      "kanji": "台所",
+      "reading": "だいどころ",
+      "romaji": "daidokoro",
+      "aliases": [
+        "だいどころ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "cuisine (pièce)"
+      ],
+      "meaningEn": [
+        "kitchen"
+      ],
+      "displayByJlpt": {
+        "N5": "だいどころ",
+        "N4": "台どころ"
+      }
+    },
+    {
+      "word": "玄関",
+      "basicForm": "玄関",
+      "kanji": "玄関",
+      "reading": "げんかん",
+      "romaji": "genkan",
+      "aliases": [
+        "げんかん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "entrée (d'une maison)"
+      ],
+      "meaningEn": [
+        "entranceway",
+        "foyer"
+      ],
+      "displayByJlpt": {
+        "N4": "げんかん",
+        "N2": "げん関"
+      }
+    },
+    {
+      "word": "靴下",
+      "basicForm": "靴下",
+      "kanji": "靴下",
+      "reading": "くつした",
+      "romaji": "kutsushita",
+      "aliases": [
+        "くつした"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "chaussette"
+      ],
+      "meaningEn": [
+        "sock",
+        "socks"
+      ],
+      "displayByJlpt": {
+        "N4": "くつ下"
+      }
+    },
+    {
+      "word": "財布",
+      "basicForm": "財布",
+      "kanji": "財布",
+      "reading": "さいふ",
+      "romaji": "saifu",
+      "aliases": [
+        "さいふ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "portefeuille"
+      ],
+      "meaningEn": [
+        "wallet",
+        "purse"
+      ],
+      "displayByJlpt": {
+        "N4": "さいふ",
+        "N3": "財ふ"
+      }
+    },
+    {
+      "word": "切手",
+      "basicForm": "切手",
+      "kanji": "切手",
+      "reading": "きって",
+      "romaji": "kitte",
+      "aliases": [
+        "きって"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "timbre"
+      ],
+      "meaningEn": [
+        "postage stamp"
+      ],
+      "displayByJlpt": {
+        "N5": "きって"
+      }
+    },
+    {
+      "word": "葉書",
+      "basicForm": "葉書",
+      "kanji": "葉書",
+      "reading": "はがき",
+      "romaji": "hagaki",
+      "aliases": [
+        "はがき"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "carte postale"
+      ],
+      "meaningEn": [
+        "postcard"
+      ],
+      "displayByJlpt": {
+        "N4": "は書"
+      }
+    },
+    {
+      "word": "地下鉄",
+      "basicForm": "地下鉄",
+      "kanji": "地下鉄",
+      "reading": "ちかてつ",
+      "romaji": "chikatetsu",
+      "aliases": [
+        "ちかてつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "métro"
+      ],
+      "meaningEn": [
+        "subway",
+        "metro"
+      ],
+      "displayByJlpt": {
+        "N5": "ちかてつ",
+        "N3": "地下てつ"
+      }
+    },
+    {
+      "word": "交差点",
+      "basicForm": "交差点",
+      "kanji": "交差点",
+      "reading": "こうさてん",
+      "romaji": "kousaten",
+      "aliases": [
+        "こうさてん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "carrefour",
+        "intersection"
+      ],
+      "meaningEn": [
+        "intersection",
+        "crossroads"
+      ],
+      "displayByJlpt": {
+        "N4": "こうさてん"
+      }
+    },
+    {
+      "word": "喫茶店",
+      "basicForm": "喫茶店",
+      "kanji": "喫茶店",
+      "reading": "きっさてん",
+      "romaji": "kissaten",
+      "aliases": [
+        "きっさてん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "café",
+        "salon de thé"
+      ],
+      "meaningEn": [
+        "coffee shop",
+        "tea room"
+      ],
+      "displayByJlpt": {
+        "N5": "きっさてん",
+        "N3": "きっ茶店"
+      }
+    },
+    {
+      "word": "映画館",
+      "basicForm": "映画館",
+      "kanji": "映画館",
+      "reading": "えいがかん",
+      "romaji": "eigakan",
+      "aliases": [
+        "えいがかん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "cinéma"
+      ],
+      "meaningEn": [
+        "movie theater",
+        "cinema"
+      ],
+      "displayByJlpt": {
+        "N5": "えいがかん"
+      }
+    },
+    {
+      "word": "授業",
+      "basicForm": "授業",
+      "kanji": "授業",
+      "reading": "じゅぎょう",
+      "romaji": "jugyou",
+      "aliases": [
+        "じゅぎょう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "cours",
+        "classe"
+      ],
+      "meaningEn": [
+        "class",
+        "lesson"
+      ],
+      "displayByJlpt": {
+        "N5": "じゅぎょう",
+        "N2": "じゅ業"
+      }
+    },
+    {
+      "word": "宿題",
+      "basicForm": "宿題",
+      "kanji": "宿題",
+      "reading": "しゅくだい",
+      "romaji": "shukudai",
+      "aliases": [
+        "しゅくだい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "devoirs"
+      ],
+      "meaningEn": [
+        "homework"
+      ],
+      "displayByJlpt": {
+        "N5": "しゅくだい",
+        "N4": "しゅく題"
+      }
+    },
+    {
+      "word": "誕生日",
+      "basicForm": "誕生日",
+      "kanji": "誕生日",
+      "reading": "たんじょうび",
+      "romaji": "tanjoubi",
+      "aliases": [
+        "たんじょうび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "anniversaire"
+      ],
+      "meaningEn": [
+        "birthday"
+      ],
+      "displayByJlpt": {
+        "N2": "たん生日"
+      }
+    },
+    {
+      "word": "花瓶",
+      "basicForm": "花瓶",
+      "kanji": "花瓶",
+      "reading": "かびん",
+      "romaji": "kabin",
+      "aliases": [
+        "かびん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "vase"
+      ],
+      "meaningEn": [
+        "vase"
+      ],
+      "displayByJlpt": {
+        "N5": "かびん",
+        "N3": "花びん"
+      }
+    },
+    {
+      "word": "茶碗",
+      "basicForm": "茶碗",
+      "kanji": "茶碗",
+      "reading": "ちゃわん",
+      "romaji": "chawan",
+      "aliases": [
+        "ちゃわん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "bol à riz"
+      ],
+      "meaningEn": [
+        "rice bowl"
+      ],
+      "displayByJlpt": {
+        "N5": "ちゃわん",
+        "N2": "茶わん"
+      }
+    },
+    {
+      "word": "牛肉",
+      "basicForm": "牛肉",
+      "kanji": "牛肉",
+      "reading": "ぎゅうにく",
+      "romaji": "gyuuniku",
+      "aliases": [
+        "ぎゅうにく"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "bœuf (viande)"
+      ],
+      "meaningEn": [
+        "beef"
+      ],
+      "displayByJlpt": {
+        "N5": "ぎゅうにく"
+      }
+    },
+    {
+      "word": "豚肉",
+      "basicForm": "豚肉",
+      "kanji": "豚肉",
+      "reading": "ぶたにく",
+      "romaji": "butaniku",
+      "aliases": [
+        "ぶたにく"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "porc (viande)"
+      ],
+      "meaningEn": [
+        "pork"
+      ],
+      "displayByJlpt": {
+        "N5": "ぶたにく",
+        "N2": "ぶた肉"
+      }
+    },
+    {
+      "word": "鶏肉",
+      "basicForm": "鶏肉",
+      "kanji": "鶏肉",
+      "reading": "とりにく",
+      "romaji": "toriniku",
+      "aliases": [
+        "とりにく"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "poulet (viande)"
+      ],
+      "meaningEn": [
+        "chicken meat"
+      ],
+      "displayByJlpt": {
+        "N5": "とりにく",
+        "N2": "とり肉"
+      }
+    },
+    {
+      "word": "留学生",
+      "basicForm": "留学生",
+      "kanji": "留学生",
+      "reading": "りゅうがくせい",
+      "romaji": "ryuugakusei",
+      "aliases": [
+        "りゅうがくせい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "étudiant étranger"
+      ],
+      "meaningEn": [
+        "exchange student",
+        "international student"
+      ],
+      "displayByJlpt": {
+        "N4": "りゅう学生"
+      }
+    },
+    {
+      "word": "外国人",
+      "basicForm": "外国人",
+      "kanji": "外国人",
+      "reading": "がいこくじん",
+      "romaji": "gaikokujin",
+      "aliases": [
+        "がいこくじん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "étranger (personne)"
+      ],
+      "meaningEn": [
+        "foreigner"
+      ]
+    },
+    {
+      "word": "大勢",
+      "basicForm": "大勢",
+      "kanji": "大勢",
+      "reading": "おおぜい",
+      "romaji": "oozei",
+      "aliases": [
+        "おおぜい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "foule",
+        "nombreuses personnes"
+      ],
+      "meaningEn": [
+        "crowd",
+        "many people"
+      ],
+      "displayByJlpt": {
+        "N3": "大ぜい"
+      }
+    },
+    {
+      "word": "夕飯",
+      "basicForm": "夕飯",
+      "kanji": "夕飯",
+      "reading": "ゆうはん",
+      "romaji": "yuuhan",
+      "aliases": [
+        "ゆうはん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "dîner",
+        "repas du soir"
+      ],
+      "meaningEn": [
+        "dinner",
+        "evening meal"
+      ],
+      "displayByJlpt": {
+        "N5": "ゆうはん"
+      }
+    },
+    {
+      "word": "次",
+      "basicForm": "次",
+      "kanji": "次",
+      "reading": "つぎ",
+      "romaji": "tsugi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "suivant",
+        "prochain"
+      ],
+      "meaningEn": [
+        "next"
+      ],
+      "displayByJlpt": {
+        "N4": "つぎ"
+      }
+    },
+    {
+      "word": "間",
+      "basicForm": "間",
+      "kanji": "間",
+      "reading": "あいだ",
+      "romaji": "aida",
+      "aliases": [
+        "あいだ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "entre",
+        "intervalle"
+      ],
+      "meaningEn": [
+        "between",
+        "space",
+        "interval"
+      ]
+    },
+    {
+      "word": "横",
+      "basicForm": "横",
+      "kanji": "横",
+      "reading": "よこ",
+      "romaji": "yoko",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "côté",
+        "à côté"
+      ],
+      "meaningEn": [
+        "side",
+        "beside",
+        "horizontal"
+      ],
+      "displayByJlpt": {
+        "N4": "よこ"
+      }
+    },
+    {
+      "word": "強い",
+      "basicForm": "強い",
+      "kanji": "強い",
+      "reading": "つよい",
+      "romaji": "tsuyoi",
+      "aliases": [
+        "つよい"
+      ],
+      "pos": "Adjectif en -i",
+      "jlpt": "N5",
+      "meaningFr": [
+        "fort",
+        "puissant"
+      ],
+      "meaningEn": [
+        "strong"
+      ],
+      "displayByJlpt": {
+        "N5": "つよい"
+      }
+    },
+    {
+      "word": "脱ぐ",
+      "basicForm": "脱ぐ",
+      "kanji": "脱ぐ",
+      "reading": "ぬぐ",
+      "romaji": "nugu",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "enlever (un vêtement)"
+      ],
+      "meaningEn": [
+        "to take off (clothes)"
+      ],
+      "displayByJlpt": {
+        "N2": "ぬぐ"
+      }
+    },
+    {
+      "word": "磨く",
+      "basicForm": "磨く",
+      "kanji": "磨く",
+      "reading": "みがく",
+      "romaji": "migaku",
+      "aliases": [
+        "みがく"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "brosser",
+        "polir"
+      ],
+      "meaningEn": [
+        "to brush",
+        "to polish"
+      ],
+      "displayByJlpt": {
+        "N3": "みがく"
+      }
+    },
+    {
+      "word": "弾く",
+      "basicForm": "弾く",
+      "kanji": "弾く",
+      "reading": "ひく",
+      "romaji": "hiku",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "jouer (d'un instrument à cordes/touches)"
+      ],
+      "meaningEn": [
+        "to play (a stringed/keyboard instrument)"
+      ],
+      "displayByJlpt": {
+        "N2": "ひく"
+      }
+    },
+    {
+      "word": "撮る",
+      "basicForm": "撮る",
+      "kanji": "撮る",
+      "reading": "とる",
+      "romaji": "toru",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "prendre (une photo)"
+      ],
+      "meaningEn": [
+        "to take (a photo)"
+      ],
+      "displayByJlpt": {
+        "N2": "とる"
+      }
+    },
+    {
+      "word": "押す",
+      "basicForm": "押す",
+      "kanji": "押す",
+      "reading": "おす",
+      "romaji": "osu",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "appuyer",
+        "pousser"
+      ],
+      "meaningEn": [
+        "to push",
+        "to press"
+      ],
+      "displayByJlpt": {
+        "N4": "おす"
+      }
+    },
+    {
+      "word": "置く",
+      "basicForm": "置く",
+      "kanji": "置く",
+      "reading": "おく",
+      "romaji": "oku",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "poser",
+        "placer"
+      ],
+      "meaningEn": [
+        "to put",
+        "to place"
+      ],
+      "displayByJlpt": {
+        "N4": "おく"
+      }
+    },
+    {
+      "word": "習う",
+      "basicForm": "習う",
+      "kanji": "習う",
+      "reading": "ならう",
+      "romaji": "narau",
+      "aliases": [
+        "ならう"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "apprendre (auprès de quelqu'un)"
+      ],
+      "meaningEn": [
+        "to learn (from someone)"
+      ],
+      "displayByJlpt": {
+        "N5": "ならう"
+      }
+    },
+    {
+      "word": "飛ぶ",
+      "basicForm": "飛ぶ",
+      "kanji": "飛ぶ",
+      "reading": "とぶ",
+      "romaji": "tobu",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "voler",
+        "sauter"
+      ],
+      "meaningEn": [
+        "to fly",
+        "to jump"
+      ],
+      "displayByJlpt": {
+        "N4": "とぶ"
+      }
+    },
+    {
+      "word": "止まる",
+      "basicForm": "止まる",
+      "kanji": "止まる",
+      "reading": "とまる",
+      "romaji": "tomaru",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "s'arrêter"
+      ],
+      "meaningEn": [
+        "to stop"
+      ],
+      "displayByJlpt": {
+        "N5": "とまる"
+      }
+    },
+    {
+      "word": "曲がる",
+      "basicForm": "曲がる",
+      "kanji": "曲がる",
+      "reading": "まがる",
+      "romaji": "magaru",
+      "aliases": [
+        "まがる"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "tourner",
+        "se courber"
+      ],
+      "meaningEn": [
+        "to turn",
+        "to bend"
+      ],
+      "displayByJlpt": {
+        "N4": "まがる"
+      }
+    },
+    {
+      "word": "晴れ",
+      "basicForm": "晴れ",
+      "kanji": "晴れ",
+      "reading": "はれ",
+      "romaji": "hare",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "beau temps",
+        "soleil"
+      ],
+      "meaningEn": [
+        "clear weather",
+        "sunny"
+      ],
+      "displayByJlpt": {
+        "N4": "はれ"
+      }
+    },
+    {
+      "word": "曇り",
+      "basicForm": "曇り",
+      "kanji": "曇り",
+      "reading": "くもり",
+      "romaji": "kumori",
+      "aliases": [
+        "くもり"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "temps nuageux"
+      ],
+      "meaningEn": [
+        "cloudy weather"
+      ],
+      "displayByJlpt": {
+        "N3": "くもり"
+      }
+    },
+    {
+      "word": "答える",
+      "basicForm": "答える",
+      "kanji": "答える",
+      "reading": "こたえる",
+      "romaji": "kotaeru",
+      "aliases": [
+        "こたえる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "répondre"
+      ],
+      "meaningEn": [
+        "to answer"
+      ],
+      "displayByJlpt": {
+        "N5": "こたえる"
+      }
+    },
+    {
+      "word": "一階",
+      "basicForm": "一階",
+      "kanji": "一階",
+      "reading": "いっかい",
+      "romaji": "ikkai",
+      "aliases": [
+        "いっかい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "rez-de-chaussée",
+        "1er étage (JP)"
+      ],
+      "meaningEn": [
+        "first floor",
+        "ground floor"
+      ],
+      "displayByJlpt": {
+        "N3": "一かい"
+      }
+    },
+    {
+      "word": "三階",
+      "basicForm": "三階",
+      "kanji": "三階",
+      "reading": "さんがい",
+      "romaji": "sangai",
+      "aliases": [
+        "さんがい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "2e étage (3e niveau JP)"
+      ],
+      "meaningEn": [
+        "third floor"
+      ],
+      "displayByJlpt": {
+        "N3": "三がい"
+      }
+    },
+    {
+      "word": "五分",
+      "basicForm": "五分",
+      "kanji": "五分",
+      "reading": "ごふん",
+      "romaji": "gofun",
+      "aliases": [
+        "ごふん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "cinq minutes"
+      ],
+      "meaningEn": [
+        "five minutes"
+      ]
+    },
+    {
+      "word": "一時間",
+      "basicForm": "一時間",
+      "kanji": "一時間",
+      "reading": "いちじかん",
+      "romaji": "ichijikan",
+      "aliases": [
+        "いちじかん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "une heure"
+      ],
+      "meaningEn": [
+        "one hour"
+      ]
+    },
+    {
+      "word": "一人",
+      "basicForm": "一人",
+      "kanji": "一人",
+      "reading": "ひとり",
+      "romaji": "hitori",
+      "aliases": [
+        "ひとり"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "une personne",
+        "seul"
+      ],
+      "meaningEn": [
+        "one person",
+        "alone"
+      ]
+    },
+    {
+      "word": "階段",
+      "basicForm": "階段",
+      "kanji": "階段",
+      "reading": "かいだん",
+      "romaji": "kaidan",
+      "aliases": [
+        "かいだん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "escalier"
+      ],
+      "meaningEn": [
+        "stairs",
+        "staircase"
+      ],
+      "displayByJlpt": {
+        "N3": "かいだん"
+      }
+    },
+    {
+      "word": "顔",
+      "basicForm": "顔",
+      "kanji": "顔",
+      "reading": "かお",
+      "romaji": "kao",
+      "aliases": [
+        "かお"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "visage"
+      ],
+      "meaningEn": [
+        "face"
+      ],
+      "displayByJlpt": {
+        "N4": "かお"
+      }
+    },
+    {
+      "word": "箱",
+      "basicForm": "箱",
+      "kanji": "箱",
+      "reading": "はこ",
+      "romaji": "hako",
+      "aliases": [
+        "はこ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "boîte"
+      ],
+      "meaningEn": [
+        "box"
+      ],
+      "displayByJlpt": {
+        "N4": "はこ"
+      }
+    },
+    {
+      "word": "村",
+      "basicForm": "村",
+      "kanji": "村",
+      "reading": "むら",
+      "romaji": "mura",
+      "aliases": [
+        "むら"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "village"
+      ],
+      "meaningEn": [
+        "village"
+      ],
+      "displayByJlpt": {
+        "N3": "むら"
+      }
+    },
+    {
+      "word": "石",
+      "basicForm": "石",
+      "kanji": "石",
+      "reading": "いし",
+      "romaji": "ishi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "pierre",
+        "caillou"
+      ],
+      "meaningEn": [
+        "stone",
+        "rock"
+      ],
+      "displayByJlpt": {
+        "N4": "いし"
+      }
+    },
+    {
+      "word": "金",
+      "basicForm": "金",
+      "kanji": "金",
+      "reading": "きん",
+      "romaji": "kin",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "or (métal)"
+      ],
+      "meaningEn": [
+        "gold"
+      ]
+    },
+    {
+      "word": "銀",
+      "basicForm": "銀",
+      "kanji": "銀",
+      "reading": "ぎん",
+      "romaji": "gin",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "argent (métal)"
+      ],
+      "meaningEn": [
+        "silver"
+      ],
+      "displayByJlpt": {
+        "N5": "ぎん"
+      }
+    },
+    {
+      "word": "緑",
+      "basicForm": "緑",
+      "kanji": "緑",
+      "reading": "みどり",
+      "romaji": "midori",
+      "aliases": [
+        "みどり"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "vert",
+        "verdure"
+      ],
+      "meaningEn": [
+        "green",
+        "greenery"
+      ],
+      "displayByJlpt": {
+        "N3": "みどり"
+      }
+    },
+    {
+      "word": "黄色",
+      "basicForm": "黄色",
+      "kanji": "黄色",
+      "reading": "きいろ",
+      "romaji": "kiiro",
+      "aliases": [
+        "きいろ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "jaune"
+      ],
+      "meaningEn": [
+        "yellow"
+      ],
+      "displayByJlpt": {
+        "N5": "きいろ",
+        "N3": "き色"
+      }
+    },
+    {
+      "word": "重い",
+      "basicForm": "重い",
+      "kanji": "重い",
+      "reading": "おもい",
+      "romaji": "omoi",
+      "aliases": [
+        "おもい"
+      ],
+      "pos": "Adjectif en -i",
+      "jlpt": "N5",
+      "meaningFr": [
+        "lourd"
+      ],
+      "meaningEn": [
+        "heavy"
+      ],
+      "displayByJlpt": {
+        "N5": "おもい"
+      }
+    },
+    {
+      "word": "弱い",
+      "basicForm": "弱い",
+      "kanji": "弱い",
+      "reading": "よわい",
+      "romaji": "yowai",
+      "aliases": [
+        "よわい"
+      ],
+      "pos": "Adjectif en -i",
+      "jlpt": "N5",
+      "meaningFr": [
+        "faible"
+      ],
+      "meaningEn": [
+        "weak"
+      ],
+      "displayByJlpt": {
+        "N3": "よわい"
+      }
+    },
+    {
+      "word": "汚い",
+      "basicForm": "汚い",
+      "kanji": "汚い",
+      "reading": "きたない",
+      "romaji": "kitanai",
+      "aliases": [
+        "きたない"
+      ],
+      "pos": "Adjectif en -i",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sale"
+      ],
+      "meaningEn": [
+        "dirty"
+      ],
+      "displayByJlpt": {
+        "N3": "きたない"
+      }
+    },
+    {
+      "word": "お腹",
+      "basicForm": "お腹",
+      "kanji": "お腹",
+      "reading": "おなか",
+      "romaji": "onaka",
+      "aliases": [
+        "おなか"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "ventre",
+        "estomac"
+      ],
+      "meaningEn": [
+        "stomach",
+        "belly"
+      ],
+      "displayByJlpt": {
+        "N4": "おなか"
+      }
+    },
+    {
+      "word": "お皿",
+      "basicForm": "お皿",
+      "kanji": "お皿",
+      "reading": "おさら",
+      "romaji": "osara",
+      "aliases": [
+        "おさら"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "assiette"
+      ],
+      "meaningEn": [
+        "plate",
+        "dish"
+      ],
+      "displayByJlpt": {
+        "N3": "おさら"
+      }
+    },
+    {
+      "word": "お米",
+      "basicForm": "お米",
+      "kanji": "お米",
+      "reading": "おこめ",
+      "romaji": "okome",
+      "aliases": [
+        "おこめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "riz (cru)"
+      ],
+      "meaningEn": [
+        "uncooked rice"
+      ],
+      "displayByJlpt": {
+        "N4": "おこめ"
+      }
+    },
+    {
+      "word": "交番",
+      "basicForm": "交番",
+      "kanji": "交番",
+      "reading": "こうばん",
+      "romaji": "kouban",
+      "aliases": [
+        "こうばん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "poste de police"
+      ],
+      "meaningEn": [
+        "police box"
+      ],
+      "displayByJlpt": {
+        "N4": "こうばん"
+      }
+    },
+    {
+      "word": "豚",
+      "basicForm": "豚",
+      "kanji": "豚",
+      "reading": "ぶた",
+      "romaji": "buta",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "cochon",
+        "porc"
+      ],
+      "meaningEn": [
+        "pig"
+      ],
+      "displayByJlpt": {
+        "N2": "ぶた"
+      }
+    },
+    {
+      "word": "馬",
+      "basicForm": "馬",
+      "kanji": "馬",
+      "reading": "うま",
+      "romaji": "uma",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "cheval"
+      ],
+      "meaningEn": [
+        "horse"
+      ],
+      "displayByJlpt": {
+        "N4": "うま"
+      }
+    },
+    {
+      "word": "子犬",
+      "basicForm": "子犬",
+      "kanji": "子犬",
+      "reading": "こいぬ",
+      "romaji": "koinu",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "chiot"
+      ],
+      "meaningEn": [
+        "puppy"
+      ],
+      "displayByJlpt": {
+        "N5": "子いぬ"
+      }
+    },
+    {
+      "word": "青空",
+      "basicForm": "青空",
+      "kanji": "青空",
+      "reading": "あおぞら",
+      "romaji": "aozora",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "ciel bleu"
+      ],
+      "meaningEn": [
+        "blue sky"
+      ],
+      "displayByJlpt": {
+        "N5": "あおぞら"
+      }
+    },
+    {
+      "word": "左側",
+      "basicForm": "左側",
+      "kanji": "左側",
+      "reading": "ひだりがわ",
+      "romaji": "hidarigawa",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "côté gauche"
+      ],
+      "meaningEn": [
+        "left side"
+      ],
+      "displayByJlpt": {
+        "N4": "左がわ"
+      }
+    },
+    {
+      "word": "右側",
+      "basicForm": "右側",
+      "kanji": "右側",
+      "reading": "みぎがわ",
+      "romaji": "migigawa",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "côté droit"
+      ],
+      "meaningEn": [
+        "right side"
+      ],
+      "displayByJlpt": {
+        "N4": "右がわ"
+      }
+    },
+    {
+      "word": "呼ぶ",
+      "basicForm": "呼ぶ",
+      "kanji": "呼ぶ",
+      "reading": "よぶ",
+      "romaji": "yobu",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "appeler",
+        "inviter"
+      ],
+      "meaningEn": [
+        "to call",
+        "to invite"
+      ],
+      "displayByJlpt": {
+        "N4": "よぶ"
+      }
+    },
+    {
+      "word": "登る",
+      "basicForm": "登る",
+      "kanji": "登る",
+      "reading": "のぼる",
+      "romaji": "noboru",
+      "aliases": [
+        "のぼる"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "grimper",
+        "monter"
+      ],
+      "meaningEn": [
+        "to climb"
+      ],
+      "displayByJlpt": {
+        "N4": "のぼる"
+      }
+    },
+    {
+      "word": "死ぬ",
+      "basicForm": "死ぬ",
+      "kanji": "死ぬ",
+      "reading": "しぬ",
+      "romaji": "shinu",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "mourir"
+      ],
+      "meaningEn": [
+        "to die"
+      ],
+      "displayByJlpt": {
+        "N5": "しぬ"
+      }
+    },
+    {
+      "word": "引く",
+      "basicForm": "引く",
+      "kanji": "引く",
+      "reading": "ひく",
+      "romaji": "hiku",
+      "pos": "Verbe Godan",
+      "jlpt": "N5",
+      "meaningFr": [
+        "tirer"
+      ],
+      "meaningEn": [
+        "to pull"
+      ],
+      "displayByJlpt": {
+        "N4": "ひく"
+      }
+    },
+    {
+      "word": "味",
+      "basicForm": "味",
+      "kanji": "味",
+      "reading": "あじ",
+      "romaji": "aji",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "goût",
+        "saveur"
+      ],
+      "meaningEn": [
+        "taste",
+        "flavor"
+      ],
+      "displayByJlpt": {
+        "N5": "あじ"
+      }
+    },
+    {
+      "word": "土",
+      "basicForm": "土",
+      "kanji": "土",
+      "reading": "つち",
+      "romaji": "tsuchi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "terre",
+        "sol"
+      ],
+      "meaningEn": [
+        "earth",
+        "soil"
+      ]
+    },
+    {
+      "word": "米",
+      "basicForm": "米",
+      "kanji": "米",
+      "reading": "こめ",
+      "romaji": "kome",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "riz"
+      ],
+      "meaningEn": [
+        "rice"
+      ],
+      "displayByJlpt": {
+        "N4": "こめ"
+      }
+    },
+    {
+      "word": "先",
+      "basicForm": "先",
+      "kanji": "先",
+      "reading": "さき",
+      "romaji": "saki",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "avant",
+        "en premier"
+      ],
+      "meaningEn": [
+        "ahead",
+        "first",
+        "previous"
+      ]
+    },
+    {
+      "word": "文字",
+      "basicForm": "文字",
+      "kanji": "文字",
+      "reading": "もじ",
+      "romaji": "moji",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "caractère",
+        "lettre"
+      ],
+      "meaningEn": [
+        "character",
+        "letter"
+      ],
+      "displayByJlpt": {
+        "N5": "もじ"
+      }
+    },
+    {
+      "word": "図書室",
+      "basicForm": "図書室",
+      "kanji": "図書室",
+      "reading": "としょしつ",
+      "romaji": "toshoshitsu",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "salle de lecture",
+        "bibliothèque"
+      ],
+      "meaningEn": [
+        "reading room",
+        "library room"
+      ],
+      "displayByJlpt": {
+        "N5": "としょしつ"
       }
     }
   ]

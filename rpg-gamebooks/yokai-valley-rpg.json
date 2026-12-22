@@ -89,7 +89,7 @@
       "titleFr": "Chapitre 1 : Le Torii Brumeux et l'Ancien Sentier",
       "titleEn": "Chapter 1: The Misty Torii and the Old Path",
       "imageUrl": "images/rpg_samurai_valley_cover_1794511159348.jpg",
-      "text": "{朝早|あさはや}く、あなたは {深|ふか}い きりに つつまれた {山|やま}の {道|みち}の {入口|いりぐち}に {着|つ}きました。\n{赤|あか}い {鳥居|とりい}の {前|まえ}には、{古|ふる}い {石|いし}の {明|あ}かりと {二|ふた}つの {道|みち}が あります。\nむらの {人|ひと}の {話|はなし}では、この たにの おくに ある {神社|じんじゃ}に すごい かたなが {眠|ねむ}って います。\nしかし、{道|みち}には {危険|きけん}な わなや {恐|おそ}ろしい おにが いるそうです。\n{右|みぎ}の {道|みち}は あたたかい {明|あ}かりが {見|み}える {小|ちい}さな {家|いえ}へ {続|つづ}いて います。\n{左|ひだり}の {道|みち}は {静|しず}かで {古|ふる}い たけの はやしの {建物|たてもの}へ {続|つづ}いて います。",
+      "text": "{朝早|あさはや}く、あなたは {深|ふか}い きりに つつまれた {山|やま}の {道|みち}の {入口|いりぐち}に {着|つ}きました。\n{赤|あか}い {鳥居|とりい}の {前|まえ}には、{古|ふる}い {石|いし}の {明|あ}かりと {二|ふた}つの {道|みち}が あります。\n{村|むら}の {人|ひと}の {話|はなし}では、この たにの おくに ある {神社|じんじゃ}に すごい {刀|かたな}が {眠|ねむ}って います。\nしかし、{道|みち}には {危険|きけん}な わなや {恐|おそ}ろしい {鬼|おに}が いるそうです。\n{右|みぎ}の {道|みち}は {温|あたた}かい {明|あ}かりが {見|み}える {小|ちい}さな {家|いえ}へ {続|つづ}いて います。\n{左|ひだり}の {道|みち}は {静|しず}かで {古|ふる}い {竹|たけ}の はやしの {建物|たてもの}へ {続|つづ}いて います。",
       "translationsFr": [
         "Tôt le matin, vous arrivez à l'entrée d'un sentier de montagne enveloppé d'une brume épaisse.",
         "Devant le torii rouge se trouvent une vieille lanterne de pierre et deux chemins.",
@@ -135,7 +135,7 @@
         },
         {
           "id": "choice_go_bamboo",
-          "textJa": "左の たけの はやしへ まっすぐ 進む",
+          "textJa": "左の たけの はやしへ 真っ直ぐ 進む",
           "textFr": "Avancer directement vers le bois de bambous à gauche",
           "textEn": "Walk straight toward the bamboo grove on the left",
           "targetChapterId": "node_bamboo_ruins",
@@ -206,7 +206,7 @@
       "titleJa": "三：山の 店の 親切な 商人",
       "titleFr": "Chapitre 3 : Le Marchand Bienveillant",
       "titleEn": "Chapter 3: The Kindly Mountain Merchant",
-      "text": "{小|ちい}さな {山|やま}の {店|みせ}に {入|はい}ると、{優|やさ}しい おじいさんが あたたかい お{茶|ちゃ}を いれて いました。\n「いらっしゃい、{若|わか}い {旅|たび}の {人|ひと}。これから たにの おくへ {行|い}くのかい？」\nつくえの {上|うえ}には {鋭|するど}い てつの かたなと、{元気|げんき}に なる {薬|くすり}が ならんで います。\n「おには とても {強|つよ}いから、いい {道具|どうぐ}を {持|も}って {行|い}くといいよ。」",
+      "text": "{小|ちい}さな {山|やま}の {店|みせ}に {入|はい}ると、{優|やさ}しい おじいさんが {温|あたた}かい お{茶|ちゃ}を {入|い}れて いました。\n「いらっしゃい、{若|わか}い {旅|たび}の {人|ひと}。これから たにの おくへ {行|い}くのかい？」\n{机|つくえ}の {上|うえ}には {鋭|するど}い てつの かたなと、{元気|げんき}に なる {薬|くすり}が {並|なら}んで います。\n「{鬼|おに}は とても {強|つよ}いから、いい {道具|どうぐ}を {持|も}って {行|い}くといいよ。」",
       "translationsFr": [
         "En entrant dans la petite boutique de montagne, un aimable vieil homme prépare du thé chaud.",
         "« Bienvenue, jeune voyageur. Vas-tu donc t'aventurer au fond de la vallée ? »",
@@ -281,7 +281,7 @@
         },
         {
           "id": "choice_hut_to_spring",
-          "textJa": "山の ほそい 道を 歩いて、きれいな いずみへ 向かう",
+          "textJa": "山の ほそい 道を 歩いて、綺麗な いずみへ 向かう",
           "textFr": "Prendre l'étroit sentier de montagne vers la source claire",
           "textEn": "Take the narrow mountain path toward the clear spring",
           "targetChapterId": "node_spring",
@@ -297,7 +297,7 @@
       "titleFr": "Chapitre 4 : Les Ruines de Bambou et le Piège",
       "titleEn": "Chapter 4: The Bamboo Ruins & Ancient Trap",
       "imageUrl": "images/rpg_bamboo_ruins_trap_1794511159745.jpg",
-      "text": "{高|たか}い たけが {空|そら}を かくす {古|ふる}い {建物|たてもの}に {入|はい}りました。\n{突然|とつぜん}、あしの {下|した}の {石|いし}が {小|ちい}さな {音|おと}を {立|た}てました！\nかべの あなから {鋭|するど}い たけが {急|きゅう}に {飛|と}び{出|だ}して きます。\nはやく {体|からだ}を {動|うご}かして、{危険|きけん}を さけなければ なりません！",
+      "text": "{高|たか}い {竹|たけ}が {空|そら}を かくす {古|ふる}い {建物|たてもの}に {入|はい}りました。\n{突然|とつぜん}、あしの {下|した}の {石|いし}が {小|ちい}さな {音|おと}を {立|た}てました！\nかべの あなから {鋭|するど}い {竹|たけ}が {急|きゅう}に {飛|と}び{出|だ}して きます。\nはやく {体|からだ}を {動|うご}かして、{危険|きけん}を さけなければ なりません！",
       "translationsFr": [
         "Vous pénétrez dans de vieux bâtiments où de grands bambous cachent le ciel.",
         "Soudain, une pierre sous votre pied émet un petit son inquiétant !",
@@ -330,14 +330,14 @@
       "choices": [
         {
           "id": "choice_ruins_to_spring",
-          "textJa": "もりの きれいな いずみへ 歩いて 休む",
+          "textJa": "もりの 綺麗な いずみへ 歩いて 休む",
           "textFr": "Marcher vers la source claire de la forêt pour vous reposer",
           "textEn": "Walk toward the clear forest spring to catch your breath",
           "targetChapterId": "node_spring"
         },
         {
           "id": "choice_ruins_to_bridge",
-          "textJa": "急いで 赤い おにが 待つ 赤い はしへ 向かう",
+          "textJa": "急いで 赤い おにが 待つ 赤い 橋へ 向かう",
           "textFr": "Foncer directement vers le pont rouge où attend l'Oni",
           "textEn": "Rush straight toward the red bridge where the Oni waits",
           "targetChapterId": "node_oni_bridge"
@@ -350,7 +350,7 @@
       "titleJa": "五：きれいな いずみと 悪い たぬき",
       "titleFr": "Chapitre 5 : La Source Claire et le Tanuki Brigand",
       "titleEn": "Chapter 5: The Clear Spring & Wicked Tanuki",
-      "text": "もりの おくで、{冷|つめ}たくて {綺麗|きれい}な {水|みず}が {出|で}る いずみを {見|み}つけました。\n{水|みず}を {飲|の}もうと した {時|とき}、{木|き}の {後|うし}ろから {大|おお}きな {狸|たぬき}が {飛|と}び{出|だ}しました！\n「{待|ま}て！ここは ぼくの いずみだぞ！お{金|かね}を {置|お}いて いけ！」\n{悪|わる}い {狸|たぬき}が {木|き}の ぼうを {持|も}って {向|む}かって きます。",
+      "text": "{森|もり}の おくで、{冷|つめ}たくて {綺麗|きれい}な {水|みず}が {出|で}る いずみを {見|み}つけました。\n{水|みず}を {飲|の}もうと した {時|とき}、{木|き}の {後|うし}ろから {大|おお}きな {狸|たぬき}が {飛|と}び{出|だ}しました！\n「{待|ま}て！ここは {僕|ぼく}の いずみだぞ！お{金|かね}を {置|お}いて いけ！」\n{悪|わる}い {狸|たぬき}が {木|き}の ぼうを {持|も}って {向|む}かって きます。",
       "translationsFr": [
         "Au cœur de la forêt, vous découvrez une source limpide d'eau fraîche.",
         "Au moment où vous voulez boire, un gros tanuki surgit de derrière un arbre !",
@@ -402,7 +402,7 @@
       "choices": [
         {
           "id": "choice_spring_to_bridge",
-          "textJa": "いずみの 水で きずを なおして、赤い はしへ 向かう",
+          "textJa": "いずみの 水で きずを なおして、赤い 橋へ 向かう",
           "textFr": "Soigner vos blessures avec l'eau de la source (+5 PV) et marcher vers le pont rouge",
           "textEn": "Heal your wounds with the spring water (+5 HP) and head to the red bridge",
           "targetChapterId": "node_oni_bridge"
@@ -416,7 +416,7 @@
       "titleFr": "Chapitre 6 : Le Pont Rouge et le Gardien Oni",
       "titleEn": "Chapter 6: The Red Bridge & The Strong Red Oni",
       "imageUrl": "images/rpg_oni_guardian_1794511160073.jpg",
-      "text": "きりの {向|む}こうに、{川|かわ}を {渡|わた}る {美|うつく}しい {赤|あか}い はしが {現|あらわ}れました。\nはしの まんなかには、{大|おお}きな てつの ぼうを {持|も}った {赤|あか}い おにが {立|た}って います。\n「よく ここまで {来|き}たな、{若|わか}い {人|ひと}よ。しかし、ここから {先|さき}は {通|とお}さない！」\n{赤|あか}い おにの {目|め}が {赤|あか}く {光|ひか}り、はげしい {戦|たたか}いが {始|はじ}まろうと して います！",
+      "text": "きりの {向|む}こうに、{川|かわ}を {渡|わた}る {美|うつく}しい {赤|あか}い {橋|はし}が {現|あらわ}れました。\n{橋|はし}の {真|ま}ん{中|なか}には、{大|おお}きな てつの ぼうを {持|も}った {赤|あか}い {鬼|おに}が {立|た}って います。\n「よく ここまで {来|き}たな、{若|わか}い {人|ひと}よ。しかし、ここから {先|さき}は {通|とお}さない！」\n{赤|あか}い {鬼|おに}の {目|め}が {赤|あか}く {光|ひか}り、{激|はげ}しい {戦|たたか}いが {始|はじ}まろうと して います！",
       "translationsFr": [
         "Au-delà de la brume apparaît un magnifique pont rouge enjambant la rivière.",
         "Au milieu du pont se dresse un redoutable Oni rouge armé d'une immense massue de fer.",
@@ -464,7 +464,7 @@
       "choices": [
         {
           "id": "choice_enter_shrine",
-          "textJa": "はしを 渡って、神社の とを 開く",
+          "textJa": "橋を 渡って、神社の とを 開く",
           "textFr": "Traverser le pont victorieusement et ouvrir la porte du sanctuaire",
           "textEn": "Cross the bridge in triumph and open the shrine door",
           "targetChapterId": "node_sacred_shrine"
@@ -478,7 +478,7 @@
       "titleFr": "Chapitre Final : Le Sanctuaire de Lumière et le Sabre Sacré",
       "titleEn": "Final Chapter: The Sunlit Shrine & Sacred Katana",
       "imageUrl": "images/rpg_sacred_katana_shrine_1794511160490.jpg",
-      "text": "{赤|あか}い おにを {倒|たお}した あと、{深|ふか}い きりは {静|しず}かに {晴|は}れて いきました。\n{美|うつく}しい {光|ひかり}が {入|はい}る {神社|じんじゃ}の まんなかに、すごい かたなが かがやいて います。\nあなたは お{礼|れい}の {気持|きも}ちで、その かたなに さわりました。あたたかい {力|ちから}が {体|からだ}に {広|ひろ}がります。\nそして、{若|わか}い けんたの {冒険|ぼうけん}は {見事|みごと}な {勝|か}ちで {終|お}わりました！",
+      "text": "{赤|あか}い {鬼|おに}を {倒|たお}した あと、{深|ふか}い きりは {静|しず}かに {晴|は}れて いきました。\n{美|うつく}しい {光|ひかり}が {入|はい}る {神社|じんじゃ}の {真|ま}ん{中|なか}に、すごい {刀|かたな}が かがやいて います。\nあなたは お{礼|れい}の {気持|きも}ちで、その かたなに さわりました。{温|あたた}かい {力|ちから}が {体|からだ}に {広|ひろ}がります。\nそして、{若|わか}い けんたの {冒険|ぼうけん}は {見事|みごと}な {勝|か}ちで {終|お}わりました！",
       "translationsFr": [
         "Après avoir vaincu l'Oni rouge, la brume épaisse se dissipe paisiblement.",
         "Au centre du sanctuaire où pénètre une magnifique lumière brille un sabre prodigieux.",
