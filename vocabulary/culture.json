@@ -634,6 +634,69 @@
       "displayByJlpt": {
         "N4": "ゆき女"
       }
+    },
+    {
+      "word": "十二支",
+      "basicForm": "十二支",
+      "kanji": "十二支",
+      "reading": "じゅうにし",
+      "romaji": "juunishi",
+      "aliases": [
+        "じゅうにし"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "les douze animaux du zodiaque japonais"
+      ],
+      "meaningEn": [
+        "the twelve Japanese zodiac animals"
+      ],
+      "displayByJlpt": {
+        "N4": "十二し"
+      }
+    },
+    {
+      "word": "龍",
+      "basicForm": "龍",
+      "kanji": "龍",
+      "reading": "りゅう",
+      "romaji": "ryuu",
+      "aliases": [
+        "りゅう"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "dragon"
+      ],
+      "meaningEn": [
+        "dragon"
+      ],
+      "displayByJlpt": {
+        "N2": "りゅう"
+      }
+    },
+    {
+      "word": "猪",
+      "basicForm": "猪",
+      "kanji": "猪",
+      "reading": "いのしし",
+      "romaji": "inoshishi",
+      "aliases": [
+        "いのしし"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "sanglier"
+      ],
+      "meaningEn": [
+        "wild boar"
+      ],
+      "displayByJlpt": {
+        "N2": "いのしし"
+      }
     }
   ]
 }

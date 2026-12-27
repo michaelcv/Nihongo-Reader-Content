@@ -9419,6 +9419,390 @@
       "displayByJlpt": {
         "N5": "としょしつ"
       }
+    },
+    {
+      "word": "一月",
+      "basicForm": "一月",
+      "kanji": "一月",
+      "reading": "いちがつ",
+      "romaji": "ichigatsu",
+      "aliases": [
+        "いちがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "janvier"
+      ],
+      "meaningEn": [
+        "January"
+      ]
+    },
+    {
+      "word": "一年",
+      "basicForm": "一年",
+      "kanji": "一年",
+      "reading": "いちねん",
+      "romaji": "ichinen",
+      "aliases": [
+        "いちねん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "un an",
+        "une année"
+      ],
+      "meaningEn": [
+        "one year"
+      ]
+    },
+    {
+      "word": "二日",
+      "basicForm": "二日",
+      "kanji": "二日",
+      "reading": "ふつか",
+      "romaji": "futsuka",
+      "aliases": [
+        "ふつか"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le 2 du mois",
+        "deux jours"
+      ],
+      "meaningEn": [
+        "2nd of the month",
+        "two days"
+      ]
+    },
+    {
+      "word": "牛",
+      "basicForm": "牛",
+      "kanji": "牛",
+      "reading": "うし",
+      "romaji": "ushi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "bœuf",
+        "vache"
+      ],
+      "meaningEn": [
+        "ox",
+        "cow"
+      ],
+      "displayByJlpt": {
+        "N5": "うし"
+      }
+    },
+    {
+      "word": "鶏",
+      "basicForm": "鶏",
+      "kanji": "鶏",
+      "reading": "にわとり",
+      "romaji": "niwatori",
+      "aliases": [
+        "にわとり"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "coq",
+        "poule"
+      ],
+      "meaningEn": [
+        "rooster",
+        "chicken"
+      ],
+      "displayByJlpt": {
+        "N2": "にわとり"
+      }
+    },
+    {
+      "word": "匹",
+      "basicForm": "匹",
+      "kanji": "匹",
+      "reading": "ひき",
+      "romaji": "hiki",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "compteur pour petits animaux"
+      ],
+      "meaningEn": [
+        "counter for small animals"
+      ],
+      "displayByJlpt": {
+        "N3": "ひき"
+      }
+    },
+    {
+      "word": "一番目",
+      "basicForm": "一番目",
+      "kanji": "一番目",
+      "reading": "いちばんめ",
+      "romaji": "ichibanme",
+      "aliases": [
+        "いちばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le premier",
+        "en première place"
+      ],
+      "meaningEn": [
+        "first",
+        "number one"
+      ],
+      "displayByJlpt": {
+        "N5": "一ばんめ",
+        "N4": "一ばん目"
+      }
+    },
+    {
+      "word": "二番目",
+      "basicForm": "二番目",
+      "kanji": "二番目",
+      "reading": "にばんめ",
+      "romaji": "nibanme",
+      "aliases": [
+        "にばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le deuxième"
+      ],
+      "meaningEn": [
+        "second"
+      ],
+      "displayByJlpt": {
+        "N5": "二ばんめ",
+        "N4": "二ばん目"
+      }
+    },
+    {
+      "word": "三番目",
+      "basicForm": "三番目",
+      "kanji": "三番目",
+      "reading": "さんばんめ",
+      "romaji": "sanbanme",
+      "aliases": [
+        "さんばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le troisième"
+      ],
+      "meaningEn": [
+        "third"
+      ],
+      "displayByJlpt": {
+        "N5": "三ばんめ",
+        "N4": "三ばん目"
+      }
+    },
+    {
+      "word": "四番目",
+      "basicForm": "四番目",
+      "kanji": "四番目",
+      "reading": "よんばんめ",
+      "romaji": "yonbanme",
+      "aliases": [
+        "よんばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le quatrième"
+      ],
+      "meaningEn": [
+        "fourth"
+      ],
+      "displayByJlpt": {
+        "N5": "四ばんめ",
+        "N4": "四ばん目"
+      }
+    },
+    {
+      "word": "五番目",
+      "basicForm": "五番目",
+      "kanji": "五番目",
+      "reading": "ごばんめ",
+      "romaji": "gobanme",
+      "aliases": [
+        "ごばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le cinquième"
+      ],
+      "meaningEn": [
+        "fifth"
+      ],
+      "displayByJlpt": {
+        "N5": "五ばんめ",
+        "N4": "五ばん目"
+      }
+    },
+    {
+      "word": "六番目",
+      "basicForm": "六番目",
+      "kanji": "六番目",
+      "reading": "ろくばんめ",
+      "romaji": "rokubanme",
+      "aliases": [
+        "ろくばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le sixième"
+      ],
+      "meaningEn": [
+        "sixth"
+      ],
+      "displayByJlpt": {
+        "N5": "六ばんめ",
+        "N4": "六ばん目"
+      }
+    },
+    {
+      "word": "七番目",
+      "basicForm": "七番目",
+      "kanji": "七番目",
+      "reading": "ななばんめ",
+      "romaji": "nanabanme",
+      "aliases": [
+        "ななばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le septième"
+      ],
+      "meaningEn": [
+        "seventh"
+      ],
+      "displayByJlpt": {
+        "N5": "七ばんめ",
+        "N4": "七ばん目"
+      }
+    },
+    {
+      "word": "八番目",
+      "basicForm": "八番目",
+      "kanji": "八番目",
+      "reading": "はちばんめ",
+      "romaji": "hachibanme",
+      "aliases": [
+        "はちばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le huitième"
+      ],
+      "meaningEn": [
+        "eighth"
+      ],
+      "displayByJlpt": {
+        "N5": "八ばんめ",
+        "N4": "八ばん目"
+      }
+    },
+    {
+      "word": "九番目",
+      "basicForm": "九番目",
+      "kanji": "九番目",
+      "reading": "きゅうばんめ",
+      "romaji": "kyuubanme",
+      "aliases": [
+        "きゅうばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le neuvième"
+      ],
+      "meaningEn": [
+        "ninth"
+      ],
+      "displayByJlpt": {
+        "N5": "九ばんめ",
+        "N4": "九ばん目"
+      }
+    },
+    {
+      "word": "十番目",
+      "basicForm": "十番目",
+      "kanji": "十番目",
+      "reading": "じゅうばんめ",
+      "romaji": "juubanme",
+      "aliases": [
+        "じゅうばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le dixième"
+      ],
+      "meaningEn": [
+        "tenth"
+      ],
+      "displayByJlpt": {
+        "N5": "十ばんめ",
+        "N4": "十ばん目"
+      }
+    },
+    {
+      "word": "十一番目",
+      "basicForm": "十一番目",
+      "kanji": "十一番目",
+      "reading": "じゅういちばんめ",
+      "romaji": "juuichibanme",
+      "aliases": [
+        "じゅういちばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le onzième"
+      ],
+      "meaningEn": [
+        "eleventh"
+      ],
+      "displayByJlpt": {
+        "N5": "十一ばんめ",
+        "N4": "十一ばん目"
+      }
+    },
+    {
+      "word": "十二番目",
+      "basicForm": "十二番目",
+      "kanji": "十二番目",
+      "reading": "じゅうにばんめ",
+      "romaji": "juunibanme",
+      "aliases": [
+        "じゅうにばんめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le douzième"
+      ],
+      "meaningEn": [
+        "twelfth"
+      ],
+      "displayByJlpt": {
+        "N5": "十二ばんめ",
+        "N4": "十二ばん目"
+      }
     }
   ]
 }

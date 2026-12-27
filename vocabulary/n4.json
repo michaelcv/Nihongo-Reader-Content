@@ -6521,6 +6521,353 @@
       "displayByJlpt": {
         "N2": "かめ"
       }
+    },
+    {
+      "word": "順番",
+      "basicForm": "順番",
+      "kanji": "順番",
+      "reading": "じゅんばん",
+      "romaji": "junban",
+      "aliases": [
+        "じゅんばん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "ordre",
+        "tour"
+      ],
+      "meaningEn": [
+        "order",
+        "turn"
+      ],
+      "displayByJlpt": {
+        "N4": "じゅんばん",
+        "N3": "じゅん番"
+      }
+    },
+    {
+      "word": "世界中",
+      "basicForm": "世界中",
+      "kanji": "世界中",
+      "reading": "せかいじゅう",
+      "romaji": "sekaijuu",
+      "aliases": [
+        "せかいじゅう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "dans le monde entier"
+      ],
+      "meaningEn": [
+        "all over the world"
+      ],
+      "displayByJlpt": {
+        "N5": "せかい中"
+      }
+    },
+    {
+      "word": "背中",
+      "basicForm": "背中",
+      "kanji": "背中",
+      "reading": "せなか",
+      "romaji": "senaka",
+      "aliases": [
+        "せなか"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "dos"
+      ],
+      "meaningEn": [
+        "back (body)"
+      ],
+      "displayByJlpt": {
+        "N4": "せ中"
+      }
+    },
+    {
+      "word": "神様",
+      "basicForm": "神様",
+      "kanji": "神様",
+      "reading": "かみさま",
+      "romaji": "kamisama",
+      "aliases": [
+        "かみさま"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "dieu",
+        "divinité"
+      ],
+      "meaningEn": [
+        "god",
+        "deity"
+      ],
+      "displayByJlpt": {
+        "N4": "かみさま"
+      }
+    },
+    {
+      "word": "嘘",
+      "basicForm": "嘘",
+      "kanji": "嘘",
+      "reading": "うそ",
+      "romaji": "uso",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "mensonge"
+      ],
+      "meaningEn": [
+        "lie"
+      ],
+      "displayByJlpt": {
+        "N2": "うそ"
+      }
+    },
+    {
+      "word": "喧嘩",
+      "basicForm": "喧嘩",
+      "kanji": "喧嘩",
+      "reading": "けんか",
+      "romaji": "kenka",
+      "aliases": [
+        "けんか"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "N4",
+      "meaningFr": [
+        "dispute",
+        "querelle"
+      ],
+      "meaningEn": [
+        "quarrel",
+        "fight"
+      ],
+      "displayByJlpt": {
+        "N2": "けんか"
+      }
+    },
+    {
+      "word": "仲直り",
+      "basicForm": "仲直り",
+      "kanji": "仲直り",
+      "reading": "なかなおり",
+      "romaji": "nakanaori",
+      "aliases": [
+        "なかなおり"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "N4",
+      "meaningFr": [
+        "réconciliation"
+      ],
+      "meaningEn": [
+        "reconciliation",
+        "making peace"
+      ],
+      "displayByJlpt": {
+        "N4": "なかなおり",
+        "N3": "なか直り"
+      }
+    },
+    {
+      "word": "仲良く",
+      "basicForm": "仲良く",
+      "kanji": "仲良く",
+      "reading": "なかよく",
+      "romaji": "nakayoku",
+      "aliases": [
+        "なかよく"
+      ],
+      "pos": "Adverbe",
+      "jlpt": "N4",
+      "meaningFr": [
+        "en bonne entente",
+        "en amis"
+      ],
+      "meaningEn": [
+        "amicably",
+        "in harmony"
+      ],
+      "displayByJlpt": {
+        "N4": "なかよく",
+        "N3": "なか良く"
+      }
+    },
+    {
+      "word": "追いかける",
+      "basicForm": "追いかける",
+      "kanji": "追いかける",
+      "reading": "おいかける",
+      "romaji": "oikakeru",
+      "aliases": [
+        "おいかける"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "poursuivre",
+        "courir après"
+      ],
+      "meaningEn": [
+        "to chase after"
+      ],
+      "displayByJlpt": {
+        "N4": "おいかける"
+      }
+    },
+    {
+      "word": "通り過ぎる",
+      "basicForm": "通り過ぎる",
+      "kanji": "通り過ぎる",
+      "reading": "とおりすぎる",
+      "romaji": "toorisugiru",
+      "aliases": [
+        "とおりすぎる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "dépasser",
+        "passer devant sans s'arrêter"
+      ],
+      "meaningEn": [
+        "to pass by",
+        "to go past"
+      ],
+      "displayByJlpt": {
+        "N5": "とおりすぎる",
+        "N4": "通りすぎる"
+      }
+    },
+    {
+      "word": "飛び出す",
+      "basicForm": "飛び出す",
+      "kanji": "飛び出す",
+      "reading": "とびだす",
+      "romaji": "tobidasu",
+      "aliases": [
+        "とびだす"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "bondir hors de",
+        "jaillir"
+      ],
+      "meaningEn": [
+        "to jump out",
+        "to dash out"
+      ],
+      "displayByJlpt": {
+        "N4": "とび出す"
+      }
+    },
+    {
+      "word": "鼠",
+      "basicForm": "鼠",
+      "kanji": "鼠",
+      "reading": "ねずみ",
+      "romaji": "nezumi",
+      "aliases": [
+        "ねずみ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "souris",
+        "rat"
+      ],
+      "meaningEn": [
+        "mouse",
+        "rat"
+      ],
+      "displayByJlpt": {
+        "N2": "ねずみ"
+      }
+    },
+    {
+      "word": "虎",
+      "basicForm": "虎",
+      "kanji": "虎",
+      "reading": "とら",
+      "romaji": "tora",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "tigre"
+      ],
+      "meaningEn": [
+        "tiger"
+      ],
+      "displayByJlpt": {
+        "N2": "とら"
+      }
+    },
+    {
+      "word": "兎",
+      "basicForm": "兎",
+      "kanji": "兎",
+      "reading": "うさぎ",
+      "romaji": "usagi",
+      "aliases": [
+        "うさぎ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "lapin"
+      ],
+      "meaningEn": [
+        "rabbit"
+      ],
+      "displayByJlpt": {
+        "N2": "うさぎ"
+      }
+    },
+    {
+      "word": "蛇",
+      "basicForm": "蛇",
+      "kanji": "蛇",
+      "reading": "へび",
+      "romaji": "hebi",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "serpent"
+      ],
+      "meaningEn": [
+        "snake"
+      ],
+      "displayByJlpt": {
+        "N2": "へび"
+      }
+    },
+    {
+      "word": "羊",
+      "basicForm": "羊",
+      "kanji": "羊",
+      "reading": "ひつじ",
+      "romaji": "hitsuji",
+      "aliases": [
+        "ひつじ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "mouton"
+      ],
+      "meaningEn": [
+        "sheep"
+      ],
+      "displayByJlpt": {
+        "N2": "ひつじ"
+      }
     }
   ]
 }
