@@ -9803,6 +9803,100 @@
         "N5": "十二ばんめ",
         "N4": "十二ばん目"
       }
+    },
+    {
+      "word": "十二月",
+      "basicForm": "十二月",
+      "kanji": "十二月",
+      "reading": "じゅうにがつ",
+      "romaji": "juunigatsu",
+      "aliases": [
+        "じゅうにがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "décembre"
+      ],
+      "meaningEn": [
+        "December"
+      ]
+    },
+    {
+      "word": "年",
+      "basicForm": "年",
+      "kanji": "年",
+      "reading": "とし",
+      "romaji": "toshi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "an",
+        "année"
+      ],
+      "meaningEn": [
+        "year",
+        "age"
+      ]
+    },
+    {
+      "word": "厚い",
+      "basicForm": "厚い",
+      "kanji": "厚い",
+      "reading": "あつい",
+      "romaji": "atsui",
+      "pos": "Adjectif en -i",
+      "jlpt": "N5",
+      "meaningFr": [
+        "épais"
+      ],
+      "meaningEn": [
+        "thick"
+      ],
+      "displayByJlpt": {
+        "N3": "あつい"
+      }
+    },
+    {
+      "word": "意味",
+      "basicForm": "意味",
+      "kanji": "意味",
+      "reading": "いみ",
+      "romaji": "imi",
+      "aliases": [
+        "いみ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sens",
+        "signification"
+      ],
+      "meaningEn": [
+        "meaning",
+        "significance"
+      ],
+      "displayByJlpt": {
+        "N5": "いみ"
+      }
+    },
+    {
+      "word": "回",
+      "basicForm": "回",
+      "kanji": "回",
+      "reading": "かい",
+      "romaji": "kai",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "fois (compteur)"
+      ],
+      "meaningEn": [
+        "times (counter)"
+      ],
+      "displayByJlpt": {
+        "N4": "かい"
+      }
     }
   ]
 }

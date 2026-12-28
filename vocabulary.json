@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "words": [
     {
       "word": "間",
@@ -387,6 +387,24 @@
       "meaningEn": [
         "new"
       ]
+    },
+    {
+      "word": "厚い",
+      "basicForm": "厚い",
+      "kanji": "厚い",
+      "reading": "あつい",
+      "romaji": "atsui",
+      "pos": "Adjectif en -i",
+      "jlpt": "N5",
+      "meaningFr": [
+        "épais"
+      ],
+      "meaningEn": [
+        "thick"
+      ],
+      "displayByJlpt": {
+        "N3": "あつい"
+      }
     },
     {
       "word": "暑い",
@@ -1099,6 +1117,29 @@
       "meaningEn": [
         "now"
       ]
+    },
+    {
+      "word": "意味",
+      "basicForm": "意味",
+      "kanji": "意味",
+      "reading": "いみ",
+      "romaji": "imi",
+      "aliases": [
+        "いみ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sens",
+        "signification"
+      ],
+      "meaningEn": [
+        "meaning",
+        "significance"
+      ],
+      "displayByJlpt": {
+        "N5": "いみ"
+      }
     },
     {
       "word": "妹",
@@ -2346,6 +2387,24 @@
       "meaningEn": [
         "subject marker particle (or \"but\")"
       ]
+    },
+    {
+      "word": "回",
+      "basicForm": "回",
+      "kanji": "回",
+      "reading": "かい",
+      "romaji": "kai",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "fois (compteur)"
+      ],
+      "meaningEn": [
+        "times (counter)"
+      ],
+      "displayByJlpt": {
+        "N4": "かい"
+      }
     },
     {
       "word": "外国",
@@ -4612,6 +4671,24 @@
       }
     },
     {
+      "word": "十二月",
+      "basicForm": "十二月",
+      "kanji": "十二月",
+      "reading": "じゅうにがつ",
+      "romaji": "juunigatsu",
+      "aliases": [
+        "じゅうにがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "décembre"
+      ],
+      "meaningEn": [
+        "December"
+      ]
+    },
+    {
       "word": "十二番目",
       "basicForm": "十二番目",
       "kanji": "十二番目",
@@ -6464,6 +6541,23 @@
       "displayByJlpt": {
         "N3": "ところ"
       }
+    },
+    {
+      "word": "年",
+      "basicForm": "年",
+      "kanji": "年",
+      "reading": "とし",
+      "romaji": "toshi",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "an",
+        "année"
+      ],
+      "meaningEn": [
+        "year",
+        "age"
+      ]
     },
     {
       "word": "図書館",
@@ -10384,6 +10478,26 @@
       ]
     },
     {
+      "word": "梅",
+      "basicForm": "梅",
+      "kanji": "梅",
+      "reading": "うめ",
+      "romaji": "ume",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "prunier (fleur)",
+        "prune japonaise"
+      ],
+      "meaningEn": [
+        "plum",
+        "plum blossom"
+      ],
+      "displayByJlpt": {
+        "N2": "うめ"
+      }
+    },
+    {
       "word": "嬉しい",
       "basicForm": "嬉しい",
       "kanji": "嬉しい",
@@ -10486,6 +10600,25 @@
       ],
       "displayByJlpt": {
         "N3": "えだ"
+      }
+    },
+    {
+      "word": "海老",
+      "basicForm": "海老",
+      "kanji": "海老",
+      "reading": "えび",
+      "romaji": "ebi",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "crevette"
+      ],
+      "meaningEn": [
+        "shrimp",
+        "prawn"
+      ],
+      "displayByJlpt": {
+        "N4": "えび"
       }
     },
     {
@@ -10700,6 +10833,30 @@
       }
     },
     {
+      "word": "落ち着く",
+      "basicForm": "落ち着く",
+      "kanji": "落ち着く",
+      "reading": "おちつく",
+      "romaji": "ochitsuku",
+      "aliases": [
+        "おちつく"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "se calmer",
+        "s'apaiser"
+      ],
+      "meaningEn": [
+        "to calm down",
+        "to settle"
+      ],
+      "displayByJlpt": {
+        "N5": "おちつく",
+        "N4": "おち着く"
+      }
+    },
+    {
       "word": "落ちる",
       "basicForm": "落ちる",
       "kanji": "落ちる",
@@ -10869,6 +11026,27 @@
       ],
       "displayByJlpt": {
         "N2": "おはか"
+      }
+    },
+    {
+      "word": "お坊さん",
+      "basicForm": "お坊さん",
+      "kanji": "お坊さん",
+      "reading": "おぼうさん",
+      "romaji": "obousan",
+      "aliases": [
+        "おぼうさん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "moine bouddhiste"
+      ],
+      "meaningEn": [
+        "Buddhist monk"
+      ],
+      "displayByJlpt": {
+        "N2": "おぼうさん"
       }
     },
     {
@@ -11316,6 +11494,24 @@
       ],
       "displayByJlpt": {
         "N2": "かに"
+      }
+    },
+    {
+      "word": "鐘",
+      "basicForm": "鐘",
+      "kanji": "鐘",
+      "reading": "かね",
+      "romaji": "kane",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "cloche (de temple)"
+      ],
+      "meaningEn": [
+        "bell (temple)"
+      ],
+      "displayByJlpt": {
+        "N2": "かね"
       }
     },
     {
@@ -12077,6 +12273,28 @@
       ]
     },
     {
+      "word": "黒豆",
+      "basicForm": "黒豆",
+      "kanji": "黒豆",
+      "reading": "くろまめ",
+      "romaji": "kuromame",
+      "aliases": [
+        "くろまめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "haricots noirs sucrés (Nouvel An)"
+      ],
+      "meaningEn": [
+        "sweet black soybeans"
+      ],
+      "displayByJlpt": {
+        "N5": "くろまめ",
+        "N2": "黒まめ"
+      }
+    },
+    {
       "word": "計画",
       "basicForm": "計画",
       "kanji": "計画",
@@ -12159,6 +12377,27 @@
       ],
       "displayByJlpt": {
         "N2": "けんか"
+      }
+    },
+    {
+      "word": "健康",
+      "basicForm": "健康",
+      "kanji": "健康",
+      "reading": "けんこう",
+      "romaji": "kenkou",
+      "aliases": [
+        "けんこう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "santé"
+      ],
+      "meaningEn": [
+        "health"
+      ],
+      "displayByJlpt": {
+        "N2": "けんこう"
       }
     },
     {
@@ -13143,6 +13382,28 @@
       }
     },
     {
+      "word": "新年",
+      "basicForm": "新年",
+      "kanji": "新年",
+      "reading": "しんねん",
+      "romaji": "shinnen",
+      "aliases": [
+        "しんねん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "nouvel an",
+        "nouvelle année"
+      ],
+      "meaningEn": [
+        "New Year"
+      ],
+      "displayByJlpt": {
+        "N5": "しん年"
+      }
+    },
+    {
       "word": "心配",
       "basicForm": "心配",
       "kanji": "心配",
@@ -13965,6 +14226,27 @@
       }
     },
     {
+      "word": "提灯",
+      "basicForm": "提灯",
+      "kanji": "提灯",
+      "reading": "ちょうちん",
+      "romaji": "chouchin",
+      "aliases": [
+        "ちょうちん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "lanterne en papier"
+      ],
+      "meaningEn": [
+        "paper lantern"
+      ],
+      "displayByJlpt": {
+        "N2": "ちょうちん"
+      }
+    },
+    {
       "word": "月",
       "basicForm": "月",
       "kanji": "月",
@@ -14618,6 +14900,29 @@
       }
     },
     {
+      "word": "鳴らす",
+      "basicForm": "鳴らす",
+      "kanji": "鳴らす",
+      "reading": "ならす",
+      "romaji": "narasu",
+      "aliases": [
+        "ならす"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "faire sonner",
+        "tinter"
+      ],
+      "meaningEn": [
+        "to ring",
+        "to sound"
+      ],
+      "displayByJlpt": {
+        "N4": "ならす"
+      }
+    },
+    {
       "word": "鳴る",
       "basicForm": "鳴る",
       "kanji": "鳴る",
@@ -14652,6 +14957,29 @@
         "indeed",
         "I see"
       ]
+    },
+    {
+      "word": "匂い",
+      "basicForm": "匂い",
+      "kanji": "匂い",
+      "reading": "におい",
+      "romaji": "nioi",
+      "aliases": [
+        "におい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "odeur",
+        "parfum"
+      ],
+      "meaningEn": [
+        "smell",
+        "scent"
+      ],
+      "displayByJlpt": {
+        "N2": "におい"
+      }
     },
     {
       "word": "肉まん",
@@ -14775,6 +15103,26 @@
       }
     },
     {
+      "word": "葱",
+      "basicForm": "葱",
+      "kanji": "葱",
+      "reading": "ねぎ",
+      "romaji": "negi",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "ciboule",
+        "oignon vert"
+      ],
+      "meaningEn": [
+        "green onion",
+        "scallion"
+      ],
+      "displayByJlpt": {
+        "N2": "ねぎ"
+      }
+    },
+    {
       "word": "鼠",
       "basicForm": "鼠",
       "kanji": "鼠",
@@ -14857,6 +15205,27 @@
       ],
       "displayByJlpt": {
         "N4": "ねむる"
+      }
+    },
+    {
+      "word": "年末",
+      "basicForm": "年末",
+      "kanji": "年末",
+      "reading": "ねんまつ",
+      "romaji": "nenmatsu",
+      "aliases": [
+        "ねんまつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "fin d'année"
+      ],
+      "meaningEn": [
+        "year-end"
+      ],
+      "displayByJlpt": {
+        "N4": "ねんまつ"
       }
     },
     {
@@ -15308,6 +15677,29 @@
       }
     },
     {
+      "word": "響く",
+      "basicForm": "響く",
+      "kanji": "響く",
+      "reading": "ひびく",
+      "romaji": "hibiku",
+      "aliases": [
+        "ひびく"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "résonner",
+        "retentir"
+      ],
+      "meaningEn": [
+        "to echo",
+        "to resonate"
+      ],
+      "displayByJlpt": {
+        "N2": "ひびく"
+      }
+    },
+    {
       "word": "病気",
       "basicForm": "病気",
       "kanji": "病気",
@@ -15408,6 +15800,24 @@
       "meaningEn": [
         "deep"
       ]
+    },
+    {
+      "word": "拭く",
+      "basicForm": "拭く",
+      "kanji": "拭く",
+      "reading": "ふく",
+      "romaji": "fuku",
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "essuyer"
+      ],
+      "meaningEn": [
+        "to wipe"
+      ],
+      "displayByJlpt": {
+        "N2": "ふく"
+      }
     },
     {
       "word": "吹く",
@@ -16580,6 +16990,27 @@
       ],
       "displayByJlpt": {
         "N4": "ようす"
+      }
+    },
+    {
+      "word": "夜空",
+      "basicForm": "夜空",
+      "kanji": "夜空",
+      "reading": "よぞら",
+      "romaji": "yozora",
+      "aliases": [
+        "よぞら"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "ciel nocturne"
+      ],
+      "meaningEn": [
+        "night sky"
+      ],
+      "displayByJlpt": {
+        "N5": "よぞら"
       }
     },
     {
@@ -22076,6 +22507,48 @@
       }
     },
     {
+      "word": "大掃除",
+      "basicForm": "大掃除",
+      "kanji": "大掃除",
+      "reading": "おおそうじ",
+      "romaji": "oosouji",
+      "aliases": [
+        "おおそうじ"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "grand ménage (de fin d'année)"
+      ],
+      "meaningEn": [
+        "year-end big cleaning"
+      ],
+      "displayByJlpt": {
+        "N3": "大そうじ"
+      }
+    },
+    {
+      "word": "大晦日",
+      "basicForm": "大晦日",
+      "kanji": "大晦日",
+      "reading": "おおみそか",
+      "romaji": "oomisoka",
+      "aliases": [
+        "おおみそか"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "réveillon du 31 décembre"
+      ],
+      "meaningEn": [
+        "New Year's Eve"
+      ],
+      "displayByJlpt": {
+        "N2": "大みそか"
+      }
+    },
+    {
       "word": "お好み焼き",
       "basicForm": "お好み焼き",
       "kanji": "お好み焼き",
@@ -22136,6 +22609,91 @@
       }
     },
     {
+      "word": "おせち料理",
+      "basicForm": "おせち料理",
+      "kanji": "おせち料理",
+      "reading": "おせちりょうり",
+      "romaji": "osechi ryouri",
+      "aliases": [
+        "おせちりょうり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "mets traditionnels du Nouvel An"
+      ],
+      "meaningEn": [
+        "traditional New Year dishes"
+      ],
+      "displayByJlpt": {
+        "N5": "おせちりょうり"
+      }
+    },
+    {
+      "word": "お雑煮",
+      "basicForm": "お雑煮",
+      "kanji": "お雑煮",
+      "reading": "おぞうに",
+      "romaji": "ozouni",
+      "aliases": [
+        "おぞうに"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "soupe du Nouvel An aux mochi"
+      ],
+      "meaningEn": [
+        "New Year soup with mochi"
+      ],
+      "displayByJlpt": {
+        "N2": "おぞうに"
+      }
+    },
+    {
+      "word": "鏡餅",
+      "basicForm": "鏡餅",
+      "kanji": "鏡餅",
+      "reading": "かがみもち",
+      "romaji": "kagamimochi",
+      "aliases": [
+        "かがみもち"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "gâteaux de riz superposés du Nouvel An"
+      ],
+      "meaningEn": [
+        "stacked New Year rice cakes"
+      ],
+      "displayByJlpt": {
+        "N2": "かがみもち"
+      }
+    },
+    {
+      "word": "門松",
+      "basicForm": "門松",
+      "kanji": "門松",
+      "reading": "かどまつ",
+      "romaji": "kadomatsu",
+      "aliases": [
+        "かどまつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "décoration de pin et bambou du Nouvel An"
+      ],
+      "meaningEn": [
+        "New Year pine and bamboo decoration"
+      ],
+      "displayByJlpt": {
+        "N3": "かどまつ",
+        "N2": "門まつ"
+      }
+    },
+    {
       "word": "十二支",
       "basicForm": "十二支",
       "kanji": "十二支",
@@ -22157,6 +22715,28 @@
       }
     },
     {
+      "word": "除夜の鐘",
+      "basicForm": "除夜の鐘",
+      "kanji": "除夜の鐘",
+      "reading": "じょやのかね",
+      "romaji": "joya no kane",
+      "aliases": [
+        "じょやのかね"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "les 108 coups de cloche du 31 décembre"
+      ],
+      "meaningEn": [
+        "New Year's Eve temple bell ringing"
+      ],
+      "displayByJlpt": {
+        "N4": "じょやのかね",
+        "N2": "除夜のかね"
+      }
+    },
+    {
       "word": "たこ焼き",
       "basicForm": "たこ焼き",
       "kanji": "たこ焼き",
@@ -22172,6 +22752,91 @@
       ],
       "displayByJlpt": {
         "N4": "たこやき"
+      }
+    },
+    {
+      "word": "年越しそば",
+      "basicForm": "年越しそば",
+      "kanji": "年越しそば",
+      "reading": "としこしそば",
+      "romaji": "toshikoshi soba",
+      "aliases": [
+        "としこしそば"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "nouilles de sarrasin du 31 décembre"
+      ],
+      "meaningEn": [
+        "New Year's Eve buckwheat noodles"
+      ],
+      "displayByJlpt": {
+        "N4": "年こしそば"
+      }
+    },
+    {
+      "word": "年賀状",
+      "basicForm": "年賀状",
+      "kanji": "年賀状",
+      "reading": "ねんがじょう",
+      "romaji": "nengajou",
+      "aliases": [
+        "ねんがじょう"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "carte de vœux du Nouvel An"
+      ],
+      "meaningEn": [
+        "New Year greeting postcard"
+      ],
+      "displayByJlpt": {
+        "N2": "年がじょう"
+      }
+    },
+    {
+      "word": "初日の出",
+      "basicForm": "初日の出",
+      "kanji": "初日の出",
+      "reading": "はつひので",
+      "romaji": "hatsuhinode",
+      "aliases": [
+        "はつひので"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "premier lever de soleil de l'année"
+      ],
+      "meaningEn": [
+        "first sunrise of the year"
+      ],
+      "displayByJlpt": {
+        "N4": "はつ日の出"
+      }
+    },
+    {
+      "word": "初詣",
+      "basicForm": "初詣",
+      "kanji": "初詣",
+      "reading": "はつもうで",
+      "romaji": "hatsumoude",
+      "aliases": [
+        "はつもうで"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "première visite de l'année au sanctuaire/temple"
+      ],
+      "meaningEn": [
+        "first shrine/temple visit of the year"
+      ],
+      "displayByJlpt": {
+        "N4": "はつもうで",
+        "N2": "初もうで"
       }
     },
     {

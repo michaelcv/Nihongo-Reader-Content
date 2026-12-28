@@ -697,6 +697,240 @@
       "displayByJlpt": {
         "N2": "いのしし"
       }
+    },
+    {
+      "word": "大晦日",
+      "basicForm": "大晦日",
+      "kanji": "大晦日",
+      "reading": "おおみそか",
+      "romaji": "oomisoka",
+      "aliases": [
+        "おおみそか"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "réveillon du 31 décembre"
+      ],
+      "meaningEn": [
+        "New Year's Eve"
+      ],
+      "displayByJlpt": {
+        "N2": "大みそか"
+      }
+    },
+    {
+      "word": "大掃除",
+      "basicForm": "大掃除",
+      "kanji": "大掃除",
+      "reading": "おおそうじ",
+      "romaji": "oosouji",
+      "aliases": [
+        "おおそうじ"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "grand ménage (de fin d'année)"
+      ],
+      "meaningEn": [
+        "year-end big cleaning"
+      ],
+      "displayByJlpt": {
+        "N3": "大そうじ"
+      }
+    },
+    {
+      "word": "門松",
+      "basicForm": "門松",
+      "kanji": "門松",
+      "reading": "かどまつ",
+      "romaji": "kadomatsu",
+      "aliases": [
+        "かどまつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "décoration de pin et bambou du Nouvel An"
+      ],
+      "meaningEn": [
+        "New Year pine and bamboo decoration"
+      ],
+      "displayByJlpt": {
+        "N3": "かどまつ",
+        "N2": "門まつ"
+      }
+    },
+    {
+      "word": "鏡餅",
+      "basicForm": "鏡餅",
+      "kanji": "鏡餅",
+      "reading": "かがみもち",
+      "romaji": "kagamimochi",
+      "aliases": [
+        "かがみもち"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "gâteaux de riz superposés du Nouvel An"
+      ],
+      "meaningEn": [
+        "stacked New Year rice cakes"
+      ],
+      "displayByJlpt": {
+        "N2": "かがみもち"
+      }
+    },
+    {
+      "word": "年越しそば",
+      "basicForm": "年越しそば",
+      "kanji": "年越しそば",
+      "reading": "としこしそば",
+      "romaji": "toshikoshi soba",
+      "aliases": [
+        "としこしそば"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "nouilles de sarrasin du 31 décembre"
+      ],
+      "meaningEn": [
+        "New Year's Eve buckwheat noodles"
+      ],
+      "displayByJlpt": {
+        "N4": "年こしそば"
+      }
+    },
+    {
+      "word": "除夜の鐘",
+      "basicForm": "除夜の鐘",
+      "kanji": "除夜の鐘",
+      "reading": "じょやのかね",
+      "romaji": "joya no kane",
+      "aliases": [
+        "じょやのかね"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "les 108 coups de cloche du 31 décembre"
+      ],
+      "meaningEn": [
+        "New Year's Eve temple bell ringing"
+      ],
+      "displayByJlpt": {
+        "N4": "じょやのかね",
+        "N2": "除夜のかね"
+      }
+    },
+    {
+      "word": "初日の出",
+      "basicForm": "初日の出",
+      "kanji": "初日の出",
+      "reading": "はつひので",
+      "romaji": "hatsuhinode",
+      "aliases": [
+        "はつひので"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "premier lever de soleil de l'année"
+      ],
+      "meaningEn": [
+        "first sunrise of the year"
+      ],
+      "displayByJlpt": {
+        "N4": "はつ日の出"
+      }
+    },
+    {
+      "word": "初詣",
+      "basicForm": "初詣",
+      "kanji": "初詣",
+      "reading": "はつもうで",
+      "romaji": "hatsumoude",
+      "aliases": [
+        "はつもうで"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "première visite de l'année au sanctuaire/temple"
+      ],
+      "meaningEn": [
+        "first shrine/temple visit of the year"
+      ],
+      "displayByJlpt": {
+        "N4": "はつもうで",
+        "N2": "初もうで"
+      }
+    },
+    {
+      "word": "お雑煮",
+      "basicForm": "お雑煮",
+      "kanji": "お雑煮",
+      "reading": "おぞうに",
+      "romaji": "ozouni",
+      "aliases": [
+        "おぞうに"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "soupe du Nouvel An aux mochi"
+      ],
+      "meaningEn": [
+        "New Year soup with mochi"
+      ],
+      "displayByJlpt": {
+        "N2": "おぞうに"
+      }
+    },
+    {
+      "word": "おせち料理",
+      "basicForm": "おせち料理",
+      "kanji": "おせち料理",
+      "reading": "おせちりょうり",
+      "romaji": "osechi ryouri",
+      "aliases": [
+        "おせちりょうり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "mets traditionnels du Nouvel An"
+      ],
+      "meaningEn": [
+        "traditional New Year dishes"
+      ],
+      "displayByJlpt": {
+        "N5": "おせちりょうり"
+      }
+    },
+    {
+      "word": "年賀状",
+      "basicForm": "年賀状",
+      "kanji": "年賀状",
+      "reading": "ねんがじょう",
+      "romaji": "nengajou",
+      "aliases": [
+        "ねんがじょう"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "carte de vœux du Nouvel An"
+      ],
+      "meaningEn": [
+        "New Year greeting postcard"
+      ],
+      "displayByJlpt": {
+        "N2": "年がじょう"
+      }
     }
   ]
 }

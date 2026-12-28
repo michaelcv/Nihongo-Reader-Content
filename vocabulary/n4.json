@@ -6868,6 +6868,343 @@
       "displayByJlpt": {
         "N2": "ひつじ"
       }
+    },
+    {
+      "word": "年末",
+      "basicForm": "年末",
+      "kanji": "年末",
+      "reading": "ねんまつ",
+      "romaji": "nenmatsu",
+      "aliases": [
+        "ねんまつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "fin d'année"
+      ],
+      "meaningEn": [
+        "year-end"
+      ],
+      "displayByJlpt": {
+        "N4": "ねんまつ"
+      }
+    },
+    {
+      "word": "新年",
+      "basicForm": "新年",
+      "kanji": "新年",
+      "reading": "しんねん",
+      "romaji": "shinnen",
+      "aliases": [
+        "しんねん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "nouvel an",
+        "nouvelle année"
+      ],
+      "meaningEn": [
+        "New Year"
+      ],
+      "displayByJlpt": {
+        "N5": "しん年"
+      }
+    },
+    {
+      "word": "健康",
+      "basicForm": "健康",
+      "kanji": "健康",
+      "reading": "けんこう",
+      "romaji": "kenkou",
+      "aliases": [
+        "けんこう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "santé"
+      ],
+      "meaningEn": [
+        "health"
+      ],
+      "displayByJlpt": {
+        "N2": "けんこう"
+      }
+    },
+    {
+      "word": "匂い",
+      "basicForm": "匂い",
+      "kanji": "匂い",
+      "reading": "におい",
+      "romaji": "nioi",
+      "aliases": [
+        "におい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "odeur",
+        "parfum"
+      ],
+      "meaningEn": [
+        "smell",
+        "scent"
+      ],
+      "displayByJlpt": {
+        "N2": "におい"
+      }
+    },
+    {
+      "word": "拭く",
+      "basicForm": "拭く",
+      "kanji": "拭く",
+      "reading": "ふく",
+      "romaji": "fuku",
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "essuyer"
+      ],
+      "meaningEn": [
+        "to wipe"
+      ],
+      "displayByJlpt": {
+        "N2": "ふく"
+      }
+    },
+    {
+      "word": "鳴らす",
+      "basicForm": "鳴らす",
+      "kanji": "鳴らす",
+      "reading": "ならす",
+      "romaji": "narasu",
+      "aliases": [
+        "ならす"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "faire sonner",
+        "tinter"
+      ],
+      "meaningEn": [
+        "to ring",
+        "to sound"
+      ],
+      "displayByJlpt": {
+        "N4": "ならす"
+      }
+    },
+    {
+      "word": "落ち着く",
+      "basicForm": "落ち着く",
+      "kanji": "落ち着く",
+      "reading": "おちつく",
+      "romaji": "ochitsuku",
+      "aliases": [
+        "おちつく"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "se calmer",
+        "s'apaiser"
+      ],
+      "meaningEn": [
+        "to calm down",
+        "to settle"
+      ],
+      "displayByJlpt": {
+        "N5": "おちつく",
+        "N4": "おち着く"
+      }
+    },
+    {
+      "word": "響く",
+      "basicForm": "響く",
+      "kanji": "響く",
+      "reading": "ひびく",
+      "romaji": "hibiku",
+      "aliases": [
+        "ひびく"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "résonner",
+        "retentir"
+      ],
+      "meaningEn": [
+        "to echo",
+        "to resonate"
+      ],
+      "displayByJlpt": {
+        "N2": "ひびく"
+      }
+    },
+    {
+      "word": "夜空",
+      "basicForm": "夜空",
+      "kanji": "夜空",
+      "reading": "よぞら",
+      "romaji": "yozora",
+      "aliases": [
+        "よぞら"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "ciel nocturne"
+      ],
+      "meaningEn": [
+        "night sky"
+      ],
+      "displayByJlpt": {
+        "N5": "よぞら"
+      }
+    },
+    {
+      "word": "鐘",
+      "basicForm": "鐘",
+      "kanji": "鐘",
+      "reading": "かね",
+      "romaji": "kane",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "cloche (de temple)"
+      ],
+      "meaningEn": [
+        "bell (temple)"
+      ],
+      "displayByJlpt": {
+        "N2": "かね"
+      }
+    },
+    {
+      "word": "提灯",
+      "basicForm": "提灯",
+      "kanji": "提灯",
+      "reading": "ちょうちん",
+      "romaji": "chouchin",
+      "aliases": [
+        "ちょうちん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "lanterne en papier"
+      ],
+      "meaningEn": [
+        "paper lantern"
+      ],
+      "displayByJlpt": {
+        "N2": "ちょうちん"
+      }
+    },
+    {
+      "word": "お坊さん",
+      "basicForm": "お坊さん",
+      "kanji": "お坊さん",
+      "reading": "おぼうさん",
+      "romaji": "obousan",
+      "aliases": [
+        "おぼうさん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "moine bouddhiste"
+      ],
+      "meaningEn": [
+        "Buddhist monk"
+      ],
+      "displayByJlpt": {
+        "N2": "おぼうさん"
+      }
+    },
+    {
+      "word": "梅",
+      "basicForm": "梅",
+      "kanji": "梅",
+      "reading": "うめ",
+      "romaji": "ume",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "prunier (fleur)",
+        "prune japonaise"
+      ],
+      "meaningEn": [
+        "plum",
+        "plum blossom"
+      ],
+      "displayByJlpt": {
+        "N2": "うめ"
+      }
+    },
+    {
+      "word": "海老",
+      "basicForm": "海老",
+      "kanji": "海老",
+      "reading": "えび",
+      "romaji": "ebi",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "crevette"
+      ],
+      "meaningEn": [
+        "shrimp",
+        "prawn"
+      ],
+      "displayByJlpt": {
+        "N4": "えび"
+      }
+    },
+    {
+      "word": "葱",
+      "basicForm": "葱",
+      "kanji": "葱",
+      "reading": "ねぎ",
+      "romaji": "negi",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "ciboule",
+        "oignon vert"
+      ],
+      "meaningEn": [
+        "green onion",
+        "scallion"
+      ],
+      "displayByJlpt": {
+        "N2": "ねぎ"
+      }
+    },
+    {
+      "word": "黒豆",
+      "basicForm": "黒豆",
+      "kanji": "黒豆",
+      "reading": "くろまめ",
+      "romaji": "kuromame",
+      "aliases": [
+        "くろまめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "haricots noirs sucrés (Nouvel An)"
+      ],
+      "meaningEn": [
+        "sweet black soybeans"
+      ],
+      "displayByJlpt": {
+        "N5": "くろまめ",
+        "N2": "黒まめ"
+      }
     }
   ]
 }
