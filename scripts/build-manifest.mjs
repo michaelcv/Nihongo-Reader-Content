@@ -1,10 +1,58 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
+import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
+
+function hashContent(input) {
+  return crypto
+    .createHash('sha256')
+    .update(String(input).replace(/\r\n/g, '\n'))
+    .digest('hex')
+    .slice(0, 12);
+}
+
+function getGitLastCommitMs(filePath) {
+  try {
+    const out = execFileSync('git', ['log', '-1', '--format=%ct', '--', filePath], {
+      cwd: rootDir,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    const sec = Number(out);
+    return Number.isFinite(sec) && sec > 0 ? sec * 1000 : 0;
+  } catch {
+    return 0;
+  }
+}
+
+const manifestPath = path.join(rootDir, 'manifest.json');
+let previousManifest = null;
+const previousEntries = new Map();
+if (fs.existsSync(manifestPath)) {
+  try {
+    previousManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    const indexSection = (folder, list) => {
+      if (!Array.isArray(list)) return;
+      for (const entry of list) {
+        if (entry && entry.id !== undefined) {
+          previousEntries.set(`${folder}:${entry.id}`, entry);
+        }
+      }
+    };
+    indexSection('texts', previousManifest?.texts);
+    indexSection('books', previousManifest?.books);
+    indexSection('gamebooks', previousManifest?.gamebooks);
+    indexSection('rpg-gamebooks', previousManifest?.rpgGamebooks);
+  } catch (err) {
+    console.warn(`[Manifest] Could not parse existing manifest.json: ${err.message}`);
+    previousManifest = null;
+  }
+}
 
 function readJsonFiles(folder) {
   const dir = path.join(rootDir, folder);
@@ -15,9 +63,20 @@ function readJsonFiles(folder) {
     .sort()
     .map((file) => {
       const fullPath = path.join(dir, file);
-      const data = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
-      const stat = fs.statSync(fullPath);
-      return { file, data, mtimeMs: Math.round(stat.mtimeMs) };
+      const raw = fs.readFileSync(fullPath, 'utf8');
+      const data = JSON.parse(raw);
+      const hash = hashContent(raw);
+      const prev =
+        data && !Array.isArray(data) && data.id !== undefined
+          ? previousEntries.get(`${folder}:${data.id}`)
+          : undefined;
+      const updatedAt =
+        data && !Array.isArray(data) && data.updatedAt
+          ? data.updatedAt
+          : prev && prev.version === hash && prev.updatedAt
+            ? prev.updatedAt
+            : getGitLastCommitMs(path.relative(rootDir, fullPath)) || Math.round(fs.statSync(fullPath).mtimeMs);
+      return { file, data, hash, updatedAt };
     });
 }
 
@@ -86,7 +145,7 @@ function validateContentLevel(level, context) {
   }
 }
 
-const texts = readJsonFiles('texts').map(({ data, mtimeMs }) => {
+const texts = readJsonFiles('texts').map(({ data, hash, updatedAt }) => {
   validateContentLevel(data.level, `texts/${data.id}`);
   assertImageExists(data.imageUrl, `texts/${data.id}`);
   validateLineTranslations(data.text, data.translationsFr, data.translationsEn, `texts/${data.id}`);
@@ -109,11 +168,12 @@ const texts = readJsonFiles('texts').map(({ data, mtimeMs }) => {
     text: data.text,
     preview: (data.text || '').slice(0, 140),
     charCount: (data.text || '').replace(/\s/g, '').length,
-    updatedAt: data.updatedAt || mtimeMs,
+    version: hash,
+    updatedAt,
   };
 });
 
-const books = readJsonFiles('books').map(({ data, mtimeMs }) => {
+const books = readJsonFiles('books').map(({ data, hash, updatedAt }) => {
   validateContentLevel(data.level, `books/${data.id}`);
   assertImageExists(data.coverImage, `books/${data.id}`);
   validateLocalVocabulary(data.vocabulary, `books/${data.id}`);
@@ -148,11 +208,12 @@ const books = readJsonFiles('books').map(({ data, mtimeMs }) => {
       summaryEn: ch.summaryEn,
       charCount: (ch.text || '').replace(/\s/g, '').length,
     })),
-    updatedAt: data.updatedAt || mtimeMs,
+    version: hash,
+    updatedAt,
   };
 });
 
-const gamebooks = readJsonFiles('gamebooks').map(({ data, mtimeMs }) => {
+const gamebooks = readJsonFiles('gamebooks').map(({ data, hash, updatedAt }) => {
   validateContentLevel(data.level, `gamebooks/${data.id}`);
   assertImageExists(data.coverImage, `gamebooks/${data.id}`);
   validateLocalVocabulary(data.vocabulary, `gamebooks/${data.id}`);
@@ -187,11 +248,12 @@ const gamebooks = readJsonFiles('gamebooks').map(({ data, mtimeMs }) => {
     coverImage: data.coverImage,
     startChapterId: data.startChapterId,
     scenesCount: Object.keys(chapters).length,
-    updatedAt: data.updatedAt || mtimeMs,
+    version: hash,
+    updatedAt,
   };
 });
 
-const rpgGamebooks = readJsonFiles('rpg-gamebooks').map(({ data, mtimeMs }) => {
+const rpgGamebooks = readJsonFiles('rpg-gamebooks').map(({ data, hash, updatedAt }) => {
   validateContentLevel(data.level, `rpg-gamebooks/${data.id}`);
   assertImageExists(data.coverImage, `rpg-gamebooks/${data.id}`);
   validateLocalVocabulary(data.vocabulary, `rpg-gamebooks/${data.id}`);
@@ -222,7 +284,8 @@ const rpgGamebooks = readJsonFiles('rpg-gamebooks').map(({ data, mtimeMs }) => {
     initialCharacter: data.initialCharacter,
     startChapterId: data.startChapterId,
     scenesCount: Object.keys(chapters).length,
-    updatedAt: data.updatedAt || mtimeMs,
+    version: hash,
+    updatedAt,
   };
 });
 
@@ -316,11 +379,13 @@ function buildVocabulary() {
     : [];
 
   let version = 1;
+  let hasExplicitRootVersion = false;
   if (fs.existsSync(rootVocabPath)) {
     try {
       const existingRoot = JSON.parse(fs.readFileSync(rootVocabPath, 'utf8'));
       if (Number.isInteger(existingRoot?.version) && existingRoot.version >= 1) {
         version = existingRoot.version;
+        hasExplicitRootVersion = true;
       }
     } catch (err) {
       if (vocabFiles.length === 0) {
@@ -330,6 +395,7 @@ function buildVocabulary() {
   }
 
   const byWord = new Map();
+  let maxUpdatedAt = 0;
   const addEntries = (list, sourceLabel) => {
     for (const raw of list) {
       const normalized = normalizeVocabularyEntry(raw, sourceLabel);
@@ -356,15 +422,16 @@ function buildVocabulary() {
   };
 
   if (vocabFiles.length > 0) {
-    for (const file of vocabFiles) {
-      const fullPath = path.join(vocabDir, file);
-      const parsed = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+    for (const { file, data: parsed, updatedAt } of readJsonFiles('vocabulary')) {
       const list = Array.isArray(parsed) ? parsed : parsed?.words;
       if (!Array.isArray(list)) {
         throw new Error(`Invalid vocabulary file vocabulary/${file}: expected { words: [...] } or array`);
       }
       if (Number.isInteger(parsed?.version) && parsed.version > version) {
         version = parsed.version;
+      }
+      if (updatedAt > maxUpdatedAt) {
+        maxUpdatedAt = updatedAt;
       }
       addEntries(list, `vocabulary/${file}`);
     }
@@ -388,18 +455,39 @@ function buildVocabulary() {
 
   const payload = { version, words };
   const serialized = JSON.stringify(payload, null, 2) + '\n';
-  if (vocabFiles.length > 0 || !fs.existsSync(rootVocabPath) || fs.readFileSync(rootVocabPath, 'utf8') !== serialized) {
+  if (!fs.existsSync(rootVocabPath) || fs.readFileSync(rootVocabPath, 'utf8') !== serialized) {
     fs.writeFileSync(rootVocabPath, serialized, 'utf8');
   }
-  return payload;
+
+  const vocabularyVersion =
+    vocabFiles.length === 0 && hasExplicitRootVersion
+      ? version
+      : hashContent(JSON.stringify(words)) || maxUpdatedAt || Date.now();
+
+  return { version, vocabularyVersion, words };
 }
 
 const vocabulary = buildVocabulary();
 
+const catalogHash = hashContent(
+  JSON.stringify({
+    vocabularyVersion: vocabulary.vocabularyVersion,
+    texts: texts.map((x) => [x.id, x.version]),
+    books: books.map((x) => [x.id, x.version]),
+    gamebooks: gamebooks.map((x) => [x.id, x.version]),
+    rpgGamebooks: rpgGamebooks.map((x) => [x.id, x.version]),
+  })
+);
+
+const generatedAt =
+  previousManifest && previousManifest.version === catalogHash && previousManifest.generatedAt
+    ? previousManifest.generatedAt
+    : new Date().toISOString();
+
 const manifest = {
-  version: Date.now(),
-  generatedAt: new Date().toISOString(),
-  vocabularyVersion: vocabulary.version,
+  version: catalogHash,
+  generatedAt,
+  vocabularyVersion: vocabulary.vocabularyVersion,
   vocabularyCount: vocabulary.words.length,
   texts,
   books,
@@ -407,7 +495,10 @@ const manifest = {
   rpgGamebooks,
 };
 
-fs.writeFileSync(path.join(rootDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+const manifestSerialized = JSON.stringify(manifest, null, 2) + '\n';
+if (!fs.existsSync(manifestPath) || fs.readFileSync(manifestPath, 'utf8') !== manifestSerialized) {
+  fs.writeFileSync(manifestPath, manifestSerialized, 'utf8');
+}
 console.log(
-  `[Manifest] Built manifest.json: ${texts.length} texts, ${books.length} books, ${gamebooks.length} gamebooks, ${rpgGamebooks.length} rpg-gamebooks, ${vocabulary.words.length} vocabulary words (v${vocabulary.version}).`
+  `[Manifest] Built manifest.json: ${texts.length} texts, ${books.length} books, ${gamebooks.length} gamebooks, ${rpgGamebooks.length} rpg-gamebooks, ${vocabulary.words.length} vocabulary words (vocab=${vocabulary.vocabularyVersion}, catalog=${catalogHash}).`
 );
