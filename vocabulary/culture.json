@@ -931,6 +931,376 @@
       "displayByJlpt": {
         "N2": "年がじょう"
       }
+    },
+    {
+      "word": "夏祭り",
+      "basicForm": "夏祭り",
+      "kanji": "夏祭り",
+      "reading": "なつまつり",
+      "romaji": "natsu matsuri",
+      "aliases": [
+        "なつまつり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "festival d'été japonais"
+      ],
+      "meaningEn": [
+        "Japanese summer festival"
+      ],
+      "displayByJlpt": {
+        "N5": "なつまつり",
+        "N3": "夏まつり"
+      }
+    },
+    {
+      "word": "帯",
+      "basicForm": "帯",
+      "kanji": "帯",
+      "reading": "おび",
+      "romaji": "obi",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "obi (large ceinture de kimono/yukata)"
+      ],
+      "meaningEn": [
+        "obi (sash for kimono/yukata)"
+      ],
+      "displayByJlpt": {
+        "N3": "おび"
+      }
+    },
+    {
+      "word": "下駄",
+      "basicForm": "下駄",
+      "kanji": "下駄",
+      "reading": "げた",
+      "romaji": "geta",
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "geta (sandales traditionnelles en bois)"
+      ],
+      "meaningEn": [
+        "geta (traditional wooden sandals)"
+      ],
+      "displayByJlpt": {
+        "N2": "げた"
+      }
+    },
+    {
+      "word": "団扇",
+      "basicForm": "団扇",
+      "kanji": "団扇",
+      "reading": "うちわ",
+      "romaji": "uchiwa",
+      "aliases": [
+        "うちわ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "uchiwa (éventail plat rond)"
+      ],
+      "meaningEn": [
+        "uchiwa (round flat paper fan)"
+      ],
+      "displayByJlpt": {
+        "N1": "うちわ"
+      }
+    },
+    {
+      "word": "屋台",
+      "basicForm": "屋台",
+      "kanji": "屋台",
+      "reading": "やたい",
+      "romaji": "yatai",
+      "aliases": [
+        "やたい"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "stand ambulant (nourriture, jeux de festival)"
+      ],
+      "meaningEn": [
+        "festival food or game stall"
+      ],
+      "displayByJlpt": {
+        "N5": "やたい"
+      }
+    },
+    {
+      "word": "焼きそば",
+      "basicForm": "焼きそば",
+      "kanji": "焼きそば",
+      "reading": "やきそば",
+      "romaji": "yakisoba",
+      "aliases": [
+        "やきそば"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "nouilles sautées (yakisoba)"
+      ],
+      "meaningEn": [
+        "stir-fried noodles (yakisoba)"
+      ],
+      "displayByJlpt": {
+        "N3": "やきそば"
+      }
+    },
+    {
+      "word": "かき氷",
+      "basicForm": "かき氷",
+      "kanji": "かき氷",
+      "reading": "かきごおり",
+      "romaji": "kakigoori",
+      "aliases": [
+        "かきごおり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "glace pilée aromatisée (kakigōri)"
+      ],
+      "meaningEn": [
+        "flavored shaved ice (kakigōri)"
+      ],
+      "displayByJlpt": {
+        "N3": "かきごおり"
+      }
+    },
+    {
+      "word": "金魚すくい",
+      "basicForm": "金魚すくい",
+      "kanji": "金魚すくい",
+      "reading": "きんぎょすくい",
+      "romaji": "kingyo-sukui",
+      "aliases": [
+        "きんぎょすくい"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "pêche aux poissons rouges (jeu de festival)"
+      ],
+      "meaningEn": [
+        "goldfish scooping (festival game)"
+      ],
+      "displayByJlpt": {
+        "N5": "きんぎょすくい"
+      }
+    },
+    {
+      "word": "お面",
+      "basicForm": "お面",
+      "kanji": "お面",
+      "reading": "おめん",
+      "romaji": "omen",
+      "aliases": [
+        "おめん"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "masque traditionnel (de festival)"
+      ],
+      "meaningEn": [
+        "traditional festival mask"
+      ],
+      "displayByJlpt": {
+        "N4": "おめん"
+      }
+    },
+    {
+      "word": "盆踊り",
+      "basicForm": "盆踊り",
+      "kanji": "盆踊り",
+      "reading": "ぼんおどり",
+      "romaji": "bon odori",
+      "aliases": [
+        "ぼんおどり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Bon Odori (danse traditionnelle en rond d'été)"
+      ],
+      "meaningEn": [
+        "Bon Odori (traditional summer circle dance)"
+      ],
+      "displayByJlpt": {
+        "N3": "ぼんおどり",
+        "N2": "ぼん踊り"
+      }
+    },
+    {
+      "word": "太鼓",
+      "basicForm": "太鼓",
+      "kanji": "太鼓",
+      "reading": "たいこ",
+      "romaji": "taiko",
+      "aliases": [
+        "たいこ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "tambour japonais (taiko)"
+      ],
+      "meaningEn": [
+        "Japanese taiko drum"
+      ],
+      "displayByJlpt": {
+        "N2": "たいこ"
+      }
+    },
+    {
+      "word": "綿菓子",
+      "basicForm": "綿菓子",
+      "kanji": "綿菓子",
+      "reading": "わたがし",
+      "romaji": "watagashi",
+      "aliases": [
+        "わたがし"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "barbe à papa"
+      ],
+      "meaningEn": [
+        "cotton candy"
+      ],
+      "displayByJlpt": {
+        "N3": "わたがし"
+      }
+    },
+    {
+      "word": "やぐら",
+      "basicForm": "やぐら",
+      "reading": "やぐら",
+      "romaji": "yagura",
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "estrade en bois (pour le tambour et la danse Bon Odori)"
+      ],
+      "meaningEn": [
+        "wooden festival tower for taiko and Bon Odori"
+      ]
+    },
+    {
+      "word": "網",
+      "basicForm": "網",
+      "kanji": "網",
+      "reading": "あみ",
+      "romaji": "ami",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "filet",
+        "épuisette"
+      ],
+      "meaningEn": [
+        "net",
+        "scoop"
+      ],
+      "displayByJlpt": {
+        "N2": "あみ"
+      }
+    },
+    {
+      "word": "叩く",
+      "basicForm": "叩く",
+      "kanji": "叩く",
+      "reading": "たたく",
+      "romaji": "tataku",
+      "aliases": [
+        "たたく"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "frapper",
+        "taper (un tambour, à la porte)"
+      ],
+      "meaningEn": [
+        "to strike",
+        "to beat (a drum)",
+        "to knock"
+      ],
+      "displayByJlpt": {
+        "N2": "たたく"
+      }
+    },
+    {
+      "word": "誘う",
+      "basicForm": "誘う",
+      "kanji": "誘う",
+      "reading": "さそう",
+      "romaji": "sasou",
+      "aliases": [
+        "さそう"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "inviter",
+        "proposer de venir"
+      ],
+      "meaningEn": [
+        "to invite",
+        "to ask along"
+      ],
+      "displayByJlpt": {
+        "N2": "さそう"
+      }
+    },
+    {
+      "word": "挙げる",
+      "basicForm": "挙げる",
+      "kanji": "挙げる",
+      "reading": "あげる",
+      "romaji": "ageru",
+      "pos": "Verbe Ichidan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "lever (la main, les bras)"
+      ],
+      "meaningEn": [
+        "to raise (a hand, arms)"
+      ],
+      "displayByJlpt": {
+        "N2": "あげる"
+      }
+    },
+    {
+      "word": "仰ぐ",
+      "basicForm": "仰ぐ",
+      "kanji": "仰ぐ",
+      "reading": "あおぐ",
+      "romaji": "aogu",
+      "aliases": [
+        "あおぐ"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N2",
+      "meaningFr": [
+        "éventer (avec un éventail)",
+        "lever les yeux vers"
+      ],
+      "meaningEn": [
+        "to fan",
+        "to look up to"
+      ],
+      "displayByJlpt": {
+        "N2": "あおぐ"
+      }
     }
   ]
 }

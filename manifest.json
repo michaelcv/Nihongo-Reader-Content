@@ -1,8 +1,8 @@
 {
-  "version": "36150ad6482a",
-  "generatedAt": "2026-12-28T05:30:47.310Z",
-  "vocabularyVersion": "02784e5343cb",
-  "vocabularyCount": 1151,
+  "version": "bbc18a757d0f",
+  "generatedAt": "2026-12-30T04:48:14.168Z",
+  "vocabularyVersion": "5cf139e6b084",
+  "vocabularyCount": 1190,
   "texts": [
     {
       "id": "asking-directions",
@@ -791,6 +791,96 @@
       ],
       "version": "c284645c4a43",
       "updatedAt": 1798432738418
+    },
+    {
+      "id": "emma-natsu-matsuri",
+      "format": "book",
+      "titleJa": "エマ の 夏祭り — 花火 と 屋台 の 夜",
+      "titleFr": "La fête d'été d'Emma — Une nuit de stands et de feux d'artifice",
+      "titleEn": "Emma's Summer Festival — A Night of Stalls and Fireworks",
+      "level": "N4",
+      "author": "Nihongo Reader Culture (N4)",
+      "authorEn": "Nihongo Reader Culture (N4)",
+      "category": "Vie quotidienne",
+      "categoryEn": "Daily Life",
+      "tags": [
+        "Livre",
+        "Culture",
+        "Vie quotidienne",
+        "Été",
+        "Matsuri",
+        "Feux d'artifice",
+        "Emma",
+        "N4"
+      ],
+      "tagsEn": [
+        "Book",
+        "Culture",
+        "Daily Life",
+        "Summer",
+        "Festival",
+        "Fireworks",
+        "Emma",
+        "N4"
+      ],
+      "descriptionFr": "Un livre culturel JLPT N4 en 5 chapitres pour découvrir les traditions du festival d'été japonais (Natsu Matsuri) et des feux d'artifice (Hanabi) avec Emma et son amie Yumi : yukata, stands yatai, pêche aux poissons rouges, danse Bon Odori et feux d'artifice au bord de la rivière.",
+      "descriptionEn": "A cultural JLPT N4 book across 5 chapters exploring Japanese summer festival (Natsu Matsuri) and fireworks (Hanabi) traditions with Emma and her friend Yumi: wearing a yukata, yatai food stalls, goldfish scooping, Bon Odori dancing, and fireworks over the river.",
+      "coverImage": "images/emma_matsuri_cover_1798605953056.jpg",
+      "chaptersCount": 5,
+      "chaptersSummary": [
+        {
+          "id": "chap-1",
+          "chapterNumber": 1,
+          "titleJa": "一：初めての 浴衣",
+          "titleFr": "Chapitre 1 : Son premier yukata",
+          "titleEn": "Chapter 1: Her First Yukata",
+          "summaryFr": "Par un après-midi d'août ensoleillé, Yumi aide Emma à enfiler son tout premier yukata, à nouer l'obi et à préparer les sandales geta avant de partir au festival d'été.",
+          "summaryEn": "On a sunny August afternoon, Yumi helps Emma put on her very first yukata, tie the obi sash, and prepare wooden geta sandals before heading to the summer festival.",
+          "charCount": 607
+        },
+        {
+          "id": "chap-2",
+          "chapterNumber": 2,
+          "titleJa": "二：提灯 と 屋台 の 通り",
+          "titleFr": "Chapitre 2 : La ruelle des lanternes et des stands",
+          "titleEn": "Chapter 2: The Lantern and Food-Stall Street",
+          "summaryFr": "À la tombée du jour, Emma et Yumi arrivent dans l'allée illuminée de lanternes et bordée de stands (yatai). Elles dégustent de chauds takoyaki et une glace pilée (kakigōri) à la fraise.",
+          "summaryEn": "At dusk, Emma and Yumi arrive at the lantern-lit alley lined with food stalls (yatai). They enjoy hot takoyaki and cool strawberry shaved ice (kakigōri).",
+          "charCount": 604
+        },
+        {
+          "id": "chap-3",
+          "chapterNumber": 3,
+          "titleJa": "三：金魚すくい と お面",
+          "titleFr": "Chapitre 3 : La pêche aux poissons rouges et les masques",
+          "titleEn": "Chapter 3: Goldfish Scooping and Festival Masks",
+          "summaryFr": "Emma essaie le kingyo-sukui, un jeu traditionnel où l'on attrape des poissons rouges avec une épuisette en papier fragile. Après un premier échec, Yumi lui donne son astuce, et elles admirent les masques de renard voisins.",
+          "summaryEn": "Emma tries kingyo-sukui, the traditional game of scooping goldfish with a fragile paper scoop. After her first paper tears, Yumi shares a tip, and they admire the colorful fox masks at the stall next door.",
+          "charCount": 629
+        },
+        {
+          "id": "chap-4",
+          "chapterNumber": 4,
+          "titleJa": "四：盆踊り の 輪",
+          "titleFr": "Chapitre 4 : La ronde du Bon Odori",
+          "titleEn": "Chapter 4: The Bon Odori Circle",
+          "summaryFr": "Au cœur de la cour du sanctuaire, autour d'une estrade en bois surmontée d'un grand tambour taiko, tout le monde danse en cercle. Yumi montre les gestes gracieux à Emma, qui rejoint la ronde avec bonheur.",
+          "summaryEn": "In the center of the shrine courtyard, around a wooden tower topped with a booming taiko drum, everyone dances in a wide circle. Yumi teaches Emma the graceful hand motions, and Emma gladly joins in.",
+          "charCount": 601
+        },
+        {
+          "id": "chap-5",
+          "chapterNumber": 5,
+          "titleJa": "五：川 の 上 の 花火",
+          "titleFr": "Chapitre 5 : Les feux d'artifice sur la rivière",
+          "titleEn": "Chapter 5: Fireworks Over the River",
+          "summaryFr": "Au bord de la rivière, dans la brise fraîche du soir, Emma et Yumi admirent le grand final des feux d'artifice se reflétant sur l'eau. Une barbe à papa rose à la main, elles se promettent de revenir l'été prochain.",
+          "summaryEn": "By the grassy riverbank in the cool night breeze, Emma and Yumi watch the grand fireworks finale shimmer across the water. With fluffy pink cotton candy in hand, they promise to come back next summer.",
+          "charCount": 586
+        }
+      ],
+      "version": "f705eaa8b60a",
+      "updatedAt": 1798606020115
     },
     {
       "id": "emma-new-year",

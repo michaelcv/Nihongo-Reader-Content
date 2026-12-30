@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "words": [
     {
       "word": "間",
@@ -156,9 +156,6 @@
       "kanji": "上げる",
       "reading": "あげる",
       "romaji": "ageru",
-      "aliases": [
-        "あげる"
-      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N5",
       "meaningFr": [
@@ -1033,9 +1030,6 @@
       "kanji": "一階",
       "reading": "いっかい",
       "romaji": "ikkai",
-      "aliases": [
-        "いっかい"
-      ],
       "pos": "Nom",
       "jlpt": "N5",
       "meaningFr": [
@@ -7549,6 +7543,24 @@
       }
     },
     {
+      "word": "八月",
+      "basicForm": "八月",
+      "kanji": "八月",
+      "reading": "はちがつ",
+      "romaji": "hachigatsu",
+      "aliases": [
+        "はちがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "août"
+      ],
+      "meaningEn": [
+        "August"
+      ]
+    },
+    {
       "word": "八番目",
       "basicForm": "八番目",
       "kanji": "八番目",
@@ -9980,6 +9992,30 @@
       }
     },
     {
+      "word": "遊び",
+      "basicForm": "遊び",
+      "kanji": "遊び",
+      "reading": "あそび",
+      "romaji": "asobi",
+      "aliases": [
+        "あそび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "jeu",
+        "divertissement"
+      ],
+      "meaningEn": [
+        "game",
+        "play",
+        "pastime"
+      ],
+      "displayByJlpt": {
+        "N4": "あそび"
+      }
+    },
+    {
       "word": "集める",
       "basicForm": "集める",
       "kanji": "集める",
@@ -10202,6 +10238,46 @@
       ],
       "displayByJlpt": {
         "N5": "一ど"
+      }
+    },
+    {
+      "word": "一回",
+      "basicForm": "一回",
+      "kanji": "一回",
+      "reading": "いっかい",
+      "romaji": "ikkai",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "une fois"
+      ],
+      "meaningEn": [
+        "once",
+        "one time"
+      ],
+      "displayByJlpt": {
+        "N4": "一かい"
+      }
+    },
+    {
+      "word": "一匹",
+      "basicForm": "一匹",
+      "kanji": "一匹",
+      "reading": "いっぴき",
+      "romaji": "ippiki",
+      "aliases": [
+        "いっぴき"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "un (petit animal / poisson)"
+      ],
+      "meaningEn": [
+        "one (small animal/fish)"
+      ],
+      "displayByJlpt": {
+        "N3": "一ぴき"
       }
     },
     {
@@ -10443,6 +10519,26 @@
       ],
       "displayByJlpt": {
         "N4": "うつ"
+      }
+    },
+    {
+      "word": "映る",
+      "basicForm": "映る",
+      "kanji": "映る",
+      "reading": "うつる",
+      "romaji": "utsuru",
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "se refléter",
+        "apparaître (image)"
+      ],
+      "meaningEn": [
+        "to be reflected",
+        "to appear on screen"
+      ],
+      "displayByJlpt": {
+        "N5": "うつる"
       }
     },
     {
@@ -10922,6 +11018,30 @@
       ],
       "displayByJlpt": {
         "N4": "おとす"
+      }
+    },
+    {
+      "word": "踊り方",
+      "basicForm": "踊り方",
+      "kanji": "踊り方",
+      "reading": "おどりかた",
+      "romaji": "odorikata",
+      "aliases": [
+        "おどりかた"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "façon de danser",
+        "pas de danse"
+      ],
+      "meaningEn": [
+        "how to dance",
+        "dance steps"
+      ],
+      "displayByJlpt": {
+        "N5": "おどりかた",
+        "N3": "おどり方"
       }
     },
     {
@@ -12038,6 +12158,27 @@
       ],
       "displayByJlpt": {
         "N5": "きゅうに"
+      }
+    },
+    {
+      "word": "金魚",
+      "basicForm": "金魚",
+      "kanji": "金魚",
+      "reading": "きんぎょ",
+      "romaji": "kingyo",
+      "aliases": [
+        "きんぎょ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "poisson rouge"
+      ],
+      "meaningEn": [
+        "goldfish"
+      ],
+      "displayByJlpt": {
+        "N5": "きんぎょ"
       }
     },
     {
@@ -14055,6 +14196,31 @@
       }
     },
     {
+      "word": "楽しみ",
+      "basicForm": "楽しみ",
+      "kanji": "楽しみ",
+      "reading": "たのしみ",
+      "romaji": "tanoshimi",
+      "aliases": [
+        "たのしみ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "plaisir",
+        "hâte",
+        "attente joyeuse"
+      ],
+      "meaningEn": [
+        "looking forward to",
+        "pleasure",
+        "enjoyment"
+      ],
+      "displayByJlpt": {
+        "N5": "たのしみ"
+      }
+    },
+    {
       "word": "旅",
       "basicForm": "旅",
       "kanji": "旅",
@@ -14438,6 +14604,29 @@
       ],
       "displayByJlpt": {
         "N5": "出ぐち"
+      }
+    },
+    {
+      "word": "照れる",
+      "basicForm": "照れる",
+      "kanji": "照れる",
+      "reading": "てれる",
+      "romaji": "tereru",
+      "aliases": [
+        "てれる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "rougir",
+        "être gêné / timide"
+      ],
+      "meaningEn": [
+        "to feel shy",
+        "to blush"
+      ],
+      "displayByJlpt": {
+        "N3": "てれる"
       }
     },
     {
@@ -14982,6 +15171,28 @@
       }
     },
     {
+      "word": "二回目",
+      "basicForm": "二回目",
+      "kanji": "二回目",
+      "reading": "にかいめ",
+      "romaji": "nikaime",
+      "aliases": [
+        "にかいめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "la deuxième fois"
+      ],
+      "meaningEn": [
+        "the second time"
+      ],
+      "displayByJlpt": {
+        "N5": "二かいめ",
+        "N4": "二かい目"
+      }
+    },
+    {
       "word": "肉まん",
       "basicForm": "肉まん",
       "kanji": "肉まん",
@@ -15477,6 +15688,27 @@
         "story",
         "talk"
       ]
+    },
+    {
+      "word": "花火",
+      "basicForm": "花火",
+      "kanji": "花火",
+      "reading": "はなび",
+      "romaji": "hanabi",
+      "aliases": [
+        "はなび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "feu d'artifice"
+      ],
+      "meaningEn": [
+        "fireworks"
+      ],
+      "displayByJlpt": {
+        "N5": "はなび"
+      }
     },
     {
       "word": "花見",
@@ -16483,6 +16715,26 @@
       ]
     },
     {
+      "word": "見つめる",
+      "basicForm": "見つめる",
+      "kanji": "見つめる",
+      "reading": "みつめる",
+      "romaji": "mitsumeru",
+      "aliases": [
+        "みつめる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "regarder fixement",
+        "contempler"
+      ],
+      "meaningEn": [
+        "to gaze at",
+        "to stare at"
+      ]
+    },
+    {
       "word": "向かう",
       "basicForm": "向かう",
       "kanji": "向かう",
@@ -17443,6 +17695,24 @@
       }
     },
     {
+      "word": "挙げる",
+      "basicForm": "挙げる",
+      "kanji": "挙げる",
+      "reading": "あげる",
+      "romaji": "ageru",
+      "pos": "Verbe Ichidan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "lever (la main, les bras)"
+      ],
+      "meaningEn": [
+        "to raise (a hand, arms)"
+      ],
+      "displayByJlpt": {
+        "N2": "あげる"
+      }
+    },
+    {
       "word": "足元",
       "basicForm": "足元",
       "kanji": "足元",
@@ -17482,6 +17752,26 @@
       ],
       "displayByJlpt": {
         "N4": "あたえる"
+      }
+    },
+    {
+      "word": "網",
+      "basicForm": "網",
+      "kanji": "網",
+      "reading": "あみ",
+      "romaji": "ami",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "filet",
+        "épuisette"
+      ],
+      "meaningEn": [
+        "net",
+        "scoop"
+      ],
+      "displayByJlpt": {
+        "N2": "あみ"
       }
     },
     {
@@ -18037,6 +18327,24 @@
       ],
       "displayByJlpt": {
         "N3": "おとなしい"
+      }
+    },
+    {
+      "word": "帯",
+      "basicForm": "帯",
+      "kanji": "帯",
+      "reading": "おび",
+      "romaji": "obi",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "obi (large ceinture de kimono/yukata)"
+      ],
+      "meaningEn": [
+        "obi (sash for kimono/yukata)"
+      ],
+      "displayByJlpt": {
+        "N3": "おび"
       }
     },
     {
@@ -19085,6 +19393,28 @@
       }
     },
     {
+      "word": "氷",
+      "basicForm": "氷",
+      "kanji": "氷",
+      "reading": "こおり",
+      "romaji": "koori",
+      "aliases": [
+        "こおり"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "glace",
+        "glaçon"
+      ],
+      "meaningEn": [
+        "ice"
+      ],
+      "displayByJlpt": {
+        "N3": "こおり"
+      }
+    },
+    {
       "word": "こそ",
       "basicForm": "こそ",
       "reading": "こそ",
@@ -19182,6 +19512,31 @@
       }
     },
     {
+      "word": "最高",
+      "basicForm": "最高",
+      "kanji": "最高",
+      "reading": "さいこう",
+      "romaji": "saikou",
+      "aliases": [
+        "さいこう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "le meilleur",
+        "génial",
+        "formidable"
+      ],
+      "meaningEn": [
+        "the best",
+        "amazing",
+        "highest"
+      ],
+      "displayByJlpt": {
+        "N4": "さいこう"
+      }
+    },
+    {
       "word": "最初",
       "basicForm": "最初",
       "kanji": "最初",
@@ -19266,6 +19621,29 @@
       ],
       "displayByJlpt": {
         "N2": "ささやく"
+      }
+    },
+    {
+      "word": "誘う",
+      "basicForm": "誘う",
+      "kanji": "誘う",
+      "reading": "さそう",
+      "romaji": "sasou",
+      "aliases": [
+        "さそう"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "inviter",
+        "proposer de venir"
+      ],
+      "meaningEn": [
+        "to invite",
+        "to ask along"
+      ],
+      "displayByJlpt": {
+        "N2": "さそう"
       }
     },
     {
@@ -19534,6 +19912,29 @@
       ],
       "displayByJlpt": {
         "N4": "じめん"
+      }
+    },
+    {
+      "word": "瞬間",
+      "basicForm": "瞬間",
+      "kanji": "瞬間",
+      "reading": "しゅんかん",
+      "romaji": "shunkan",
+      "aliases": [
+        "しゅんかん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "instant",
+        "moment précis"
+      ],
+      "meaningEn": [
+        "moment",
+        "instant"
+      ],
+      "displayByJlpt": {
+        "N2": "しゅんかん"
       }
     },
     {
@@ -20291,6 +20692,30 @@
       ],
       "displayByJlpt": {
         "N2": "たずねる"
+      }
+    },
+    {
+      "word": "叩く",
+      "basicForm": "叩く",
+      "kanji": "叩く",
+      "reading": "たたく",
+      "romaji": "tataku",
+      "aliases": [
+        "たたく"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "frapper",
+        "taper (un tambour, à la porte)"
+      ],
+      "meaningEn": [
+        "to strike",
+        "to beat (a drum)",
+        "to knock"
+      ],
+      "displayByJlpt": {
+        "N2": "たたく"
       }
     },
     {
@@ -21127,6 +21552,26 @@
       ]
     },
     {
+      "word": "布",
+      "basicForm": "布",
+      "kanji": "布",
+      "reading": "ぬの",
+      "romaji": "nuno",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "tissu",
+        "étoffe"
+      ],
+      "meaningEn": [
+        "cloth",
+        "fabric"
+      ],
+      "displayByJlpt": {
+        "N3": "ぬの"
+      }
+    },
+    {
       "word": "願う",
       "basicForm": "願う",
       "kanji": "願う",
@@ -21669,6 +22114,29 @@
       }
     },
     {
+      "word": "宝石",
+      "basicForm": "宝石",
+      "kanji": "宝石",
+      "reading": "ほうせき",
+      "romaji": "houseki",
+      "aliases": [
+        "ほうせき"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "joyau",
+        "pierre précieuse"
+      ],
+      "meaningEn": [
+        "jewel",
+        "gem"
+      ],
+      "displayByJlpt": {
+        "N3": "ほうせき"
+      }
+    },
+    {
       "word": "方法",
       "basicForm": "方法",
       "kanji": "方法",
@@ -21804,6 +22272,26 @@
         "completely",
         "not at all"
       ]
+    },
+    {
+      "word": "真似",
+      "basicForm": "真似",
+      "kanji": "真似",
+      "reading": "まね",
+      "romaji": "mane",
+      "pos": "Nom, Verbe suru",
+      "jlpt": "N3",
+      "meaningFr": [
+        "imitation",
+        "imiter"
+      ],
+      "meaningEn": [
+        "imitation",
+        "mimicry"
+      ],
+      "displayByJlpt": {
+        "N4": "まね"
+      }
     },
     {
       "word": "眩しい",
@@ -22138,6 +22626,29 @@
       }
     },
     {
+      "word": "破れる",
+      "basicForm": "破れる",
+      "kanji": "破れる",
+      "reading": "やぶれる",
+      "romaji": "yabureru",
+      "aliases": [
+        "やぶれる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "se déchirer",
+        "se percer"
+      ],
+      "meaningEn": [
+        "to tear",
+        "to rip"
+      ],
+      "displayByJlpt": {
+        "N4": "やぶれる"
+      }
+    },
+    {
       "word": "山道",
       "basicForm": "山道",
       "kanji": "山道",
@@ -22407,6 +22918,49 @@
       }
     },
     {
+      "word": "両側",
+      "basicForm": "両側",
+      "kanji": "両側",
+      "reading": "りょうがわ",
+      "romaji": "ryougawa",
+      "aliases": [
+        "りょうがわ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "les deux côtés"
+      ],
+      "meaningEn": [
+        "both sides"
+      ],
+      "displayByJlpt": {
+        "N4": "りょうがわ"
+      }
+    },
+    {
+      "word": "輪",
+      "basicForm": "輪",
+      "kanji": "輪",
+      "reading": "わ",
+      "romaji": "wa",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "cercle",
+        "ronde",
+        "anneau"
+      ],
+      "meaningEn": [
+        "circle",
+        "ring",
+        "hoop"
+      ],
+      "displayByJlpt": {
+        "N3": "わ"
+      }
+    },
+    {
       "word": "若者",
       "basicForm": "若者",
       "kanji": "若者",
@@ -22486,6 +23040,29 @@
       }
     },
     {
+      "word": "仰ぐ",
+      "basicForm": "仰ぐ",
+      "kanji": "仰ぐ",
+      "reading": "あおぐ",
+      "romaji": "aogu",
+      "aliases": [
+        "あおぐ"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N2",
+      "meaningFr": [
+        "éventer (avec un éventail)",
+        "lever les yeux vers"
+      ],
+      "meaningEn": [
+        "to fan",
+        "to look up to"
+      ],
+      "displayByJlpt": {
+        "N2": "あおぐ"
+      }
+    },
+    {
       "word": "猪",
       "basicForm": "猪",
       "kanji": "猪",
@@ -22504,6 +23081,27 @@
       ],
       "displayByJlpt": {
         "N2": "いのしし"
+      }
+    },
+    {
+      "word": "団扇",
+      "basicForm": "団扇",
+      "kanji": "団扇",
+      "reading": "うちわ",
+      "romaji": "uchiwa",
+      "aliases": [
+        "うちわ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "uchiwa (éventail plat rond)"
+      ],
+      "meaningEn": [
+        "uchiwa (round flat paper fan)"
+      ],
+      "displayByJlpt": {
+        "N1": "うちわ"
       }
     },
     {
@@ -22651,6 +23249,27 @@
       }
     },
     {
+      "word": "お面",
+      "basicForm": "お面",
+      "kanji": "お面",
+      "reading": "おめん",
+      "romaji": "omen",
+      "aliases": [
+        "おめん"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "masque traditionnel (de festival)"
+      ],
+      "meaningEn": [
+        "traditional festival mask"
+      ],
+      "displayByJlpt": {
+        "N4": "おめん"
+      }
+    },
+    {
       "word": "鏡餅",
       "basicForm": "鏡餅",
       "kanji": "鏡餅",
@@ -22669,6 +23288,27 @@
       ],
       "displayByJlpt": {
         "N2": "かがみもち"
+      }
+    },
+    {
+      "word": "かき氷",
+      "basicForm": "かき氷",
+      "kanji": "かき氷",
+      "reading": "かきごおり",
+      "romaji": "kakigoori",
+      "aliases": [
+        "かきごおり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "glace pilée aromatisée (kakigōri)"
+      ],
+      "meaningEn": [
+        "flavored shaved ice (kakigōri)"
+      ],
+      "displayByJlpt": {
+        "N3": "かきごおり"
       }
     },
     {
@@ -22691,6 +23331,45 @@
       "displayByJlpt": {
         "N3": "かどまつ",
         "N2": "門まつ"
+      }
+    },
+    {
+      "word": "金魚すくい",
+      "basicForm": "金魚すくい",
+      "kanji": "金魚すくい",
+      "reading": "きんぎょすくい",
+      "romaji": "kingyo-sukui",
+      "aliases": [
+        "きんぎょすくい"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "pêche aux poissons rouges (jeu de festival)"
+      ],
+      "meaningEn": [
+        "goldfish scooping (festival game)"
+      ],
+      "displayByJlpt": {
+        "N5": "きんぎょすくい"
+      }
+    },
+    {
+      "word": "下駄",
+      "basicForm": "下駄",
+      "kanji": "下駄",
+      "reading": "げた",
+      "romaji": "geta",
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "geta (sandales traditionnelles en bois)"
+      ],
+      "meaningEn": [
+        "geta (traditional wooden sandals)"
+      ],
+      "displayByJlpt": {
+        "N2": "げた"
       }
     },
     {
@@ -22737,6 +23416,27 @@
       }
     },
     {
+      "word": "太鼓",
+      "basicForm": "太鼓",
+      "kanji": "太鼓",
+      "reading": "たいこ",
+      "romaji": "taiko",
+      "aliases": [
+        "たいこ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "tambour japonais (taiko)"
+      ],
+      "meaningEn": [
+        "Japanese taiko drum"
+      ],
+      "displayByJlpt": {
+        "N2": "たいこ"
+      }
+    },
+    {
       "word": "たこ焼き",
       "basicForm": "たこ焼き",
       "kanji": "たこ焼き",
@@ -22773,6 +23473,28 @@
       ],
       "displayByJlpt": {
         "N4": "年こしそば"
+      }
+    },
+    {
+      "word": "夏祭り",
+      "basicForm": "夏祭り",
+      "kanji": "夏祭り",
+      "reading": "なつまつり",
+      "romaji": "natsu matsuri",
+      "aliases": [
+        "なつまつり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "festival d'été japonais"
+      ],
+      "meaningEn": [
+        "Japanese summer festival"
+      ],
+      "displayByJlpt": {
+        "N5": "なつまつり",
+        "N3": "夏まつり"
       }
     },
     {
@@ -22840,6 +23562,84 @@
       }
     },
     {
+      "word": "盆踊り",
+      "basicForm": "盆踊り",
+      "kanji": "盆踊り",
+      "reading": "ぼんおどり",
+      "romaji": "bon odori",
+      "aliases": [
+        "ぼんおどり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Bon Odori (danse traditionnelle en rond d'été)"
+      ],
+      "meaningEn": [
+        "Bon Odori (traditional summer circle dance)"
+      ],
+      "displayByJlpt": {
+        "N3": "ぼんおどり",
+        "N2": "ぼん踊り"
+      }
+    },
+    {
+      "word": "焼きそば",
+      "basicForm": "焼きそば",
+      "kanji": "焼きそば",
+      "reading": "やきそば",
+      "romaji": "yakisoba",
+      "aliases": [
+        "やきそば"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "nouilles sautées (yakisoba)"
+      ],
+      "meaningEn": [
+        "stir-fried noodles (yakisoba)"
+      ],
+      "displayByJlpt": {
+        "N3": "やきそば"
+      }
+    },
+    {
+      "word": "やぐら",
+      "basicForm": "やぐら",
+      "reading": "やぐら",
+      "romaji": "yagura",
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "estrade en bois (pour le tambour et la danse Bon Odori)"
+      ],
+      "meaningEn": [
+        "wooden festival tower for taiko and Bon Odori"
+      ]
+    },
+    {
+      "word": "屋台",
+      "basicForm": "屋台",
+      "kanji": "屋台",
+      "reading": "やたい",
+      "romaji": "yatai",
+      "aliases": [
+        "やたい"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "stand ambulant (nourriture, jeux de festival)"
+      ],
+      "meaningEn": [
+        "festival food or game stall"
+      ],
+      "displayByJlpt": {
+        "N5": "やたい"
+      }
+    },
+    {
       "word": "雪女",
       "basicForm": "雪女",
       "kanji": "雪女",
@@ -22876,6 +23676,27 @@
       ],
       "displayByJlpt": {
         "N2": "りゅう"
+      }
+    },
+    {
+      "word": "綿菓子",
+      "basicForm": "綿菓子",
+      "kanji": "綿菓子",
+      "reading": "わたがし",
+      "romaji": "watagashi",
+      "aliases": [
+        "わたがし"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "barbe à papa"
+      ],
+      "meaningEn": [
+        "cotton candy"
+      ],
+      "displayByJlpt": {
+        "N3": "わたがし"
       }
     }
   ]

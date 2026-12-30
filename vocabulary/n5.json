@@ -4268,9 +4268,6 @@
       "kanji": "上げる",
       "reading": "あげる",
       "romaji": "ageru",
-      "aliases": [
-        "あげる"
-      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N5",
       "meaningFr": [
@@ -8693,9 +8690,6 @@
       "kanji": "一階",
       "reading": "いっかい",
       "romaji": "ikkai",
-      "aliases": [
-        "いっかい"
-      ],
       "pos": "Nom",
       "jlpt": "N5",
       "meaningFr": [
@@ -9897,6 +9891,24 @@
       "displayByJlpt": {
         "N4": "かい"
       }
+    },
+    {
+      "word": "八月",
+      "basicForm": "八月",
+      "kanji": "八月",
+      "reading": "はちがつ",
+      "romaji": "hachigatsu",
+      "aliases": [
+        "はちがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "août"
+      ],
+      "meaningEn": [
+        "August"
+      ]
     }
   ]
 }

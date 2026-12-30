@@ -7205,6 +7205,246 @@
         "N5": "くろまめ",
         "N2": "黒まめ"
       }
+    },
+    {
+      "word": "楽しみ",
+      "basicForm": "楽しみ",
+      "kanji": "楽しみ",
+      "reading": "たのしみ",
+      "romaji": "tanoshimi",
+      "aliases": [
+        "たのしみ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "plaisir",
+        "hâte",
+        "attente joyeuse"
+      ],
+      "meaningEn": [
+        "looking forward to",
+        "pleasure",
+        "enjoyment"
+      ],
+      "displayByJlpt": {
+        "N5": "たのしみ"
+      }
+    },
+    {
+      "word": "遊び",
+      "basicForm": "遊び",
+      "kanji": "遊び",
+      "reading": "あそび",
+      "romaji": "asobi",
+      "aliases": [
+        "あそび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "jeu",
+        "divertissement"
+      ],
+      "meaningEn": [
+        "game",
+        "play",
+        "pastime"
+      ],
+      "displayByJlpt": {
+        "N4": "あそび"
+      }
+    },
+    {
+      "word": "映る",
+      "basicForm": "映る",
+      "kanji": "映る",
+      "reading": "うつる",
+      "romaji": "utsuru",
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "se refléter",
+        "apparaître (image)"
+      ],
+      "meaningEn": [
+        "to be reflected",
+        "to appear on screen"
+      ],
+      "displayByJlpt": {
+        "N5": "うつる"
+      }
+    },
+    {
+      "word": "花火",
+      "basicForm": "花火",
+      "kanji": "花火",
+      "reading": "はなび",
+      "romaji": "hanabi",
+      "aliases": [
+        "はなび"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "feu d'artifice"
+      ],
+      "meaningEn": [
+        "fireworks"
+      ],
+      "displayByJlpt": {
+        "N5": "はなび"
+      }
+    },
+    {
+      "word": "金魚",
+      "basicForm": "金魚",
+      "kanji": "金魚",
+      "reading": "きんぎょ",
+      "romaji": "kingyo",
+      "aliases": [
+        "きんぎょ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "poisson rouge"
+      ],
+      "meaningEn": [
+        "goldfish"
+      ],
+      "displayByJlpt": {
+        "N5": "きんぎょ"
+      }
+    },
+    {
+      "word": "一回",
+      "basicForm": "一回",
+      "kanji": "一回",
+      "reading": "いっかい",
+      "romaji": "ikkai",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "une fois"
+      ],
+      "meaningEn": [
+        "once",
+        "one time"
+      ],
+      "displayByJlpt": {
+        "N4": "一かい"
+      }
+    },
+    {
+      "word": "二回目",
+      "basicForm": "二回目",
+      "kanji": "二回目",
+      "reading": "にかいめ",
+      "romaji": "nikaime",
+      "aliases": [
+        "にかいめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "la deuxième fois"
+      ],
+      "meaningEn": [
+        "the second time"
+      ],
+      "displayByJlpt": {
+        "N5": "二かいめ",
+        "N4": "二かい目"
+      }
+    },
+    {
+      "word": "一匹",
+      "basicForm": "一匹",
+      "kanji": "一匹",
+      "reading": "いっぴき",
+      "romaji": "ippiki",
+      "aliases": [
+        "いっぴき"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "un (petit animal / poisson)"
+      ],
+      "meaningEn": [
+        "one (small animal/fish)"
+      ],
+      "displayByJlpt": {
+        "N3": "一ぴき"
+      }
+    },
+    {
+      "word": "見つめる",
+      "basicForm": "見つめる",
+      "kanji": "見つめる",
+      "reading": "みつめる",
+      "romaji": "mitsumeru",
+      "aliases": [
+        "みつめる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "regarder fixement",
+        "contempler"
+      ],
+      "meaningEn": [
+        "to gaze at",
+        "to stare at"
+      ]
+    },
+    {
+      "word": "照れる",
+      "basicForm": "照れる",
+      "kanji": "照れる",
+      "reading": "てれる",
+      "romaji": "tereru",
+      "aliases": [
+        "てれる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "rougir",
+        "être gêné / timide"
+      ],
+      "meaningEn": [
+        "to feel shy",
+        "to blush"
+      ],
+      "displayByJlpt": {
+        "N3": "てれる"
+      }
+    },
+    {
+      "word": "踊り方",
+      "basicForm": "踊り方",
+      "kanji": "踊り方",
+      "reading": "おどりかた",
+      "romaji": "odorikata",
+      "aliases": [
+        "おどりかた"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "façon de danser",
+        "pas de danse"
+      ],
+      "meaningEn": [
+        "how to dance",
+        "dance steps"
+      ],
+      "displayByJlpt": {
+        "N5": "おどりかた",
+        "N3": "おどり方"
+      }
     }
   ]
 }

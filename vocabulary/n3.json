@@ -4840,6 +4840,205 @@
         "N4": "よくばり",
         "N2": "欲ばり"
       }
+    },
+    {
+      "word": "両側",
+      "basicForm": "両側",
+      "kanji": "両側",
+      "reading": "りょうがわ",
+      "romaji": "ryougawa",
+      "aliases": [
+        "りょうがわ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "les deux côtés"
+      ],
+      "meaningEn": [
+        "both sides"
+      ],
+      "displayByJlpt": {
+        "N4": "りょうがわ"
+      }
+    },
+    {
+      "word": "最高",
+      "basicForm": "最高",
+      "kanji": "最高",
+      "reading": "さいこう",
+      "romaji": "saikou",
+      "aliases": [
+        "さいこう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "le meilleur",
+        "génial",
+        "formidable"
+      ],
+      "meaningEn": [
+        "the best",
+        "amazing",
+        "highest"
+      ],
+      "displayByJlpt": {
+        "N4": "さいこう"
+      }
+    },
+    {
+      "word": "破れる",
+      "basicForm": "破れる",
+      "kanji": "破れる",
+      "reading": "やぶれる",
+      "romaji": "yabureru",
+      "aliases": [
+        "やぶれる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "se déchirer",
+        "se percer"
+      ],
+      "meaningEn": [
+        "to tear",
+        "to rip"
+      ],
+      "displayByJlpt": {
+        "N4": "やぶれる"
+      }
+    },
+    {
+      "word": "真似",
+      "basicForm": "真似",
+      "kanji": "真似",
+      "reading": "まね",
+      "romaji": "mane",
+      "pos": "Nom, Verbe suru",
+      "jlpt": "N3",
+      "meaningFr": [
+        "imitation",
+        "imiter"
+      ],
+      "meaningEn": [
+        "imitation",
+        "mimicry"
+      ],
+      "displayByJlpt": {
+        "N4": "まね"
+      }
+    },
+    {
+      "word": "瞬間",
+      "basicForm": "瞬間",
+      "kanji": "瞬間",
+      "reading": "しゅんかん",
+      "romaji": "shunkan",
+      "aliases": [
+        "しゅんかん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "instant",
+        "moment précis"
+      ],
+      "meaningEn": [
+        "moment",
+        "instant"
+      ],
+      "displayByJlpt": {
+        "N2": "しゅんかん"
+      }
+    },
+    {
+      "word": "宝石",
+      "basicForm": "宝石",
+      "kanji": "宝石",
+      "reading": "ほうせき",
+      "romaji": "houseki",
+      "aliases": [
+        "ほうせき"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "joyau",
+        "pierre précieuse"
+      ],
+      "meaningEn": [
+        "jewel",
+        "gem"
+      ],
+      "displayByJlpt": {
+        "N3": "ほうせき"
+      }
+    },
+    {
+      "word": "輪",
+      "basicForm": "輪",
+      "kanji": "輪",
+      "reading": "わ",
+      "romaji": "wa",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "cercle",
+        "ronde",
+        "anneau"
+      ],
+      "meaningEn": [
+        "circle",
+        "ring",
+        "hoop"
+      ],
+      "displayByJlpt": {
+        "N3": "わ"
+      }
+    },
+    {
+      "word": "布",
+      "basicForm": "布",
+      "kanji": "布",
+      "reading": "ぬの",
+      "romaji": "nuno",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "tissu",
+        "étoffe"
+      ],
+      "meaningEn": [
+        "cloth",
+        "fabric"
+      ],
+      "displayByJlpt": {
+        "N3": "ぬの"
+      }
+    },
+    {
+      "word": "氷",
+      "basicForm": "氷",
+      "kanji": "氷",
+      "reading": "こおり",
+      "romaji": "koori",
+      "aliases": [
+        "こおり"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "glace",
+        "glaçon"
+      ],
+      "meaningEn": [
+        "ice"
+      ],
+      "displayByJlpt": {
+        "N3": "こおり"
+      }
     }
   ]
 }
