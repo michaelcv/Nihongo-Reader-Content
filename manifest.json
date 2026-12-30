@@ -1,8 +1,8 @@
 {
-  "version": "3edfdb0189ba",
-  "generatedAt": "2026-12-30T05:25:38.674Z",
-  "vocabularyVersion": "0dde2665ec8d",
-  "vocabularyCount": 1209,
+  "version": "6a8faa9ae4e0",
+  "generatedAt": "2026-12-30T06:07:46.771Z",
+  "vocabularyVersion": "4b0986471672",
+  "vocabularyCount": 1287,
   "texts": [
     {
       "id": "asking-directions",
@@ -1002,6 +1002,104 @@
       ],
       "version": "eae12659845b",
       "updatedAt": 1798434049477
+    },
+    {
+      "id": "emma-obon",
+      "format": "book",
+      "titleJa": "エマ の お盆 — 記憶 を つなぐ 灯り",
+      "titleFr": "L'Obon d'Emma — Les lumières qui relient les souvenirs",
+      "titleEn": "Emma's Obon — Lanterns Connecting Memories",
+      "level": "N3",
+      "author": "Nihongo Reader Culture (N3)",
+      "authorEn": "Nihongo Reader Culture (N3)",
+      "category": "Vie quotidienne",
+      "categoryEn": "Daily Life",
+      "tags": [
+        "Livre",
+        "Culture",
+        "Vie quotidienne",
+        "Été",
+        "Obon",
+        "Emma",
+        "N3"
+      ],
+      "tagsEn": [
+        "Book",
+        "Culture",
+        "Daily Life",
+        "Summer",
+        "Obon",
+        "Emma",
+        "N3"
+      ],
+      "descriptionFr": "Un livre culturel JLPT N3 en 6 chapitres pour découvrir la profondeur et la douceur de l'Obon japonais avec Emma, Yumi et sa grand-mère : shōryō-uma, visite au cimetière, feu d'accueil mukaebi, danse Bon Odori, lanternes flottantes tōrō nagashi et feu d'adieu okuribi.",
+      "descriptionEn": "A cultural JLPT N3 book across 6 chapters exploring the warmth and depth of Japanese Obon with Emma, Yumi, and her grandmother: crafting shōryō-uma, visiting the family grave, lighting mukaebi, dancing Bon Odori, floating tōrō nagashi lanterns, and the farewell okuribi fire.",
+      "coverImage": "images/emma_obon_cover_1798610647856.jpg",
+      "chaptersCount": 6,
+      "chaptersSummary": [
+        {
+          "id": "chap-1",
+          "chapterNumber": 1,
+          "titleJa": "一：夏 の 帰省 と 精霊馬",
+          "titleFr": "Chapitre 1 : Le retour au village et les shōryō-uma",
+          "titleEn": "Chapter 1: Coming Home and Shōryō-uma",
+          "summaryFr": "À la mi-août, Emma accompagne Yumi chez sa grand-mère à la campagne. Sur la véranda baignée de soleil, elles fabriquent ensemble les shōryō-uma en concombre et en aubergine.",
+          "summaryEn": "In mid-August, Emma accompanies Yumi to her grandmother's countryside home. On the sunlit wooden veranda, they craft traditional shōryō-uma figures from cucumber and eggplant.",
+          "charCount": 949
+        },
+        {
+          "id": "chap-2",
+          "chapterNumber": 2,
+          "titleJa": "二：お墓参り と ご先祖様",
+          "titleFr": "Chapitre 2 : La visite au cimetière et les ancêtres",
+          "titleEn": "Chapter 2: Visiting the Family Grave",
+          "summaryFr": "Dans la fraîcheur du matin, Emma, Yumi et la grand-mère montent au cimetière familial sur la colline. Entre eau claire, fleurs et encens, la grand-mère évoque avec émotion les souvenirs du grand-père.",
+          "summaryEn": "In the cool morning shade, Emma, Yumi, and Grandmother climb to the family grave on the hillside. Offering water, flowers, and incense, Grandmother warmly recalls memories of Yumi's grandfather.",
+          "charCount": 871
+        },
+        {
+          "id": "chap-3",
+          "chapterNumber": 3,
+          "titleJa": "三：迎え火 と 仏壇 の 記憶",
+          "titleFr": "Chapitre 3 : Le feu d'accueil et la mémoire de l'autel",
+          "titleEn": "Chapter 3: The Welcome Fire and Home Altar",
+          "summaryFr": "Au crépuscule du 13 août, elles allument un petit feu d'accueil (mukaebi) devant l'entrée pour guider les ancêtres. Autour de l'autel familial et d'un verre de thé d'orge glacé, les souvenirs reprennent vie.",
+          "summaryEn": "At dusk on August 13th, they light a small welcome fire (mukaebi) by the entrance to guide the ancestors home. Beside the glowing family altar and chilled barley tea, old stories come warmly alive.",
+          "charCount": 758
+        },
+        {
+          "id": "chap-4",
+          "chapterNumber": 4,
+          "titleJa": "四：夜風 に 揺れる 盆踊り",
+          "titleFr": "Chapitre 4 : Le Bon Odori dans la brise nocturne",
+          "titleEn": "Chapter 4: Bon Odori in the Night Breeze",
+          "summaryFr": "Le soir du 14 août, tout le village se rassemble sous les lanternes du sanctuaire. La grand-mère révèle le sens profond du Bon Odori : une danse pour accueillir et réconforter les esprits.",
+          "summaryEn": "On the evening of August 14th, the whole village gathers beneath the lanterns of the shrine courtyard. Grandmother shares the deeper meaning of Bon Odori: a circle dance to welcome and comfort returning spirits.",
+          "charCount": 697
+        },
+        {
+          "id": "chap-5",
+          "chapterNumber": 5,
+          "titleJa": "五：川 を 流れる 灯籠",
+          "titleFr": "Chapitre 5 : Les lanternes flottantes sur la rivière",
+          "titleEn": "Chapter 5: Floating Lanterns on the River",
+          "summaryFr": "Le 15 août à la tombée du jour, elles descendent au bord de la rivière pour le tōrō nagashi. Emma dépose délicatement sa lanterne allumée sur l'eau calme et contemple le fleuve de lumières.",
+          "summaryEn": "At dusk on August 15th, they walk down to the quiet river for tōrō nagashi. Emma gently sets her glowing lantern onto the calm surface and watches a river of warm lights drift toward the mountains.",
+          "charCount": 760
+        },
+        {
+          "id": "chap-6",
+          "chapterNumber": 6,
+          "titleJa": "六：送り火 と 来年 の 約束",
+          "titleFr": "Chapitre 6 : Le feu d'adieu et la promesse de l'année prochaine",
+          "titleEn": "Chapter 6: The Farewell Fire and Next Year's Promise",
+          "summaryFr": "Le matin du 16 août, elles allument le feu d'adieu (okuribi) puis savourent une tranche de pastèque sur la véranda. Emma comprend la beauté apaisante de l'Obon et promet de revenir l'été prochain.",
+          "summaryEn": "On the morning of August 16th, they kindle the farewell fire (okuribi) and later share chilled watermelon on the sunlit veranda. Deeply touched, Emma promises to return again next summer.",
+          "charCount": 720
+        }
+      ],
+      "version": "753b93a61052",
+      "updatedAt": 1798610790714
     },
     {
       "id": "hachiko",

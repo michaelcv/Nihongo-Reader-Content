@@ -1364,6 +1364,323 @@
       "displayByJlpt": {
         "N2": "えほうまき"
       }
+    },
+    {
+      "word": "お盆",
+      "basicForm": "お盆",
+      "kanji": "お盆",
+      "reading": "おぼん",
+      "romaji": "obon",
+      "aliases": [
+        "おぼん"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Obon (fête bouddhiste d'août en hommage aux ancêtres)"
+      ],
+      "meaningEn": [
+        "Obon (August Buddhist festival honoring ancestors)"
+      ],
+      "displayByJlpt": {
+        "N2": "おぼん"
+      }
+    },
+    {
+      "word": "帰省",
+      "basicForm": "帰省",
+      "kanji": "帰省",
+      "reading": "きせい",
+      "romaji": "kisei",
+      "aliases": [
+        "きせい"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "retour dans sa famille / région natale"
+      ],
+      "meaningEn": [
+        "returning home to visit family"
+      ],
+      "displayByJlpt": {
+        "N3": "きせい"
+      }
+    },
+    {
+      "word": "精霊馬",
+      "basicForm": "精霊馬",
+      "kanji": "精霊馬",
+      "reading": "しょうりょううま",
+      "romaji": "shouryou-uma",
+      "aliases": [
+        "しょうりょううま"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "shōryō-uma (cheval de concombre et vache d'aubergine pour les ancêtres)"
+      ],
+      "meaningEn": [
+        "shōryō-uma (cucumber horse and eggplant cow offerings for ancestors)"
+      ],
+      "displayByJlpt": {
+        "N2": "しょうりょううま"
+      }
+    },
+    {
+      "word": "ご先祖様",
+      "basicForm": "ご先祖様",
+      "kanji": "ご先祖様",
+      "reading": "ごせんぞさま",
+      "romaji": "gosenzosama",
+      "aliases": [
+        "ごせんぞさま"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "ancêtres (forme respectueuse)"
+      ],
+      "meaningEn": [
+        "ancestors (respectful)"
+      ],
+      "displayByJlpt": {
+        "N4": "ごせんぞさま"
+      }
+    },
+    {
+      "word": "お墓参り",
+      "basicForm": "お墓参り",
+      "kanji": "お墓参り",
+      "reading": "おはかまいり",
+      "romaji": "ohakamairi",
+      "aliases": [
+        "おはかまいり"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "visite au cimetière / à la tombe"
+      ],
+      "meaningEn": [
+        "visit to a family grave"
+      ],
+      "displayByJlpt": {
+        "N2": "おはかまいり"
+      }
+    },
+    {
+      "word": "線香",
+      "basicForm": "線香",
+      "kanji": "線香",
+      "reading": "せんこう",
+      "romaji": "senkou",
+      "aliases": [
+        "せんこう"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "bâton d'encens"
+      ],
+      "meaningEn": [
+        "incense stick"
+      ],
+      "displayByJlpt": {
+        "N3": "せんこう"
+      }
+    },
+    {
+      "word": "手桶",
+      "basicForm": "手桶",
+      "kanji": "手桶",
+      "reading": "ておけ",
+      "romaji": "teoke",
+      "aliases": [
+        "ておけ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "seau en bois (utilisé au cimetière)"
+      ],
+      "meaningEn": [
+        "wooden bucket (for visiting a grave)"
+      ],
+      "displayByJlpt": {
+        "N2": "ておけ"
+      }
+    },
+    {
+      "word": "迎え火",
+      "basicForm": "迎え火",
+      "kanji": "迎え火",
+      "reading": "むかえび",
+      "romaji": "mukaebi",
+      "aliases": [
+        "むかえび"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "mukaebi (feu d'accueil allumé le 13 août)"
+      ],
+      "meaningEn": [
+        "mukaebi (welcoming fire lit on Aug 13)"
+      ],
+      "displayByJlpt": {
+        "N4": "むかえび"
+      }
+    },
+    {
+      "word": "送り火",
+      "basicForm": "送り火",
+      "kanji": "送り火",
+      "reading": "おくりび",
+      "romaji": "okuribi",
+      "aliases": [
+        "おくりび"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "okuribi (feu d'adieu allumé le 16 août)"
+      ],
+      "meaningEn": [
+        "okuribi (farewell fire lit on Aug 16)"
+      ],
+      "displayByJlpt": {
+        "N5": "おくりび"
+      }
+    },
+    {
+      "word": "仏壇",
+      "basicForm": "仏壇",
+      "kanji": "仏壇",
+      "reading": "ぶつだん",
+      "romaji": "butsudan",
+      "aliases": [
+        "ぶつだん"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "autel bouddhiste familial"
+      ],
+      "meaningEn": [
+        "household Buddhist altar"
+      ],
+      "displayByJlpt": {
+        "N2": "ぶつだん"
+      }
+    },
+    {
+      "word": "正座",
+      "basicForm": "正座",
+      "kanji": "正座",
+      "reading": "せいざ",
+      "romaji": "seiza",
+      "aliases": [
+        "せいざ"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "assise traditionnelle à genoux"
+      ],
+      "meaningEn": [
+        "formal kneeling posture (seiza)"
+      ],
+      "displayByJlpt": {
+        "N4": "せいざ"
+      }
+    },
+    {
+      "word": "灯籠",
+      "basicForm": "灯籠",
+      "kanji": "灯籠",
+      "reading": "とうろう",
+      "romaji": "tourou",
+      "aliases": [
+        "とうろう"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "lanterne traditionnelle"
+      ],
+      "meaningEn": [
+        "traditional lantern"
+      ],
+      "displayByJlpt": {
+        "N2": "とうろう"
+      }
+    },
+    {
+      "word": "灯籠流し",
+      "basicForm": "灯籠流し",
+      "kanji": "灯籠流し",
+      "reading": "とうろうながし",
+      "romaji": "tourou nagashi",
+      "aliases": [
+        "とうろうながし"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "tōrō nagashi (lâcher de lanternes flottantes sur la rivière)"
+      ],
+      "meaningEn": [
+        "tōrō nagashi (floating lantern ceremony on a river)"
+      ],
+      "displayByJlpt": {
+        "N2": "とうろうながし"
+      }
+    },
+    {
+      "word": "境内",
+      "basicForm": "境内",
+      "kanji": "境内",
+      "reading": "けいだい",
+      "romaji": "keidai",
+      "aliases": [
+        "けいだい"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "enceinte / cour d'un sanctuaire ou temple"
+      ],
+      "meaningEn": [
+        "grounds of a shrine or temple"
+      ],
+      "displayByJlpt": {
+        "N3": "けいだい"
+      }
+    },
+    {
+      "word": "目印",
+      "basicForm": "目印",
+      "kanji": "目印",
+      "reading": "めじるし",
+      "romaji": "mejirushi",
+      "aliases": [
+        "めじるし"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "repère",
+        "balise"
+      ],
+      "meaningEn": [
+        "landmark",
+        "guidepost"
+      ],
+      "displayByJlpt": {
+        "N3": "めじるし"
+      }
     }
   ]
 }

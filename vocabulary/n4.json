@@ -7535,6 +7535,156 @@
       "displayByJlpt": {
         "N3": "ほうがく"
       }
+    },
+    {
+      "word": "田舎",
+      "basicForm": "田舎",
+      "kanji": "田舎",
+      "reading": "いなか",
+      "romaji": "inaka",
+      "aliases": [
+        "いなか"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "campagne",
+        "province"
+      ],
+      "meaningEn": [
+        "countryside",
+        "rural area"
+      ],
+      "displayByJlpt": {
+        "N2": "いなか"
+      }
+    },
+    {
+      "word": "乗り物",
+      "basicForm": "乗り物",
+      "kanji": "乗り物",
+      "reading": "のりもの",
+      "romaji": "norimono",
+      "aliases": [
+        "のりもの"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "moyen de transport",
+        "véhicule"
+      ],
+      "meaningEn": [
+        "vehicle",
+        "conveyance"
+      ],
+      "displayByJlpt": {
+        "N4": "のりもの",
+        "N3": "乗りもの"
+      }
+    },
+    {
+      "word": "景色",
+      "basicForm": "景色",
+      "kanji": "景色",
+      "reading": "けしき",
+      "romaji": "keshiki",
+      "aliases": [
+        "けしき"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "paysage",
+        "vue"
+      ],
+      "meaningEn": [
+        "scenery",
+        "view"
+      ],
+      "displayByJlpt": {
+        "N4": "けしき"
+      }
+    },
+    {
+      "word": "昼間",
+      "basicForm": "昼間",
+      "kanji": "昼間",
+      "reading": "ひるま",
+      "romaji": "hiruma",
+      "aliases": [
+        "ひるま"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "en journée",
+        "pendant la journée"
+      ],
+      "meaningEn": [
+        "daytime",
+        "during the day"
+      ],
+      "displayByJlpt": {
+        "N5": "ひるま"
+      }
+    },
+    {
+      "word": "機会",
+      "basicForm": "機会",
+      "kanji": "機会",
+      "reading": "きかい",
+      "romaji": "kikai",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "occasion",
+        "opportunité"
+      ],
+      "meaningEn": [
+        "chance",
+        "opportunity"
+      ],
+      "displayByJlpt": {
+        "N4": "きかい"
+      }
+    },
+    {
+      "word": "亡くなる",
+      "basicForm": "亡くなる",
+      "kanji": "亡くなる",
+      "reading": "なくなる",
+      "romaji": "nakunaru",
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "décéder",
+        "disparaître"
+      ],
+      "meaningEn": [
+        "to pass away"
+      ],
+      "displayByJlpt": {
+        "N4": "なくなる"
+      }
+    },
+    {
+      "word": "四本",
+      "basicForm": "四本",
+      "kanji": "四本",
+      "reading": "よんほん",
+      "romaji": "yonhon",
+      "aliases": [
+        "よんほん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "quatre (objets longs)"
+      ],
+      "meaningEn": [
+        "four (long cylindrical objects)"
+      ]
     }
   ]
 }
