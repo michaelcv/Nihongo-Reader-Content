@@ -5039,6 +5039,182 @@
       "displayByJlpt": {
         "N3": "こおり"
       }
+    },
+    {
+      "word": "表す",
+      "basicForm": "表す",
+      "kanji": "表す",
+      "reading": "あらわす",
+      "romaji": "arawasu",
+      "aliases": [
+        "あらわす"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "exprimer",
+        "représenter",
+        "signifier"
+      ],
+      "meaningEn": [
+        "to express",
+        "to represent",
+        "to signify"
+      ],
+      "displayByJlpt": {
+        "N4": "あらわす"
+      }
+    },
+    {
+      "word": "豆",
+      "basicForm": "豆",
+      "kanji": "豆",
+      "reading": "まめ",
+      "romaji": "mame",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "haricot",
+        "soja",
+        "légumineuse"
+      ],
+      "meaningEn": [
+        "bean",
+        "soybean",
+        "pea"
+      ],
+      "displayByJlpt": {
+        "N2": "まめ"
+      }
+    },
+    {
+      "word": "福",
+      "basicForm": "福",
+      "kanji": "福",
+      "reading": "ふく",
+      "romaji": "fuku",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "bonheur",
+        "bonne fortune",
+        "chance"
+      ],
+      "meaningEn": [
+        "good fortune",
+        "luck",
+        "blessing"
+      ],
+      "displayByJlpt": {
+        "N4": "ふく"
+      }
+    },
+    {
+      "word": "内",
+      "basicForm": "内",
+      "kanji": "内",
+      "reading": "うち",
+      "romaji": "uchi",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "intérieur",
+        "dedans"
+      ],
+      "meaningEn": [
+        "inside",
+        "within"
+      ],
+      "displayByJlpt": {
+        "N4": "うち"
+      }
+    },
+    {
+      "word": "年齢",
+      "basicForm": "年齢",
+      "kanji": "年齢",
+      "reading": "ねんれい",
+      "romaji": "nenrei",
+      "aliases": [
+        "ねんれい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "âge"
+      ],
+      "meaningEn": [
+        "age"
+      ],
+      "displayByJlpt": {
+        "N3": "ねんれい"
+      }
+    },
+    {
+      "word": "数",
+      "basicForm": "数",
+      "kanji": "数",
+      "reading": "かず",
+      "romaji": "kazu",
+      "pos": "Nom",
+      "jlpt": "N3",
+      "meaningFr": [
+        "nombre",
+        "quantité"
+      ],
+      "meaningEn": [
+        "number",
+        "amount"
+      ],
+      "displayByJlpt": {
+        "N4": "かず"
+      }
+    },
+    {
+      "word": "過ごす",
+      "basicForm": "過ごす",
+      "kanji": "過ごす",
+      "reading": "すごす",
+      "romaji": "sugosu",
+      "aliases": [
+        "すごす"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N3",
+      "meaningFr": [
+        "passer (le temps)"
+      ],
+      "meaningEn": [
+        "to spend (time)"
+      ],
+      "displayByJlpt": {
+        "N4": "すごす"
+      }
+    },
+    {
+      "word": "香ばしい",
+      "basicForm": "香ばしい",
+      "kanji": "香ばしい",
+      "reading": "こうばしい",
+      "romaji": "koubashii",
+      "aliases": [
+        "こうばしい"
+      ],
+      "pos": "Adjectif en -i",
+      "jlpt": "N3",
+      "meaningFr": [
+        "grillé",
+        "odorant",
+        "parfumé"
+      ],
+      "meaningEn": [
+        "toasty",
+        "nutty",
+        "savory and fragrant"
+      ],
+      "displayByJlpt": {
+        "N3": "こうばしい"
+      }
     }
   ]
 }

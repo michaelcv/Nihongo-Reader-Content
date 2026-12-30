@@ -1301,6 +1301,69 @@
       "displayByJlpt": {
         "N2": "あおぐ"
       }
+    },
+    {
+      "word": "節分",
+      "basicForm": "節分",
+      "kanji": "節分",
+      "reading": "せつぶん",
+      "romaji": "setsubun",
+      "aliases": [
+        "せつぶん"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Setsubun (veille du printemps, 3 février)"
+      ],
+      "meaningEn": [
+        "Setsubun (day before the start of spring, Feb 3)"
+      ],
+      "displayByJlpt": {
+        "N2": "せつぶん"
+      }
+    },
+    {
+      "word": "豆まき",
+      "basicForm": "豆まき",
+      "kanji": "豆まき",
+      "reading": "まめまき",
+      "romaji": "mamemaki",
+      "aliases": [
+        "まめまき"
+      ],
+      "pos": "Nom, Verbe suru",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "lancer de haricots (rituel de Setsubun)"
+      ],
+      "meaningEn": [
+        "bean-throwing ritual at Setsubun"
+      ],
+      "displayByJlpt": {
+        "N2": "まめまき"
+      }
+    },
+    {
+      "word": "恵方巻",
+      "basicForm": "恵方巻",
+      "kanji": "恵方巻",
+      "reading": "えほうまき",
+      "romaji": "ehoumaki",
+      "aliases": [
+        "えほうまき"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "ehōmaki (rouleau de sushi porte-bonheur de Setsubun)"
+      ],
+      "meaningEn": [
+        "ehōmaki (lucky uncut sushi roll eaten at Setsubun)"
+      ],
+      "displayByJlpt": {
+        "N2": "えほうまき"
+      }
     }
   ]
 }

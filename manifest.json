@@ -1,8 +1,8 @@
 {
-  "version": "bbc18a757d0f",
-  "generatedAt": "2026-12-30T04:48:14.168Z",
-  "vocabularyVersion": "5cf139e6b084",
-  "vocabularyCount": 1190,
+  "version": "3edfdb0189ba",
+  "generatedAt": "2026-12-30T05:25:38.674Z",
+  "vocabularyVersion": "0dde2665ec8d",
+  "vocabularyCount": 1209,
   "texts": [
     {
       "id": "asking-directions",
@@ -135,6 +135,39 @@
       "charCount": 838,
       "version": "e3a4b5a09e41",
       "updatedAt": 1798432738467
+    },
+    {
+      "id": "emma-setsubun",
+      "titleJa": "エマ の 節分 — 豆まき と 恵方巻",
+      "titleFr": "Emma fête Setsubun : Lancer de haricots et ehōmaki",
+      "titleEn": "Emma Celebrates Setsubun: Bean-Throwing and Ehōmaki",
+      "level": "N4",
+      "author": "Nihongo Reader Culture",
+      "authorEn": "Nihongo Reader Culture",
+      "category": "Culture & Société",
+      "categoryEn": "Culture & Society",
+      "tags": [
+        "Culture & Société",
+        "Traditions",
+        "Hiver",
+        "Emma",
+        "N4"
+      ],
+      "tagsEn": [
+        "Culture & Society",
+        "Traditions",
+        "Winter",
+        "Emma",
+        "N4"
+      ],
+      "descriptionFr": "Le 3 février, Emma découvre Setsubun chez son amie Yumi : lancer les haricots grillés (mamemaki) en criant « Oni wa soto, fuku wa uchi ! », manger son âge en haricots et déguster un ehōmaki en silence vers la direction faste de l'année (JLPT N4).",
+      "descriptionEn": "On February 3rd, Emma discovers Setsubun at her friend Yumi's home: tossing roasted soybeans (mamemaki) while calling out \"Oni wa soto, fuku wa uchi!\", eating one's age in beans, and silently enjoying an ehōmaki roll facing the year's lucky direction (JLPT N4).",
+      "imageUrl": "images/emma_setsubun_n4_1798608200845.jpg",
+      "text": "{二月|にがつ} {三日|みっか} は、{日本|にほん} で「{節分|せつぶん}」という {昔|むかし} から の {行事|ぎょうじ} の {日|ひ} です。\n{冬|ふゆ} が {終|お}わって {春|はる} が {始|はじ}まる {前|まえ} の {日|ひ} を {表|あらわ}して います。\nエマ は {友達|ともだち} の ゆみ の {家|いえ} に {行|い}くと、{木|き} の {小|ちい}さい {箱|はこ} に {入|はい}った {豆|まめ} と、{赤|あか}い {鬼|おに} の お{面|めん} を {見|み}つけました。\n\n「{節分|せつぶん} には『{豆|まめ}まき』を する ん です よ。」と ゆみ が {笑顔|えがお} で {教|おし}えて くれました。\n「{悪|わる}い {鬼|おに} を {外|そと} に {出|だ}して、{幸|しあわ}せ と {健康|けんこう} を {家|いえ} に {呼|よ}ぶ ため です。」\nゆみ が {赤|あか}い {鬼|おに} の お{面|めん} を {持|も}って {笑|わら}うと、エマ は {戸|と} を {開|あ}けて {豆|まめ} を {投|な}げました。\n「{鬼|おに} は {外|そと}！ {福|ふく} は {内|うち}！」と {大|おお}きい {声|こえ} で {言|い}いながら、{二人|ふたり} は {楽|たの}しく {笑|わら}いました。\n\n{豆|まめ}まき の {後|あと} は、{自分|じぶん} の {年齢|ねんれい} と {同|おな}じ {数|かず} だけ {豆|まめ} を {食|た}べます。\n「{今年|ことし} も {元気|げんき} に {過|す}ごせる ように {願|ねが}って {食|た}べる ん です よ。」と ゆみ が {説明|せつめい} しました。\nエマ は {数|かぞ}えながら {食|た}べて、「{香|こう}ばしくて {美味|おい}しい です ね！」と {嬉|うれ}しそうに {言|い}いました。\n\n{最後|さいご} に、{二人|ふたり} は {太|ふと}い お{寿司|すし} の「{恵方巻|えほうまき}」を テーブル に {並|なら}べました。\n「{恵方巻|えほうまき} は {切|き}ら ない で、{今年|ことし} の いい {方角|ほうがく} を {向|む}いて {静|しず}か に {食|た}べます。」\nエマ と ゆみ は {目|め} を {閉|と}じて、{話|はな}さ ない で {一本|いっぽん} {食|た}べ {終|お}わりました。\n{庭|にわ} に は ピンク{色|いろ} の {梅|うめ} の {花|はな} が {咲|さ}いて いて、もうすぐ {春|はる} が {来|く}る と {感|かん}じました。",
+      "preview": "{二月|にがつ} {三日|みっか} は、{日本|にほん} で「{節分|せつぶん}」という {昔|むかし} から の {行事|ぎょうじ} の {日|ひ} です。\n{冬|ふゆ} が {終|お}わって {春|はる} が {始|はじ}まる {前|まえ} の {日|ひ} を {表|あらわ}",
+      "charCount": 974,
+      "version": "49e73872ca43",
+      "updatedAt": 1798608246025
     },
     {
       "id": "emma-shrine-temple",

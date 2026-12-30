@@ -7445,6 +7445,96 @@
         "N5": "おどりかた",
         "N3": "おどり方"
       }
+    },
+    {
+      "word": "投げる",
+      "basicForm": "投げる",
+      "kanji": "投げる",
+      "reading": "なげる",
+      "romaji": "nageru",
+      "aliases": [
+        "なげる"
+      ],
+      "pos": "Verbe Ichidan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "lancer",
+        "jeter"
+      ],
+      "meaningEn": [
+        "to throw",
+        "to toss"
+      ],
+      "displayByJlpt": {
+        "N4": "なげる"
+      }
+    },
+    {
+      "word": "食べ終わる",
+      "basicForm": "食べ終わる",
+      "kanji": "食べ終わる",
+      "reading": "たべおわる",
+      "romaji": "tabeowaru",
+      "aliases": [
+        "たべおわる"
+      ],
+      "pos": "Verbe Godan",
+      "jlpt": "N4",
+      "meaningFr": [
+        "finir de manger"
+      ],
+      "meaningEn": [
+        "to finish eating"
+      ],
+      "displayByJlpt": {
+        "N5": "食べおわる"
+      }
+    },
+    {
+      "word": "行事",
+      "basicForm": "行事",
+      "kanji": "行事",
+      "reading": "ぎょうじ",
+      "romaji": "gyouji",
+      "aliases": [
+        "ぎょうじ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "événement traditionnel",
+        "cérémonie"
+      ],
+      "meaningEn": [
+        "event",
+        "traditional observance"
+      ],
+      "displayByJlpt": {
+        "N5": "ぎょうじ"
+      }
+    },
+    {
+      "word": "方角",
+      "basicForm": "方角",
+      "kanji": "方角",
+      "reading": "ほうがく",
+      "romaji": "hougaku",
+      "aliases": [
+        "ほうがく"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "direction",
+        "point cardinal"
+      ],
+      "meaningEn": [
+        "direction",
+        "compass point"
+      ],
+      "displayByJlpt": {
+        "N3": "ほうがく"
+      }
     }
   ]
 }
