@@ -4283,9 +4283,6 @@
       "kanji": "降りる",
       "reading": "おりる",
       "romaji": "oriru",
-      "aliases": [
-        "おりる"
-      ],
       "pos": "Verbe Ichidan",
       "jlpt": "N5",
       "meaningFr": [
@@ -9979,6 +9976,436 @@
       ],
       "displayByJlpt": {
         "N3": "と"
+      }
+    },
+    {
+      "word": "三月",
+      "basicForm": "三月",
+      "kanji": "三月",
+      "reading": "さんがつ",
+      "romaji": "sangatsu",
+      "aliases": [
+        "さんがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "mars"
+      ],
+      "meaningEn": [
+        "March"
+      ]
+    },
+    {
+      "word": "五月",
+      "basicForm": "五月",
+      "kanji": "五月",
+      "reading": "ごがつ",
+      "romaji": "gogatsu",
+      "aliases": [
+        "ごがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "mai"
+      ],
+      "meaningEn": [
+        "May"
+      ]
+    },
+    {
+      "word": "五日",
+      "basicForm": "五日",
+      "kanji": "五日",
+      "reading": "いつか",
+      "romaji": "itsuka",
+      "aliases": [
+        "いつか"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le 5 du mois",
+        "cinq jours"
+      ],
+      "meaningEn": [
+        "5th day of the month",
+        "five days"
+      ]
+    },
+    {
+      "word": "十一月",
+      "basicForm": "十一月",
+      "kanji": "十一月",
+      "reading": "じゅういちがつ",
+      "romaji": "juuichigatsu",
+      "aliases": [
+        "じゅういちがつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "novembre"
+      ],
+      "meaningEn": [
+        "November"
+      ]
+    },
+    {
+      "word": "十五日",
+      "basicForm": "十五日",
+      "kanji": "十五日",
+      "reading": "じゅうごにち",
+      "romaji": "juugonichi",
+      "aliases": [
+        "じゅうごにち"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "le 15 du mois",
+        "quinze jours"
+      ],
+      "meaningEn": [
+        "15th day of the month",
+        "fifteen days"
+      ]
+    },
+    {
+      "word": "三歳",
+      "basicForm": "三歳",
+      "kanji": "三歳",
+      "reading": "さんさい",
+      "romaji": "sansai",
+      "aliases": [
+        "さんさい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "trois ans"
+      ],
+      "meaningEn": [
+        "three years old"
+      ],
+      "displayByJlpt": {
+        "N4": "三さい"
+      }
+    },
+    {
+      "word": "五歳",
+      "basicForm": "五歳",
+      "kanji": "五歳",
+      "reading": "ごさい",
+      "romaji": "gosai",
+      "aliases": [
+        "ごさい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "cinq ans"
+      ],
+      "meaningEn": [
+        "five years old"
+      ],
+      "displayByJlpt": {
+        "N4": "五さい"
+      }
+    },
+    {
+      "word": "七歳",
+      "basicForm": "七歳",
+      "kanji": "七歳",
+      "reading": "ななさい",
+      "romaji": "nanasai",
+      "aliases": [
+        "ななさい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sept ans"
+      ],
+      "meaningEn": [
+        "seven years old"
+      ],
+      "displayByJlpt": {
+        "N4": "七さい"
+      }
+    },
+    {
+      "word": "男の子",
+      "basicForm": "男の子",
+      "kanji": "男の子",
+      "reading": "おとこのこ",
+      "romaji": "otoko no ko",
+      "aliases": [
+        "おとこのこ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "garçon"
+      ],
+      "meaningEn": [
+        "boy"
+      ]
+    },
+    {
+      "word": "着く",
+      "basicForm": "着く",
+      "kanji": "着く",
+      "reading": "つく",
+      "romaji": "tsuku",
+      "pos": "Verbe",
+      "jlpt": "N5",
+      "meaningFr": [
+        "arriver"
+      ],
+      "meaningEn": [
+        "to arrive"
+      ],
+      "displayByJlpt": {
+        "N5": "つく"
+      }
+    },
+    {
+      "word": "向こう",
+      "basicForm": "向こう",
+      "kanji": "向こう",
+      "reading": "むこう",
+      "romaji": "mukou",
+      "aliases": [
+        "むこう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "de l'autre côté",
+        "au-delà"
+      ],
+      "meaningEn": [
+        "beyond",
+        "over there",
+        "the other side"
+      ],
+      "displayByJlpt": {
+        "N4": "むこう"
+      }
+    },
+    {
+      "word": "赤",
+      "basicForm": "赤",
+      "kanji": "赤",
+      "reading": "あか",
+      "romaji": "aka",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "rouge (couleur)"
+      ],
+      "meaningEn": [
+        "red (color)"
+      ],
+      "displayByJlpt": {
+        "N5": "あか"
+      }
+    },
+    {
+      "word": "白",
+      "basicForm": "白",
+      "kanji": "白",
+      "reading": "しろ",
+      "romaji": "shiro",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "blanc (couleur)"
+      ],
+      "meaningEn": [
+        "white (color)"
+      ]
+    },
+    {
+      "word": "青",
+      "basicForm": "青",
+      "kanji": "青",
+      "reading": "あお",
+      "romaji": "ao",
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "bleu (couleur)"
+      ],
+      "meaningEn": [
+        "blue (color)"
+      ],
+      "displayByJlpt": {
+        "N5": "あお"
+      }
+    },
+    {
+      "word": "一枚",
+      "basicForm": "一枚",
+      "kanji": "一枚",
+      "reading": "いちまい",
+      "romaji": "ichimai",
+      "aliases": [
+        "いちまい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "une pièce (objet plat)",
+        "une feuille"
+      ],
+      "meaningEn": [
+        "one flat object",
+        "one sheet/photo"
+      ],
+      "displayByJlpt": {
+        "N3": "一まい"
+      }
+    },
+    {
+      "word": "七時",
+      "basicForm": "七時",
+      "kanji": "七時",
+      "reading": "しちじ",
+      "romaji": "shichiji",
+      "aliases": [
+        "しちじ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "sept heures"
+      ],
+      "meaningEn": [
+        "seven o'clock"
+      ]
+    },
+    {
+      "word": "八時",
+      "basicForm": "八時",
+      "kanji": "八時",
+      "reading": "はちじ",
+      "romaji": "hachiji",
+      "aliases": [
+        "はちじ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "huit heures"
+      ],
+      "meaningEn": [
+        "eight o'clock"
+      ]
+    },
+    {
+      "word": "八時半",
+      "basicForm": "八時半",
+      "kanji": "八時半",
+      "reading": "はちじはん",
+      "romaji": "hachijihan",
+      "aliases": [
+        "はちじはん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "huit heures et demie"
+      ],
+      "meaningEn": [
+        "half past eight"
+      ]
+    },
+    {
+      "word": "二十五分",
+      "basicForm": "二十五分",
+      "kanji": "二十五分",
+      "reading": "にじゅうごふん",
+      "romaji": "nijuugofun",
+      "aliases": [
+        "にじゅうごふん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "vingt-cinq minutes"
+      ],
+      "meaningEn": [
+        "twenty-five minutes"
+      ],
+      "displayByJlpt": {
+        "N5": "二十五ふん"
+      }
+    },
+    {
+      "word": "一時間半",
+      "basicForm": "一時間半",
+      "kanji": "一時間半",
+      "reading": "いちじかんはん",
+      "romaji": "ichijikanhan",
+      "aliases": [
+        "いちじかんはん"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "une heure et demie"
+      ],
+      "meaningEn": [
+        "one and a half hours"
+      ]
+    },
+    {
+      "word": "右手",
+      "basicForm": "右手",
+      "kanji": "右手",
+      "reading": "みぎて",
+      "romaji": "migite",
+      "aliases": [
+        "みぎて"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "main droite",
+        "côté droit"
+      ],
+      "meaningEn": [
+        "right hand",
+        "right side"
+      ],
+      "displayByJlpt": {
+        "N5": "右て"
+      }
+    },
+    {
+      "word": "左手",
+      "basicForm": "左手",
+      "kanji": "左手",
+      "reading": "ひだりて",
+      "romaji": "hidarite",
+      "aliases": [
+        "ひだりて"
+      ],
+      "pos": "Nom",
+      "jlpt": "N5",
+      "meaningFr": [
+        "main gauche",
+        "côté gauche"
+      ],
+      "meaningEn": [
+        "left hand",
+        "left side"
+      ],
+      "displayByJlpt": {
+        "N5": "左て"
       }
     }
   ]

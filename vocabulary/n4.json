@@ -7685,6 +7685,342 @@
       "meaningEn": [
         "four (long cylindrical objects)"
       ]
+    },
+    {
+      "word": "人形",
+      "basicForm": "人形",
+      "kanji": "人形",
+      "reading": "にんぎょう",
+      "romaji": "ningyou",
+      "aliases": [
+        "にんぎょう"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "poupée",
+        "figurine"
+      ],
+      "meaningEn": [
+        "doll",
+        "figure"
+      ],
+      "displayByJlpt": {
+        "N4": "にんぎょう"
+      }
+    },
+    {
+      "word": "祝日",
+      "basicForm": "祝日",
+      "kanji": "祝日",
+      "reading": "しゅくじつ",
+      "romaji": "shukujitsu",
+      "aliases": [
+        "しゅくじつ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "jour férié"
+      ],
+      "meaningEn": [
+        "national holiday"
+      ],
+      "displayByJlpt": {
+        "N3": "しゅくじつ"
+      }
+    },
+    {
+      "word": "色とりどり",
+      "basicForm": "色とりどり",
+      "kanji": "色とりどり",
+      "reading": "いろとりどり",
+      "romaji": "irotoridori",
+      "aliases": [
+        "いろとりどり"
+      ],
+      "pos": "Adjectif en -na",
+      "jlpt": "N4",
+      "meaningFr": [
+        "multicolore",
+        "aux couleurs variées"
+      ],
+      "meaningEn": [
+        "colorful",
+        "multicolored"
+      ],
+      "displayByJlpt": {
+        "N5": "いろとりどり"
+      }
+    },
+    {
+      "word": "興味",
+      "basicForm": "興味",
+      "kanji": "興味",
+      "reading": "きょうみ",
+      "romaji": "kyoumi",
+      "aliases": [
+        "きょうみ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "intérêt",
+        "curiosité"
+      ],
+      "meaningEn": [
+        "interest",
+        "curiosity"
+      ],
+      "displayByJlpt": {
+        "N2": "きょうみ"
+      }
+    },
+    {
+      "word": "願い",
+      "basicForm": "願い",
+      "kanji": "願い",
+      "reading": "ねがい",
+      "romaji": "negai",
+      "aliases": [
+        "ねがい"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "souhait",
+        "vœu",
+        "prière"
+      ],
+      "meaningEn": [
+        "wish",
+        "desire",
+        "prayer"
+      ],
+      "displayByJlpt": {
+        "N4": "ねがい"
+      }
+    },
+    {
+      "word": "細長い",
+      "basicForm": "細長い",
+      "kanji": "細長い",
+      "reading": "ほそながい",
+      "romaji": "hosonagai",
+      "aliases": [
+        "ほそながい"
+      ],
+      "pos": "Adjectif en -i",
+      "jlpt": "N4",
+      "meaningFr": [
+        "long et fin",
+        "allongé"
+      ],
+      "meaningEn": [
+        "long and slender"
+      ],
+      "displayByJlpt": {
+        "N3": "ほそながい"
+      }
+    },
+    {
+      "word": "紙袋",
+      "basicForm": "紙袋",
+      "kanji": "紙袋",
+      "reading": "かみぶくろ",
+      "romaji": "kamibukuro",
+      "aliases": [
+        "かみぶくろ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "sac en papier"
+      ],
+      "meaningEn": [
+        "paper bag"
+      ],
+      "displayByJlpt": {
+        "N3": "かみぶくろ"
+      }
+    },
+    {
+      "word": "上がる",
+      "basicForm": "上がる",
+      "kanji": "上がる",
+      "reading": "あがる",
+      "romaji": "agaru",
+      "aliases": [
+        "あがる"
+      ],
+      "pos": "Verbe",
+      "jlpt": "N4",
+      "meaningFr": [
+        "monter",
+        "s'élever"
+      ],
+      "meaningEn": [
+        "to go up",
+        "to rise"
+      ]
+    },
+    {
+      "word": "下りる",
+      "basicForm": "下りる",
+      "kanji": "下りる",
+      "reading": "おりる",
+      "romaji": "oriru",
+      "pos": "Verbe",
+      "jlpt": "N4",
+      "meaningFr": [
+        "descendre"
+      ],
+      "meaningEn": [
+        "to go down",
+        "to descend"
+      ]
+    },
+    {
+      "word": "何度",
+      "basicForm": "何度",
+      "kanji": "何度",
+      "reading": "なんど",
+      "romaji": "nando",
+      "aliases": [
+        "なんど"
+      ],
+      "pos": "Adverbe",
+      "jlpt": "N4",
+      "meaningFr": [
+        "combien de fois",
+        "maintes fois"
+      ],
+      "meaningEn": [
+        "how many times",
+        "repeatedly"
+      ],
+      "displayByJlpt": {
+        "N5": "何ど"
+      }
+    },
+    {
+      "word": "お知らせ",
+      "basicForm": "お知らせ",
+      "kanji": "お知らせ",
+      "reading": "おしらせ",
+      "romaji": "oshirase",
+      "aliases": [
+        "おしらせ"
+      ],
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "annonce",
+        "avis"
+      ],
+      "meaningEn": [
+        "notice",
+        "announcement"
+      ],
+      "displayByJlpt": {
+        "N5": "おしらせ"
+      }
+    },
+    {
+      "word": "アナウンス",
+      "basicForm": "アナウンス",
+      "kanji": "アナウンス",
+      "reading": "あなうんす",
+      "romaji": "anaunsu",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "annonce (au haut-parleur)"
+      ],
+      "meaningEn": [
+        "announcement (over PA)"
+      ]
+    },
+    {
+      "word": "スタッフ",
+      "basicForm": "スタッフ",
+      "kanji": "スタッフ",
+      "reading": "すたっふ",
+      "romaji": "sutaffu",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "personnel",
+        "équipe"
+      ],
+      "meaningEn": [
+        "staff"
+      ]
+    },
+    {
+      "word": "コーナー",
+      "basicForm": "コーナー",
+      "kanji": "コーナー",
+      "reading": "こーなー",
+      "romaji": "koonaa",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "coin",
+        "espace"
+      ],
+      "meaningEn": [
+        "corner",
+        "section"
+      ]
+    },
+    {
+      "word": "ベランダ",
+      "basicForm": "ベランダ",
+      "kanji": "ベランダ",
+      "reading": "べらんだ",
+      "romaji": "beranda",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "véranda",
+        "balcon"
+      ],
+      "meaningEn": [
+        "veranda",
+        "balcony"
+      ]
+    },
+    {
+      "word": "レジャーシート",
+      "basicForm": "レジャーシート",
+      "kanji": "レジャーシート",
+      "reading": "れじゃーしーと",
+      "romaji": "rejaashiito",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "natte de pique-nique"
+      ],
+      "meaningEn": [
+        "picnic mat",
+        "ground sheet"
+      ]
+    },
+    {
+      "word": "ヒーロー",
+      "basicForm": "ヒーロー",
+      "kanji": "ヒーロー",
+      "reading": "ひーろー",
+      "romaji": "hiiroo",
+      "pos": "Nom",
+      "jlpt": "N4",
+      "meaningFr": [
+        "héros"
+      ],
+      "meaningEn": [
+        "hero"
+      ]
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "version": "6a8faa9ae4e0",
-  "generatedAt": "2026-12-30T06:07:46.771Z",
-  "vocabularyVersion": "4b0986471672",
-  "vocabularyCount": 1287,
+  "version": "fc1fbced92fd",
+  "generatedAt": "2026-12-31T01:47:54.361Z",
+  "vocabularyVersion": "b480f995f6d1",
+  "vocabularyCount": 1377,
   "texts": [
     {
       "id": "asking-directions",
@@ -69,6 +69,72 @@
       "charCount": 457,
       "version": "ff8d26b243bd",
       "updatedAt": 1798432738529
+    },
+    {
+      "id": "emma-hina-matsuri",
+      "titleJa": "エマ の 雛祭り — 桃 の 節句 と 雛人形",
+      "titleFr": "Emma fête Hina Matsuri : Les poupées et les fleurs de pêcher",
+      "titleEn": "Emma Celebrates Hina Matsuri: Dolls and Peach Blossoms",
+      "level": "N4",
+      "author": "Nihongo Reader Culture",
+      "authorEn": "Nihongo Reader Culture",
+      "category": "Culture & Société",
+      "categoryEn": "Culture & Society",
+      "tags": [
+        "Culture & Société",
+        "Traditions",
+        "Printemps",
+        "Emma",
+        "N4"
+      ],
+      "tagsEn": [
+        "Culture & Society",
+        "Traditions",
+        "Spring",
+        "Emma",
+        "N4"
+      ],
+      "descriptionFr": "Le 3 mars, Emma découvre Hina Matsuri chez Yumi : les poupées traditionnelles disposées sur une estrade rouge, les fleurs de pêcher, les biscuits hina-arare et le chirashizushi pour souhaiter santé et bonheur aux jeunes filles (JLPT N4).",
+      "descriptionEn": "On March 3rd, Emma explores Hina Matsuri at Yumi's house: traditional dolls displayed on a red tiered stand, pink peach blossoms, colorful hina-arare snacks, and chirashizushi wishing girls health and happiness (JLPT N4).",
+      "imageUrl": "images/emma_hina_matsuri_n4_1798680575520.jpg",
+      "text": "{三月|さんがつ} {三日|みっか} は、{日本|にほん} で「{雛祭|ひなまつ}り」と {呼|よ}ばれる {女|おんな}の{子|こ} の {日|ひ} です。\n{桃|もも} の {花|はな} が {咲|さ}く {季節|きせつ} な ので、「{桃|もも} の {節句|せっく}」と も {言|い}います。\nエマ は {友達|ともだち} の ゆみ の {家|いえ} に {招|まね}かれて、{部屋|へや} に {飾|かざ}られた {立派|りっぱ} な「{雛人形|ひなにんぎょう}」を {見|み}ました。\n\n{赤|あか}い {布|ぬの} を {敷|し}いた {段|だん} の {一番|いちばん} {上|うえ} には、{綺麗|きれい} な {着物|きもの} を {着|き}た お{内裏様|だいりさま} と お{雛様|ひなさま} が {並|なら}んで います。\n{後|うし}ろ の {金色|きんいろ} の {屏風|びょうぶ} が {光|ひか}って、とても {華|はな}やか です。\n「これは {昔|むかし} の {日本|にほん} の {結婚|けっこん} の {様子|ようす} を {表|あらわ}して います。」と ゆみ が {笑顔|えがお} で {説明|せつめい} しました。\n「{女|おんな}の{子|こ} が {元気|げんき} に {育|そだ}って、{幸|しあわ}せ に なります ように と {願|ねが}って {飾|かざ}る ん です よ。」\n\n{小|ちい}さい {机|つくえ} の {上|うえ} には、ピンク や {緑|みどり} や {白|しろ} の {可愛|かわい}い「ひなあられ」が {置|お}いて ありました。\n{色|いろ}とりどり の「ちらし{寿司|ずし}」も {並|なら}んで いて、{見|み}て いる だけ で {春|はる} の {気持|きも}ち に なります。\nエマ は ゆみ と {一緒|いっしょ} に {食|た}べながら、「{甘|あま}くて {香|こう}ばしい です ね。{花|はな} も お{人形|にんぎょう} も まるで {絵|え} の よう です！」と {喜|よろこ}びました。\n\n「でも、{雛祭|ひなまつ}り が {終|お}わったら、すぐ に {人形|にんぎょう} を {片付|かたづ}ける の です よ。」と ゆみ が {教|おし}えて くれました。\n「どうして ですか。」と エマ が {驚|おどろ}いて {聞|き}くと、ゆみ は ちょっと {笑|わら}って {答|こた}えました。\n「{遅|おそ}く まで {出|だ}して おく と、{結婚|けっこん} が {遅|おそ}く なる と {言|い}われて いる から です よ！」\n{外|そと} の {庭|にわ} では、{優|やさ}しい {風|かぜ} に {揺|ゆ}れる {桃|もも} の {花|はな} が、{二人|ふたり} の {笑顔|えがお} を {静|しず}か に {見守|みまも}って いました。",
+      "preview": "{三月|さんがつ} {三日|みっか} は、{日本|にほん} で「{雛祭|ひなまつ}り」と {呼|よ}ばれる {女|おんな}の{子|こ} の {日|ひ} です。\n{桃|もも} の {花|はな} が {咲|さ}く {季節|きせつ} な ので、「{桃|もも} の {節句|せっく}」と ",
+      "charCount": 1042,
+      "version": "396626609f4c",
+      "updatedAt": 1798680608239
+    },
+    {
+      "id": "emma-kodomo-no-hi",
+      "titleJa": "エマ の こどもの日 — 鯉のぼり と 柏餅",
+      "titleFr": "Emma fête Kodomo no Hi : Carpes koinobori et kashiwamochi",
+      "titleEn": "Emma Celebrates Kodomo no Hi: Carp Streamers and Kashiwamochi",
+      "level": "N4",
+      "author": "Nihongo Reader Culture",
+      "authorEn": "Nihongo Reader Culture",
+      "category": "Culture & Société",
+      "categoryEn": "Culture & Society",
+      "tags": [
+        "Culture & Société",
+        "Traditions",
+        "Printemps",
+        "Emma",
+        "N4"
+      ],
+      "tagsEn": [
+        "Culture & Society",
+        "Traditions",
+        "Spring",
+        "Emma",
+        "N4"
+      ],
+      "descriptionFr": "Le 5 mai, Emma découvre le Jour des Enfants (Kodomo no Hi) : les carpes koinobori flottant dans le vent, le casque de samouraï kabuto et les gâteaux de riz kashiwamochi enveloppés dans une feuille de chêne (JLPT N4).",
+      "descriptionEn": "On May 5th, Emma discovers Children's Day (Kodomo no Hi): colorful koinobori carp streamers swimming in the breeze, a traditional kabuto helmet, and kashiwamochi wrapped in oak leaves (JLPT N4).",
+      "imageUrl": "images/emma_kodomo_no_hi_n4_1798680573164.jpg",
+      "text": "{五月|ごがつ} {五日|いつか} は、{日本|にほん} で「こどもの{日|ひ}」という {祝日|しゅくじつ} です。\n{子供|こども}たち の {健康|けんこう} と {成長|せいちょう} を {祝|いわ}って、お{母|かあ}さん たち に も {感謝|かんしゃ} する {大切|たいせつ} な {日|ひ} です。\n{爽|さわ}やか な {青空|あおぞら} の {下|した}、エマ は ゆみ の {家|いえ} の {庭|にわ} で {大|おお}きい「{鯉|こい}のぼり」を {見上|みあ}げました。\n\n{黒|くろ}、{赤|あか}、{青|あお}、{緑|みどり} の {鯉|こい} が、{五月|ごがつ} の {風|かぜ} を {受|う}けて {元気|げんき} よく {空|そら} を {泳|およ}いで います。\n「どうして {鯉|こい} な の ですか。」と エマ が {不思議|ふしぎ}そうに {聞|き}きました。\nゆみ は {笑顔|えがお} で、「{鯉|こい} は {強|つよ}い {魚|さかな} で、{高|たか}い {滝|たき} も {登|のぼ}れる と {言|い}われて いる から です よ。」と {教|おし}えました。\n「{子供|こども}たち も、{鯉|こい} の ように {強|つよ}く {元気|げんき} に {育|そだ}って ほしい と いう {意味|いみ} な の。」\n\n{開|あ}いた {障子|しょうじ} の {奥|おく} には、{金色|きんいろ} の {飾|かざ}り が ついた「{兜|かぶと}」が {丁寧|ていねい} に {置|お}いて ありました。\n「{昔|むかし} の {武士|ぶし} の {帽子|ぼうし} です ね。とても かっこいい です！」と エマ は {目|め} を {輝|かがや}かせました。\n{庭|にわ} の すみ には、{紫|むらさき}{色|いろ} の「{菖蒲|しょうぶ}」の {花|はな} も {綺麗|きれい} に {咲|さ}いて います。\n\n{二人|ふたり} は {暖|あたた}かい {縁側|えんがわ} に {座|すわ}って、{緑|みどり} の {葉|は} に {包|つつ}まれた お{餅|もち} の「{柏餅|かしわもち}」を {食|た}べました。\n「{柏|かしわ} の {葉|は} は、{新|あたら}しい {葉|は} が {出|で}る まで {落|お}ち ない ん です よ。」と ゆみ が {説明|せつめい} しました。\n「だから、{家族|かぞく} が ずっと {続|つづ}く ように と いう {縁起|えんぎ} の いい お{菓子|かし} な の です。」\nエマ は {甘|あま}い {柏餅|かしわもち} を {楽|たの}しみ ながら、{青空|あおぞら} を {泳|およ}ぐ {鯉|こい}のぼり を いつまでも {眺|なが}めて いました。",
+      "preview": "{五月|ごがつ} {五日|いつか} は、{日本|にほん} で「こどもの{日|ひ}」という {祝日|しゅくじつ} です。\n{子供|こども}たち の {健康|けんこう} と {成長|せいちょう} を {祝|いわ}って、お{母|かあ}さん たち に も {感謝|かんしゃ} する {大切",
+      "charCount": 1006,
+      "version": "726040fa24c0",
+      "updatedAt": 1798680608202
     },
     {
       "id": "emma-konbini-culture",
@@ -168,6 +234,39 @@
       "charCount": 974,
       "version": "49e73872ca43",
       "updatedAt": 1798608246025
+    },
+    {
+      "id": "emma-shichi-go-san",
+      "titleJa": "エマ の 七五三 — 着物 と 千歳飴",
+      "titleFr": "Emma découvre Shichi-Go-San : Kimonos et chitose-ame",
+      "titleEn": "Emma Discovers Shichi-Go-San: Kimonos and Chitose-ame",
+      "level": "N4",
+      "author": "Nihongo Reader Culture",
+      "authorEn": "Nihongo Reader Culture",
+      "category": "Culture & Société",
+      "categoryEn": "Culture & Society",
+      "tags": [
+        "Culture & Société",
+        "Traditions",
+        "Automne",
+        "Emma",
+        "N4"
+      ],
+      "tagsEn": [
+        "Culture & Society",
+        "Traditions",
+        "Autumn",
+        "Emma",
+        "N4"
+      ],
+      "descriptionFr": "Le 15 novembre, au milieu des érables rouges et des ginkgos dorés, Emma découvre Shichi-Go-San au sanctuaire avec Yumi : les enfants de 3, 5 et 7 ans en kimono et hakama, les prières pour leur croissance et le long bonbon chitose-ame (JLPT N4).",
+      "descriptionEn": "On November 15th amid red maples and golden ginkgo leaves, Emma discovers Shichi-Go-San at the shrine with Yumi: children aged 3, 5, and 7 dressed in kimono and hakama, prayers for healthy growth, and long chitose-ame candy (JLPT N4).",
+      "imageUrl": "images/emma_shichigosan_n4_1798680865026.jpg",
+      "text": "{十一月|じゅういちがつ} {十五日|じゅうごにち} は、{日本|にほん} で「{七五三|しちごさん}」と {呼|よ}ばれる {大切|たいせつ} な {行事|ぎょうじ} の {日|ひ} です。\n{三歳|さんさい} と {五歳|ごさい} と {七歳|ななさい} の {子供|こども} の {成長|せいちょう} を {祝|いわ}って、{家族|かぞく} で {神社|じんじゃ} に {行|い}きます。\n{秋|あき} の {晴|は}れた {朝|あさ}、エマ は ゆみ と {一緒|いっしょ} に {紅葉|もみじ} が {美|うつく}しい {神社|じんじゃ} を {訪|おとず}れました。\n\n{神社|じんじゃ} の {道|みち} では、{色|いろ}とりどり の {着物|きもの} を {着|き}た {女|おんな}の{子|こ} や、{袴|はかま} の {男|おとこ}の{子|こ} を たくさん {見|み}ました。\n「わあ、とても {可愛|かわい}い です ね！ どうして {三歳|さんさい} と {五歳|ごさい} と {七歳|ななさい} な の ですか。」と エマ は {聞|き}きました。\nゆみ は {笑顔|えがお} で、「{昔|むかし} は {子供|こども} が {大|おお}きく なる の が {難|むずか}しかった から、この {年齢|ねんれい} で {元気|げんき} を {祈|いの}った ん です よ。」と {説明|せつめい} しました。\n\n{子供|こども}たち の {手|て} には、{赤|あか} と {白|しろ} の {細長|ほそなが}い {紙袋|かみぶくろ} が ありました。\n「その {袋|ふくろ} の {中|なか} には {何|なに} が {入|はい}って いる の ですか。」と エマ が {興味|きょうみ} を {持|も}って {聞|き}きました。\n「『{千歳飴|ちとせあめ}』と いう {長|なが}い あめ です。{長|なが}く {健康|けんこう} に {生|い}きられる ように と いう {願|ねが}い が {込|こ}められて います。」\n{袋|ふくろ} には、{長寿|ちょうじゅ} を {表|あらわ}す {松|まつ} や {鶴|つる} の {綺麗|きれい} な {絵|え} が {描|か}かれて いました。\n\n{金色|きんいろ} の {銀杏|いちょう} の {葉|は} が {舞|ま}う {中|なか}、{家族|かぞく} たち は {笑顔|えがお} で {写真|しゃしん} を {撮|と}って います。\nエマ も「{日本|にほん} では、{子供|こども} の {成長|せいちょう} を こんな に {温|あたた}かく {祝|いわ}う の です ね。」と {感動|かんどう} しました。\n{二人|ふたり} は {秋|あき} の {光|ひかり} に {包|つつ}まれた {神社|じんじゃ} を ゆっくり {歩|ある}き ながら、{心|こころ} が {温|あたた}かく なりました。",
+      "preview": "{十一月|じゅういちがつ} {十五日|じゅうごにち} は、{日本|にほん} で「{七五三|しちごさん}」と {呼|よ}ばれる {大切|たいせつ} な {行事|ぎょうじ} の {日|ひ} です。\n{三歳|さんさい} と {五歳|ごさい} と {七歳|ななさい} の {子供|こども}",
+      "charCount": 1048,
+      "version": "efe75ea10f99",
+      "updatedAt": 1798680908246
     },
     {
       "id": "emma-shrine-temple",
@@ -2593,6 +2692,41 @@
       "scenesCount": 11,
       "version": "b69046610d92",
       "updatedAt": 1798432738430
+    },
+    {
+      "id": "natsu-matsuri-night",
+      "format": "gamebook",
+      "titleJa": "夏祭り の 夜 と 狐 の お面",
+      "titleFr": "Une soirée de Natsu Matsuri",
+      "titleEn": "A Night at the Summer Festival",
+      "level": "N4",
+      "author": "Nihongo Reader Aventure",
+      "authorEn": "Nihongo Reader Adventure",
+      "category": "Livre-Jeu Interactif",
+      "categoryEn": "Interactive Gamebook",
+      "tags": [
+        "Livre-Jeu",
+        "Emma",
+        "Culture",
+        "Été",
+        "Festival",
+        "N4"
+      ],
+      "tagsEn": [
+        "Gamebook",
+        "Emma",
+        "Culture",
+        "Summer",
+        "Festival",
+        "N4"
+      ],
+      "synopsisFr": "Un livre-jeu interactif JLPT N4 avec Emma et Yumi au cœur d'un grand festival d'été japonais ! À sept heures du soir, sous les lanternes éclatantes du sanctuaire, un petit garçon a perdu son précieux masque de renard avant le feu d'artifice de huit heures et demie. Entre stands gourmands, pêche aux poissons rouges et escaliers du sanctuaire, vos choix guideront Emma vers quatre fins différentes.",
+      "synopsisEn": "An interactive JLPT N4 gamebook with Emma and Yumi at a lively Japanese summer festival! At 7:00 PM beneath the glowing lanterns of the shrine, a little boy has lost his treasured fox mask before the 8:30 PM fireworks. Between food stalls, goldfish scooping, and the hilltop shrine steps, your choices guide Emma toward four different endings.",
+      "coverImage": "images/emma_matsuri_cover_1798605953056.jpg",
+      "startChapterId": "node_torii",
+      "scenesCount": 11,
+      "version": "0693d117362f",
+      "updatedAt": 1798681597107
     },
     {
       "id": "shrine-quest",

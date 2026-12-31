@@ -258,7 +258,6 @@
       "reading": "しろ",
       "romaji": "shiro",
       "aliases": [
-        "しろ",
         "お城"
       ],
       "pos": "Nom",
@@ -1680,6 +1679,369 @@
       ],
       "displayByJlpt": {
         "N3": "めじるし"
+      }
+    },
+    {
+      "word": "雛祭り",
+      "basicForm": "雛祭り",
+      "kanji": "雛祭り",
+      "reading": "ひなまつり",
+      "romaji": "hina matsuri",
+      "aliases": [
+        "ひなまつり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Hina Matsuri (fête des filles, 3 mars)"
+      ],
+      "meaningEn": [
+        "Hina Matsuri (Girls' Day / Doll Festival, March 3)"
+      ],
+      "displayByJlpt": {
+        "N2": "ひなまつり"
+      }
+    },
+    {
+      "word": "節句",
+      "basicForm": "節句",
+      "kanji": "節句",
+      "reading": "せっく",
+      "romaji": "sekku",
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "fête saisonnière traditionnelle (sekku)"
+      ],
+      "meaningEn": [
+        "traditional seasonal festival (sekku)"
+      ],
+      "displayByJlpt": {
+        "N2": "せっく"
+      }
+    },
+    {
+      "word": "雛人形",
+      "basicForm": "雛人形",
+      "kanji": "雛人形",
+      "reading": "ひなにんぎょう",
+      "romaji": "hina ningyou",
+      "aliases": [
+        "ひなにんぎょう"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "poupées traditionnelles de Hina Matsuri"
+      ],
+      "meaningEn": [
+        "traditional Hina Matsuri dolls"
+      ],
+      "displayByJlpt": {
+        "N2": "ひなにんぎょう"
+      }
+    },
+    {
+      "word": "お内裏様",
+      "basicForm": "お内裏様",
+      "kanji": "お内裏様",
+      "reading": "おだいりさま",
+      "romaji": "odairisama",
+      "aliases": [
+        "おだいりさま"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "poupée représentant l'empereur (Hina Matsuri)"
+      ],
+      "meaningEn": [
+        "emperor doll (Hina Matsuri)"
+      ],
+      "displayByJlpt": {
+        "N3": "おだいりさま"
+      }
+    },
+    {
+      "word": "お雛様",
+      "basicForm": "お雛様",
+      "kanji": "お雛様",
+      "reading": "おひなさま",
+      "romaji": "ohinasama",
+      "aliases": [
+        "おひなさま"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "poupée représentant l'impératrice (Hina Matsuri)"
+      ],
+      "meaningEn": [
+        "empress doll (Hina Matsuri)"
+      ],
+      "displayByJlpt": {
+        "N2": "おひなさま"
+      }
+    },
+    {
+      "word": "屏風",
+      "basicForm": "屏風",
+      "kanji": "屏風",
+      "reading": "びょうぶ",
+      "romaji": "byoubu",
+      "aliases": [
+        "びょうぶ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "paravent japonais pliant"
+      ],
+      "meaningEn": [
+        "Japanese folding screen"
+      ],
+      "displayByJlpt": {
+        "N2": "びょうぶ"
+      }
+    },
+    {
+      "word": "ひなあられ",
+      "basicForm": "ひなあられ",
+      "reading": "ひなあられ",
+      "romaji": "hina arare",
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "petits crackers de riz sucrés colorés de Hina Matsuri"
+      ],
+      "meaningEn": [
+        "pastel sweet rice crackers eaten on Hina Matsuri"
+      ]
+    },
+    {
+      "word": "ちらし寿司",
+      "basicForm": "ちらし寿司",
+      "kanji": "ちらし寿司",
+      "reading": "ちらしずし",
+      "romaji": "chirashizushi",
+      "aliases": [
+        "ちらしずし"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "chirashizushi (bol de riz vinaigré garni)"
+      ],
+      "meaningEn": [
+        "chirashizushi (scattered sushi bowl)"
+      ],
+      "displayByJlpt": {
+        "N2": "ちらしずし"
+      }
+    },
+    {
+      "word": "こどもの日",
+      "basicForm": "こどもの日",
+      "kanji": "こどもの日",
+      "reading": "こどものひ",
+      "romaji": "kodomo no hi",
+      "aliases": [
+        "こどものひ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Jour des Enfants (5 mai)"
+      ],
+      "meaningEn": [
+        "Children's Day (May 5)"
+      ]
+    },
+    {
+      "word": "鯉のぼり",
+      "basicForm": "鯉のぼり",
+      "kanji": "鯉のぼり",
+      "reading": "こいのぼり",
+      "romaji": "koinobori",
+      "aliases": [
+        "こいのぼり"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "manches à air en forme de carpe (koinobori)"
+      ],
+      "meaningEn": [
+        "carp-shaped streamers (koinobori)"
+      ],
+      "displayByJlpt": {
+        "N2": "こいのぼり"
+      }
+    },
+    {
+      "word": "障子",
+      "basicForm": "障子",
+      "kanji": "障子",
+      "reading": "しょうじ",
+      "romaji": "shouji",
+      "aliases": [
+        "しょうじ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "porte coulissante en papier translucide (shōji)"
+      ],
+      "meaningEn": [
+        "sliding paper screen door (shōji)"
+      ],
+      "displayByJlpt": {
+        "N2": "しょうじ"
+      }
+    },
+    {
+      "word": "兜",
+      "basicForm": "兜",
+      "kanji": "兜",
+      "reading": "かぶと",
+      "romaji": "kabuto",
+      "aliases": [
+        "かぶと"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "casque traditionnel de samouraï (kabuto)"
+      ],
+      "meaningEn": [
+        "traditional samurai helmet (kabuto)"
+      ],
+      "displayByJlpt": {
+        "N2": "かぶと"
+      }
+    },
+    {
+      "word": "菖蒲",
+      "basicForm": "菖蒲",
+      "kanji": "菖蒲",
+      "reading": "しょうぶ",
+      "romaji": "shoubu",
+      "aliases": [
+        "しょうぶ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "iris japonais (shōbu, associé au 5 mai)"
+      ],
+      "meaningEn": [
+        "Japanese sweet flag iris (associated with May 5)"
+      ],
+      "displayByJlpt": {
+        "N2": "しょうぶ"
+      }
+    },
+    {
+      "word": "柏餅",
+      "basicForm": "柏餅",
+      "kanji": "柏餅",
+      "reading": "かしわもち",
+      "romaji": "kashiwamochi",
+      "aliases": [
+        "かしわもち"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "gâteau de riz enveloppé dans une feuille de chêne"
+      ],
+      "meaningEn": [
+        "rice cake wrapped in an oak leaf"
+      ],
+      "displayByJlpt": {
+        "N2": "かしわもち"
+      }
+    },
+    {
+      "word": "七五三",
+      "basicForm": "七五三",
+      "kanji": "七五三",
+      "reading": "しちごさん",
+      "romaji": "shichi-go-san",
+      "aliases": [
+        "しちごさん"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "Shichi-Go-San (fête des enfants de 3, 5 et 7 ans, 15 novembre)"
+      ],
+      "meaningEn": [
+        "Shichi-Go-San (celebration for children aged 3, 5, and 7, Nov 15)"
+      ]
+    },
+    {
+      "word": "袴",
+      "basicForm": "袴",
+      "kanji": "袴",
+      "reading": "はかま",
+      "romaji": "hakama",
+      "aliases": [
+        "はかま"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "hakama (pantalon-jupe traditionnel plissé)"
+      ],
+      "meaningEn": [
+        "hakama (traditional pleated skirt-trousers)"
+      ],
+      "displayByJlpt": {
+        "N2": "はかま"
+      }
+    },
+    {
+      "word": "千歳飴",
+      "basicForm": "千歳飴",
+      "kanji": "千歳飴",
+      "reading": "ちとせあめ",
+      "romaji": "chitose-ame",
+      "aliases": [
+        "ちとせあめ"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "chitose-ame (long bonbon de longévité offert à Shichi-Go-San)"
+      ],
+      "meaningEn": [
+        "chitose-ame (long longevity candy given at Shichi-Go-San)"
+      ],
+      "displayByJlpt": {
+        "N2": "ちとせあめ"
+      }
+    },
+    {
+      "word": "甚平",
+      "basicForm": "甚平",
+      "kanji": "甚平",
+      "reading": "じんべい",
+      "romaji": "jinbei",
+      "aliases": [
+        "じんべい"
+      ],
+      "pos": "Nom",
+      "jlpt": "Autre",
+      "meaningFr": [
+        "jinbei (vêtement d'été léger porté aux festivals)"
+      ],
+      "meaningEn": [
+        "jinbei (lightweight summer garment worn at festivals)"
+      ],
+      "displayByJlpt": {
+        "N4": "じんべい",
+        "N2": "じん平"
       }
     }
   ]

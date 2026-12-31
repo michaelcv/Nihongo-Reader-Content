@@ -1,0 +1,485 @@
+{
+  "id": "natsu-matsuri-night",
+  "format": "gamebook",
+  "titleJa": "夏祭り の 夜 と 狐 の お面",
+  "titleFr": "Une soirée de Natsu Matsuri",
+  "titleEn": "A Night at the Summer Festival",
+  "coverImage": "images/emma_matsuri_cover_1798605953056.jpg",
+  "synopsisFr": "Un livre-jeu interactif JLPT N4 avec Emma et Yumi au cœur d'un grand festival d'été japonais ! À sept heures du soir, sous les lanternes éclatantes du sanctuaire, un petit garçon a perdu son précieux masque de renard avant le feu d'artifice de huit heures et demie. Entre stands gourmands, pêche aux poissons rouges et escaliers du sanctuaire, vos choix guideront Emma vers quatre fins différentes.",
+  "synopsisEn": "An interactive JLPT N4 gamebook with Emma and Yumi at a lively Japanese summer festival! At 7:00 PM beneath the glowing lanterns of the shrine, a little boy has lost his treasured fox mask before the 8:30 PM fireworks. Between food stalls, goldfish scooping, and the hilltop shrine steps, your choices guide Emma toward four different endings.",
+  "author": "Nihongo Reader Aventure",
+  "authorEn": "Nihongo Reader Adventure",
+  "level": "N4",
+  "category": "Livre-Jeu Interactif",
+  "categoryEn": "Interactive Gamebook",
+  "tags": [
+    "Livre-Jeu",
+    "Emma",
+    "Culture",
+    "Été",
+    "Festival",
+    "N4"
+  ],
+  "tagsEn": [
+    "Gamebook",
+    "Emma",
+    "Culture",
+    "Summer",
+    "Festival",
+    "N4"
+  ],
+  "startChapterId": "node_torii",
+  "chapters": {
+    "node_torii": {
+      "id": "node_torii",
+      "chapterNumber": 1,
+      "titleJa": "一：赤い 鳥居 と 夏 の 音",
+      "titleFr": "Chapitre 1 : Le torii rouge et les bruits d'été",
+      "titleEn": "Chapter 1: The Red Torii and Summer Sounds",
+      "imageUrl": "images/emma_matsuri_cover_1798605953056.jpg",
+      "text": "{夜|よる} の {七時|しちじ} に、エマ と ユミ は {浴衣|ゆかた} を {着|き}て、{神社|じんじゃ} の {赤|あか}い {鳥居|とりい} の {前|まえ} に {着|つ}きました。\n{上|うえ} に は たくさんの {提灯|ちょうちん} が {光|ひか}って いて、{遠|とお}く から {太鼓|たいこ} の {音|おと} が {聞|き}こえます。\n\n{花火|はなび} は {八時半|はちじはん} に {始|はじ}まります。\n「あと {一時間半|いちじかんはん} ある ね！ {最初|さいしょ} に どこ へ {行|い}く？」と ユミ が {笑顔|えがお} で {聞|き}きました。\n{右手|みぎて} に は おいしそうな {屋台|やたい} の {通|とお}り、{左手|ひだりて} に は {遊|あそ}び の コーナー が {見|み}えます。",
+      "choices": [
+        {
+          "id": "c_to_yatai",
+          "textJa": "屋台 の 通り へ 行って、お祭り の 食べ物 を 見る",
+          "textFr": "Aller vers l'allée des stands pour découvrir la nourriture du festival",
+          "textEn": "Head down the stall alley to explore the festival food",
+          "targetChapterId": "node_yatai_street",
+          "hintFr": "Peut-être croiserez-vous quelqu'un qui a des nouvelles du quartier",
+          "hintEn": "You might meet someone with news from around the shrine"
+        },
+        {
+          "id": "c_to_games",
+          "textJa": "左手 の 遊び の コーナー へ 行って みる",
+          "textFr": "Aller explorer le coin des jeux sur la gauche",
+          "textEn": "Check out the games corner on the left",
+          "targetChapterId": "node_game_corner",
+          "hintFr": "On entend la voix d'un enfant près du stand de masques",
+          "hintEn": "You hear a child's voice near the mask stall"
+        }
+      ],
+      "translationsFr": [
+        "À sept heures du soir, Emma et Yumi arrivent en yukata devant le torii rouge du sanctuaire.",
+        "Au-dessus brillent de nombreuses lanternes, et au loin on entend le son des tambours taiko.",
+        "",
+        "Le feu d'artifice commence à huit heures et demie.",
+        "« Il nous reste une heure et demie ! Par où commence-t-on ? » demande Yumi en souriant.",
+        "Sur la droite s'étend l'allée appétissante des stands, et sur la gauche on aperçoit le coin des jeux."
+      ],
+      "translationsEn": [
+        "At 7:00 PM, Emma and Yumi arrive in yukata in front of the shrine's red torii gate.",
+        "Countless lanterns glow overhead, and the sound of taiko drums drifts from afar.",
+        "",
+        "The fireworks begin at 8:30 PM.",
+        "\"We have an hour and a half left! Where should we go first?\" Yumi asks with a smile.",
+        "To the right lies the savory street of food stalls, and to the left they can see the games corner."
+      ]
+    },
+    "node_yatai_street": {
+      "id": "node_yatai_street",
+      "chapterNumber": 2,
+      "titleJa": "二：にぎやか な 屋台 の 通り",
+      "titleFr": "Chapitre 2 : L'allée animée des stands",
+      "titleEn": "Chapter 2: The Lively Stall Alley",
+      "imageUrl": "images/emma_matsuri_ch2_1798605954404.jpg",
+      "text": "{二人|ふたり} は {提灯|ちょうちん} が {並|なら}ぶ {通|とお}り を ゆっくり {歩|ある}きました。\n{焼|や}きそば の いい におい が して、エマ は うれしそうに {笑|わら}いました。\n\nその とき、{近|ちか}く の アナウンス で「{白|しろ}い {狐|きつね} の お{面|めん} を {拾|ひろ}った {方|かた} は、スタッフ に お{知|し}らせ ください。」と {流|なが}れました。\n{小|ちい}さな {男|おとこ} の {子|こ} が {大切|たいせつ}な お{面|めん} を なくした ようです。\n「かわいそう だ ね。ちょっと {探|さが}して あげよう か？」と エマ が {言|い}いました。",
+      "choices": [
+        {
+          "id": "c_follow_music",
+          "textJa": "盆踊り の 音楽 が 聞こえる 広場 へ 行って 聞く",
+          "textFr": "Aller vers la place d'où vient la musique du Bon Odori pour se renseigner",
+          "textEn": "Head toward the Bon Odori square to ask around",
+          "targetChapterId": "node_boy_clue",
+          "hintFr": "Les danseurs voient passer tout le monde autour du cercle",
+          "hintEn": "The dancers see everyone passing around the circle"
+        },
+        {
+          "id": "c_check_mask_stall",
+          "textJa": "お面 の 屋台 が ある 遊び の コーナー へ 行く",
+          "textFr": "Aller voir au stand de masques dans le coin des jeux",
+          "textEn": "Check the mask stall in the games corner",
+          "targetChapterId": "node_game_corner",
+          "hintFr": "Le petit garçon y attend peut-être encore",
+          "hintEn": "The little boy might still be waiting there"
+        }
+      ],
+      "translationsFr": [
+        "Les deux amies marchent tranquillement dans l'allée bordée de lanternes.",
+        "Une délicieuse odeur de yakisoba flotte dans l'air, et Emma sourit avec joie.",
+        "",
+        "C'est alors qu'une annonce voisine retentit : « Si quelqu'un a trouvé un masque de renard blanc, merci de prévenir le personnel. »",
+        "Un petit garçon semble avoir perdu son précieux masque.",
+        "« Le pauvre… Et si on essayait de l'aider à le chercher ? » propose Emma."
+      ],
+      "translationsEn": [
+        "The two friends stroll slowly down the lantern-lined alley.",
+        "The savory smell of yakisoba drifts through the air, and Emma smiles happily.",
+        "",
+        "Just then, a nearby announcement rings out: \"If anyone has found a white fox mask, please let the staff know.\"",
+        "It sounds like a little boy lost his treasured mask.",
+        "\"Poor kid. Should we help look for it for a bit?\" Emma asks."
+      ]
+    },
+    "node_game_corner": {
+      "id": "node_game_corner",
+      "chapterNumber": 2,
+      "titleJa": "二：お面 の 前 の 男の子",
+      "titleFr": "Chapitre 2 : Le petit garçon devant le stand de masques",
+      "titleEn": "Chapter 2: The Boy by the Mask Stall",
+      "imageUrl": "images/gb_matsuri_mask_boy_1798681474072.jpg",
+      "text": "{遊|あそ}び の コーナー に {着|つ}く と、{甚平|じんべい} を {着|き}た {小|ちい}さな {男|おとこ} の {子|こ} が お{面|めん} の {屋台|やたい} の {前|まえ} で {泣|な}いて いました。\n「どう した の？」と ユミ が やさしく {声|こえ} を かけると、{男|おとこ} の {子|こ} は {赤|あか}い {紐|ひも} を {見|み}せました。\n\n「お{父|とう}さん が {買|か}って くれた {狐|きつね} の お{面|めん} が、{紐|ひも} から とれて {落|お}ちた んだ。」\n「{大丈夫|だいじょうぶ}、{一緒|いっしょ} に {探|さが}して あげる よ！」と エマ は {答|こた}えました。\nとなり の {金魚|きんぎょ} すくい の お{店|みせ} も、とても にぎやか です。",
+      "choices": [
+        {
+          "id": "c_look_around_bench",
+          "textJa": "男の子 の 話を 信じて、すぐ 近く の ベンチ を 探す",
+          "textFr": "Écouter le garçon et chercher aussitôt près des bancs voisins",
+          "textEn": "Follow the boy's trail and check the nearby benches right away",
+          "targetChapterId": "node_help_boy",
+          "hintFr": "Il vient juste de passer à côté de la place du Bon Odori",
+          "hintEn": "He just walked past the edge of the Bon Odori square"
+        },
+        {
+          "id": "c_stop_kingyo",
+          "textJa": "探す 前 に、となり の 金魚 すくい の お店 の 人 に 聞く",
+          "textFr": "Demander d'abord au vendeur du stand de pêche aux poissons rouges voisin",
+          "textEn": "Ask the vendor at the goldfish-scooping stall next door first",
+          "targetChapterId": "node_kingyo_try",
+          "hintFr": "Peut-être en profiterez-vous pour tenter une partie",
+          "hintEn": "You might end up trying a quick round too"
+        }
+      ],
+      "translationsFr": [
+        "En arrivant au coin des jeux, elles voient un petit garçon en jinbei qui pleure devant le stand de masques.",
+        "« Qu'est-ce qui ne va pas ? » lui demande doucement Yumi, et le garçon lui montre un ruban rouge.",
+        "",
+        "« Le masque de renard que papa m'a acheté s'est détaché du cordon et il est tombé. »",
+        "« Ne t'inquiète pas, on va le chercher avec toi ! » répond Emma.",
+        "Le stand de pêche aux poissons rouges juste à côté est lui aussi très animé."
+      ],
+      "translationsEn": [
+        "When they reach the games corner, a small boy wearing a jinbei is crying in front of the mask stall.",
+        "\"What's wrong?\" Yumi asks gently, and the boy holds up a red ribbon string.",
+        "",
+        "\"The fox mask my dad bought for me slipped off the string and fell.\"",
+        "\"Don't worry, we'll help you look for it!\" Emma promises.",
+        "The goldfish-scooping stall right next door is buzzing with laughter too."
+      ]
+    },
+    "node_boy_clue": {
+      "id": "node_boy_clue",
+      "chapterNumber": 3,
+      "titleJa": "三：盆踊り の 輪 で 聞いた 話",
+      "titleFr": "Chapitre 3 : Un indice près de la ronde du Bon Odori",
+      "titleEn": "Chapter 3: A Clue by the Bon Odori Circle",
+      "imageUrl": "images/emma_matsuri_ch4_1798605953913.jpg",
+      "text": "{広場|ひろば} で は、たくさんの {人|ひと} が {輪|わ} に なって {盆踊|ぼんおど}り を {踊|おど}って いました。\nエマ と ユミ は、{近|ちか}く で {休憩|きゅうけい} して いた お{姉|ねえ}さん に {狐|きつね} の お{面|めん} の こと を {聞|き}きました。\n\n「ああ、さっき {白|しろ}い お{面|めん} を {見|み}た よ。{木|き} の ベンチ の {上|うえ} に {誰|だれ}か が {置|お}いて いた みたい。」\n「{本当|ほんとう} です か？ ありがとう ございます！」\nもうすぐ {八時|はちじ} です。{空|そら} の {上|うえ} の {高台|たかだい} に ある {神社|じんじゃ} の {階段|かいだん} も、ここから すぐ {近|ちか}く です。",
+      "choices": [
+        {
+          "id": "c_go_to_bench",
+          "textJa": "すぐ 木 の ベンチ へ 行って、お面 を 確認 する",
+          "textFr": "Courir aussitôt vers le banc en bois pour vérifier le masque",
+          "textEn": "Hurry straight to the wooden bench to check the mask",
+          "targetChapterId": "node_help_boy",
+          "hintFr": "Vous pourrez ainsi le rendre avant le début du feu d'artifice",
+          "hintEn": "You could return it before the fireworks begin"
+        },
+        {
+          "id": "c_go_up_steps",
+          "textJa": "静かな 場所 を 探して、高台 の 神社 の 階段 を 上る",
+          "textFr": "Monter les marches du sanctuaire sur la colline pour chercher un endroit calme",
+          "textEn": "Climb the hilltop shrine steps to look for a quiet spot",
+          "targetChapterId": "node_shrine_steps",
+          "hintFr": "De là-haut, la vue sur les lanternes est magnifique",
+          "hintEn": "The view over the lanterns from up there is breathtaking"
+        }
+      ],
+      "translationsFr": [
+        "Sur la place, de nombreuses personnes dansent en cercle le Bon Odori.",
+        "Emma et Yumi demandent des nouvelles du masque de renard à une jeune femme qui se repose non loin.",
+        "",
+        "« Ah oui, j'ai vu un masque blanc tout à l'heure. Quelqu'un semblait l'avoir posé sur le banc en bois. »",
+        "« Vraiment ? Merci beaucoup ! »",
+        "Il est bientôt huit heures. Les marches menant au sanctuaire perché sur la colline sont elles aussi tout près."
+      ],
+      "translationsEn": [
+        "In the square, a big crowd is dancing together in the Bon Odori circle.",
+        "Emma and Yumi ask a young woman resting nearby about the fox mask.",
+        "",
+        "\"Oh, I saw a white mask a moment ago. Someone seemed to have set it on the wooden bench.\"",
+        "\"Really? Thank you so much!\"",
+        "It is almost 8:00 PM. The steps leading up to the quiet hilltop shrine are right nearby as well."
+      ]
+    },
+    "node_kingyo_try": {
+      "id": "node_kingyo_try",
+      "chapterNumber": 3,
+      "titleJa": "三：金魚 すくい の 前 で",
+      "titleFr": "Chapitre 3 : Devant le bassin aux poissons rouges",
+      "titleEn": "Chapter 3: By the Goldfish Tank",
+      "imageUrl": "images/emma_matsuri_ch3_1798605937551.jpg",
+      "text": "{金魚|きんぎょ} すくい の お{店|みせ} の おじさん は、「{白|しろ}い お{面|めん} なら、{盆踊|ぼんおど}り の {横|よこ} の ベンチ の ほう だ と {思|おも}う よ。」と {教|おし}えて くれました。\nユミ は {水|みず} の {中|なか} を {泳|およ}ぐ {赤|あか}い {金魚|きんぎょ} を {見|み}て、「ねえ、{一回|いっかい} だけ やって みたい！」と {言|い}いました。\n\n{紙|かみ} の {網|あみ} は すぐ に やぶれて、エマ も ユミ も おもわず {笑|わら}って しまいました。\n{時計|とけい} を {見|み}る と、もう {八時|はちじ} {十分|じゅっぷん} です。\n{今|いま} から ベンチ へ {急|いそ}ぐ か、そのまま {川|かわ} の ほう へ {花火|はなび} を {見|み} に {行|い}く か {決|き}めなければ なりません。",
+      "choices": [
+        {
+          "id": "c_hurry_bench",
+          "textJa": "急いで 盆踊り の 横 の ベンチ へ お面 を 探し に 行く",
+          "textFr": "Se dépêcher d'aller chercher le masque sur le banc près du Bon Odori",
+          "textEn": "Hurry over to the bench by the Bon Odori to look for the mask",
+          "targetChapterId": "node_help_boy",
+          "hintFr": "Il reste encore vingt minutes avant le feu d'artifice",
+          "hintEn": "There are still twenty minutes before the fireworks"
+        },
+        {
+          "id": "c_river_early",
+          "textJa": "もう 遅い ので、ゆっくり 川 の 近く へ 花火 を 見 に 行く",
+          "textFr": "Il est tard : rejoindre calmement la rivière pour voir le feu d'artifice",
+          "textEn": "Since it is late, walk calmly to the riverbank to watch the fireworks",
+          "targetChapterId": "node_ending_river_neutral",
+          "hintFr": "Vous aurez une place tranquille, mais sans revoir le garçon",
+          "hintEn": "You will get a calm spot, though you won't see the boy again"
+        }
+      ],
+      "translationsFr": [
+        "Le vendeur de poissons rouges leur indique : « Si c'est un masque blanc, je crois qu'il est près du banc à côté du Bon Odori. »",
+        "En voyant les poissons rouges nager dans l'eau, Yumi s'écrie : « Dis, j'ai envie d'essayer juste une fois ! »",
+        "",
+        "L'épuisette en papier se déchire aussitôt, et Emma et Yumi éclatent de rire.",
+        "En regardant leur montre, elles voient qu'il est déjà huit heures dix.",
+        "Elles doivent choisir : se presser vers le banc, ou se diriger directement vers la rivière pour le feu d'artifice."
+      ],
+      "translationsEn": [
+        "The goldfish vendor tells them, \"If it's a white mask, I think it's over by the bench beside the Bon Odori.\"",
+        "Seeing the bright goldfish darting through the water, Yumi says, \"Hey, I want to try just once!\"",
+        "",
+        "The paper scoop tears right away, making both Emma and Yumi burst out laughing.",
+        "Checking the clock, they realize it is already 8:10 PM.",
+        "They have to decide whether to rush to the bench or head straight toward the river for the fireworks."
+      ]
+    },
+    "node_help_boy": {
+      "id": "node_help_boy",
+      "chapterNumber": 4,
+      "titleJa": "四：ベンチ の 上 の 狐 の お面",
+      "titleFr": "Chapitre 4 : Le masque de renard sur le banc",
+      "titleEn": "Chapter 4: The Fox Mask on the Bench",
+      "imageUrl": "images/gb_matsuri_found_mask_1798681475114.jpg",
+      "text": "{盆踊|ぼんおど}り の {明|あ}かり の {下|した} に ある {木|き} の ベンチ を {見|み}る と、そこに {白|しろ} と {赤|あか} の {狐|きつね} の お{面|めん} が ちょこんと {置|お}いて ありました！\n{赤|あか}い {紐|ひも} も {綺麗|きれい} に ついて いて、{傷|きず} も ありません。\n\n「{見|み}つけた よ！」\n{二人|ふたり} は すぐ に お{面|めん} を スタッフ と {男|おとこ} の {子|こ} の ところ へ {届|とど}けました。\n{男|おとこ} の {子|こ} は「ありがとう！」と {大|おお}きな {声|こえ} で {笑|わら}って、{両親|りょうしん} も {何度|なんど} も お{礼|れい} を {言|い}いました。\n{花火|はなび} まで あと {十分|じゅっぷん} です。",
+      "choices": [
+        {
+          "id": "c_join_family",
+          "textJa": "男の子 の 家族 と 一緒 に 川 の 近く で 花火 を 見る",
+          "textFr": "Accepter l'invitation de la famille du garçon au bord de la rivière",
+          "textEn": "Watch the fireworks by the river together with the boy's family",
+          "targetChapterId": "node_ending_perfect",
+          "hintFr": "Une soirée remplie de sourires et de rencontres",
+          "hintEn": "An evening full of smiles and warm memories"
+        },
+        {
+          "id": "c_climb_quiet_shrine",
+          "textJa": "お礼 を 言って から、高台 の 神社 の 階段 を 上って みる",
+          "textFr": "Les saluer puis monter les marches vers le sanctuaire sur la colline",
+          "textEn": "Say goodbye and climb up to the quiet hilltop shrine",
+          "targetChapterId": "node_shrine_steps",
+          "hintFr": "Chercher un point de vue dégagé au-dessus des lanternes",
+          "hintEn": "Look for a quiet lookout above all the lanterns"
+        }
+      ],
+      "translationsFr": [
+        "En regardant le banc en bois sous les lanternes du Bon Odori, elles y aperçoivent le masque de renard blanc et rouge, posé bien sagement !",
+        "Le ruban rouge est toujours intact, et le masque n'a aucune égratignure.",
+        "",
+        "« On l'a trouvé ! »",
+        "Les deux amies rapportent aussitôt le masque au personnel et au petit garçon.",
+        "« Merci ! » rit le garçon de toutes ses forces, tandis que ses parents les remercient chaleureusement.",
+        "Il ne reste que dix minutes avant le feu d'artifice."
+      ],
+      "translationsEn": [
+        "Checking the wooden bench beneath the Bon Odori lanterns, they spot the white-and-red fox mask sitting neatly on top!",
+        "Its red ribbon is still attached, and there isn't a single scratch on it.",
+        "",
+        "\"We found it!\"",
+        "The two friends immediately bring the mask back to the staff and the little boy.",
+        "\"Thank you!\" the boy laughs happily, and his parents thank them over and over.",
+        "Only ten minutes remain until the fireworks."
+      ]
+    },
+    "node_shrine_steps": {
+      "id": "node_shrine_steps",
+      "chapterNumber": 4,
+      "titleJa": "四：高台 の 神社 の 階段",
+      "titleFr": "Chapitre 4 : Les marches du sanctuaire sur la colline",
+      "titleEn": "Chapter 4: The Hilltop Shrine Steps",
+      "imageUrl": "images/gb_matsuri_balcony_1798681473917.jpg",
+      "text": "{長|なが}い {石|いし} の {階段|かいだん} を {上|あ}がる と、{涼|すず}しい {夜風|よるかぜ} が ふいて いました。\n{上|うえ} の {木|き} の ベランダ に は {誰|だれ} も おらず、{町|まち} いっぱいの {提灯|ちょうちん} が {星|ほし} の ように {光|ひか}って います。\n\nその とき、アナウンス で「{狐|きつね} の お{面|めん} は {無事|ぶじ} に {見|み}つかりました！」と {聞|き}こえて、エマ は ほっと しました。\n{時計|とけい} は {八時|はちじ} {二十五分|にじゅうごふん} です。\n「このまま ここで {見|み}る？ それとも {近道|ちかみち} で {川|かわ} へ {戻|もど}る？」と ユミ が {聞|き}きました。",
+      "choices": [
+        {
+          "id": "c_stay_balcony",
+          "textJa": "静かな 神社 の ベランダ で、二人 で 花火 を 待つ",
+          "textFr": "Rester sur la véranda paisible du sanctuaire pour attendre le feu d'artifice",
+          "textEn": "Stay on the peaceful shrine balcony and wait for the fireworks",
+          "targetChapterId": "node_ending_balcony_victory",
+          "hintFr": "Personne ne vous cachera le ciel d'ici",
+          "hintEn": "Nothing will block the night sky from here"
+        },
+        {
+          "id": "c_rush_down_crowd",
+          "textJa": "急いで 町 の 通り へ 下りて、川 の ほう へ 戻る",
+          "textFr": "Redescendre vite dans la grande rue pour tenter de rejoindre la rivière",
+          "textEn": "Hurry back down into the main street to reach the river",
+          "targetChapterId": "node_ending_late_defeat",
+          "hintFr": "Attention : la foule devient très dense juste avant 20h30",
+          "hintEn": "Careful: the crowd gets extremely thick right before 8:30"
+        }
+      ],
+      "translationsFr": [
+        "En gravissant le long escalier de pierre, elles sentent une brise nocturne bien fraîche.",
+        "Il n'y a personne sur la véranda en bois tout en haut, et les lanternes de la ville brillent en bas comme des étoiles.",
+        "",
+        "À cet instant, une annonce apprend que le masque de renard a bien été retrouvé, et Emma pousse un soupir de soulagement.",
+        "Il est huit heures vingt-cinq.",
+        "« On reste regarder d'ici ? Ou on redescend vers la rivière par le raccourci ? » demande Yumi."
+      ],
+      "translationsEn": [
+        "Climbing the long stone steps, they feel a cool evening breeze brush past them.",
+        "Not a soul stands on the wooden veranda at the top, and the festival lanterns below shimmer like stars.",
+        "",
+        "Just then, an announcement confirms the fox mask has been safely found, and Emma sighs with relief.",
+        "It is 8:25 PM.",
+        "\"Should we watch from right here? Or take a shortcut back down to the river?\" Yumi asks."
+      ]
+    },
+    "node_ending_perfect": {
+      "id": "node_ending_perfect",
+      "chapterNumber": 5,
+      "titleJa": "おわり：笑顔 と 川 の 花火",
+      "titleFr": "Épilogue Parfait : Les sourires et le feu d'artifice sur la rivière",
+      "titleEn": "Perfect Epilogue: Smiles and Fireworks on the River",
+      "imageUrl": "images/emma_matsuri_ch5_1798605936744.jpg",
+      "isEnding": true,
+      "endingType": "victory",
+      "endingBadge": "Fin Parfaite · Héros du festival (夏祭り の ヒーロー)",
+      "endingBadgeFr": "Fin Parfaite · Héros du festival (夏祭り の ヒーロー)",
+      "endingBadgeEn": "Perfect Ending · Festival Hero (夏祭り の ヒーロー)",
+      "endingSummaryFr": "Félicitations ! Vous avez rendu le masque de renard à temps, et la famille du garçon vous a offert une place privilégiée au bord de la rivière pour admirer le feu d'artifice.",
+      "endingSummaryEn": "Congratulations! You returned the fox mask in time, and the boy's grateful family shared their prime riverbank spot with you for the fireworks.",
+      "text": "{男|おとこ} の {子|こ} の {家族|かぞく} が、「ここ に {座|すわ}って ください！」と {川|かわ} の {近|ちか}く の レジャーシート を {分|わ}けて くれました。\n{冷|つめ}たい お{茶|ちゃ} も ご{馳走|ちそう} に なって、みんな で {空|そら} を {見上|みあ}げます。\n\nちょうど {八時半|はちじはん} に、「ドーン！」と {大|おお}きな {音|おと} が {鳴|な}って、{金|きん} や {赤|あか} の {花火|はなび} が {夜空|よぞら} いっぱい に {咲|さ}きました。\n{川|かわ} の {水|みず} に {光|ひかり} が {映|うつ}って、{夢|ゆめ} の ように {綺麗|きれい} です。\n{隣|となり} で お{面|めん} を かぶった {男|おとこ} の {子|こ} が うれしそうに {拍手|はくしゅ} を して いて、エマ の {心|こころ} は {温|あたた}かく なりました。",
+      "choices": [],
+      "translationsFr": [
+        "La famille du garçon leur propose : « Venez vous asseoir ici ! » et partage sa natte au bord de la rivière.",
+        "On leur offre aussi du thé bien frais, et tout le monde lève les yeux vers le ciel.",
+        "",
+        "À huit heures et demie pile, un grand « BOUM ! » retentit, et des fleurs dorées et rouges éclosent dans tout le ciel nocturne.",
+        "La lumière se reflète sur l'eau de la rivière, belle comme un rêve.",
+        "À côté d'elle, le petit garçon portant son masque applaudit joyeusement, et le cœur d'Emma s'emplit de chaleur."
+      ],
+      "translationsEn": [
+        "The boy's family invites them, \"Please sit right here!\" and shares their picnic mat by the riverbank.",
+        "They even treat them to cold tea, and everyone tilts their heads up toward the sky.",
+        "",
+        "Right at 8:30 PM, a deep boom echoes across the water as golden and crimson fireworks blossom across the night sky.",
+        "Their glow shimmers across the river like a dream.",
+        "Beside her, the little boy in his fox mask claps joyfully, filling Emma's heart with warmth."
+      ]
+    },
+    "node_ending_balcony_victory": {
+      "id": "node_ending_balcony_victory",
+      "chapterNumber": 5,
+      "titleJa": "おわり：秘密 の 景色",
+      "titleFr": "Épilogue Secret : La vue panoramique du sanctuaire",
+      "titleEn": "Secret Epilogue: The Hidden Shrine View",
+      "imageUrl": "images/gb_matsuri_balcony_1798681473917.jpg",
+      "isEnding": true,
+      "endingType": "victory",
+      "endingBadge": "Fin Secrète · Vue panoramique (秘密 の 景色)",
+      "endingBadgeFr": "Fin Secrète · Vue panoramique (秘密 の 景色)",
+      "endingBadgeEn": "Secret Ending · Hidden Lookout (秘密 の 景色)",
+      "endingSummaryFr": "Bravo ! Vous avez découvert la véranda secrète du sanctuaire sur la colline pour vivre un feu d'artifice inoubliable, loin de la foule.",
+      "endingSummaryEn": "Well done! You discovered the quiet hilltop shrine balcony and enjoyed an unforgettable fireworks view far above the crowd.",
+      "text": "{八時半|はちじはん} に なる と、{目|め} の {前|まえ} の {夜空|よぞら} に {大|おお}きな {花火|はなび} が {次々|つぎつぎ} と {上|あ}がりました。\n{町|まち} の {提灯|ちょうちん} の {明|あ}かり も {全部|ぜんぶ} {見|み}えて、{二人|ふたり} だけ の {特別|とくべつ}な {景色|けしき} です。\n\n「ここ に {来|き}て よかった ね！」と ユミ が {言|い}いました。\n{涼|すず}しい {風|かぜ} の {中|なか}、エマ は {静|しず}か に {写真|しゃしん} を {一枚|いちまい} だけ {撮|と}って、{残|のこ}り の {時間|じかん} は {目|め} で しっかり {楽|たの}しみました。\n{忘|わす}れられない {夏祭|なつまつ}り の {夜|よる} に なりました。",
+      "choices": [],
+      "translationsFr": [
+        "À huit heures et demie, de grands feux d'artifice s'élèvent les uns après les autres juste devant leurs yeux.",
+        "Elles voient aussi toutes les lumières des lanternes en contrebas : un paysage rien que pour elles deux.",
+        "",
+        "« On a vraiment bien fait de venir ici ! » s'émerveille Yumi.",
+        "Dans la brise fraîche, Emma prend tranquillement une seule photo, puis profite du reste du spectacle avec ses propres yeux.",
+        "C'est devenu une nuit de festival d'été inoubliable."
+      ],
+      "translationsEn": [
+        "At 8:30 PM, giant bursts of fireworks soar into the night sky right at eye level.",
+        "All the festival lanterns sparkle far below—a magical view just for the two of them.",
+        "",
+        "\"I'm so glad we came up here!\" Yumi says softly.",
+        "In the cool breeze, Emma quietly takes just one photo and spends the rest of the night taking in the view with her own eyes.",
+        "It turns into a summer festival evening they will never forget."
+      ]
+    },
+    "node_ending_river_neutral": {
+      "id": "node_ending_river_neutral",
+      "chapterNumber": 5,
+      "titleJa": "おわり：静か な 花火",
+      "titleFr": "Épilogue Tranquille : Un feu d'artifice paisible",
+      "titleEn": "Calm Epilogue: Quiet Fireworks by the River",
+      "imageUrl": "images/emma_matsuri_ch5_1798605936744.jpg",
+      "isEnding": true,
+      "endingType": "neutral",
+      "endingBadge": "Fin Neutre · Soirée paisible (静か な 花火)",
+      "endingBadgeFr": "Fin Neutre · Soirée paisible (静か な 花火)",
+      "endingBadgeEn": "Neutral Ending · Peaceful Night (静か な 花火)",
+      "endingSummaryFr": "Vous vous êtes un peu attardées à la pêche aux poissons rouges, mais vous profitez tout de même des derniers feux d'artifice au bord de la rivière. Rejouez pour rendre vous-mêmes le masque au petit garçon !",
+      "endingSummaryEn": "You lingered a bit at the goldfish stall, yet still caught the glowing finale by the river. Play again to return the fox mask to the boy yourself!",
+      "text": "{二人|ふたり} は {川|かわ} の {近|ちか}く の {小|ちい}さな {場所|ばしょ} を {見|み}つけて、{空|そら} に {広|ひろ}がる {花火|はなび} を {見|み}ました。\nもう {始|はじ}まって いた けれど、{青|あお} や {紫|むらさき} の {光|ひかり} は とても {美|うつく}しかったです。\n\n「{狐|きつね} の お{面|めん}、{見|み}つかった かな……」と エマ が {少|すこ}し {心配|しんぱい}した とき、{横|よこ} の {人|ひと} が「さっき {無事|ぶじ} に {戻|もど}った みたい だ よ」と {教|おし}えて くれました。\nエマ は ほっとして、{最後|さいご} の {大|おお}きな {花火|はなび} まで {静|しず}か に {楽|たの}しみました。\n{今度|こんど} は {自分|じぶん}たち の {手|て} で {探|さが}して みたい と {思|おも}いました。",
+      "choices": [],
+      "translationsFr": [
+        "Les deux amies trouvent une petite place près de la rivière et admirent les feux d'artifice qui s'épanouissent dans le ciel.",
+        "Le spectacle avait déjà commencé, mais les éclats bleus et violets restent magnifiques.",
+        "",
+        "Alors qu'Emma s'inquiète un peu en se demandant si le masque a été retrouvé, un voisin lui apprend qu'il a bien été rendu tout à l'heure.",
+        "Soulagée, Emma savoure calmement le bouquet final.",
+        "La prochaine fois, elle aimerait réussir à le retrouver de ses propres mains."
+      ],
+      "translationsEn": [
+        "The two friends find a small spot along the river and watch the fireworks blooming overhead.",
+        "The show had already begun, yet the bursts of blue and violet light are still breathtaking.",
+        "",
+        "Just as Emma wonders softly whether the fox mask was found, someone standing nearby mentions that it was safely returned.",
+        "Relieved, Emma peacefully enjoys the grand finale.",
+        "Next time, she thinks, she would love to find it herself."
+      ]
+    },
+    "node_ending_late_defeat": {
+      "id": "node_ending_late_defeat",
+      "chapterNumber": 5,
+      "titleJa": "おわり：迷子 の 人ごみ",
+      "titleFr": "Épilogue Manqué : Prises dans la foule",
+      "titleEn": "Missed Epilogue: Caught in the Crowd",
+      "imageUrl": "images/gb_matsuri_crowd_1798681476172.jpg",
+      "isEnding": true,
+      "endingType": "defeat",
+      "endingBadge": "Fin Manquée · Trop tard (人ごみ の 中)",
+      "endingBadgeFr": "Fin Manquée · Trop tard (人ごみ の 中)",
+      "endingBadgeEn": "Missed Ending · Too Late (人ごみ の 中)",
+      "endingSummaryFr": "Le raccourci par la rue principale était complètement bloqué par la foule de fin de soirée : vous n'avez aperçu que quelques étincelles au-dessus des toits. Rejouez pour choisir un meilleur chemin !",
+      "endingSummaryEn": "The main-street shortcut was packed shoulder to shoulder before the finale, leaving you with only glimpses of fading sparks above the lanterns. Play again to choose a better path!",
+      "text": "{階段|かいだん} を {下|お}りて {大通|おおどお}り に {出|で}る と、{人|ひと} が いっぱい で {前|まえ} に {進|すす}めなく なって しまいました。\n「すごい {人|ひと}ごみ だ ね……！」\n{提灯|ちょうちん} と {人|ひと} の {頭|あたま} の {向|む}こう で、{花火|はなび} の {音|おと} だけ が「ドーン、ドーン」と {響|ひび}きます。\n\nやっと {川|かわ} の {近|ちか}く に {着|つ}いた ころ に は、{空|そら} に は {少|すこ}し の {煙|けむり} と {小|ちい}さな {火|ひ} の {光|ひかり} しか {残|のこ}って いませんでした。\n「ああ、{神社|じんじゃ} の {上|うえ} に {残|のこ}れば よかった ね！」と {二人|ふたり} は {少|すこ}し {残念|ざんねん}そうに {笑|わら}いました。\n{次|つぎ} の {夏祭|なつまつ}り で は、きっと いい {場所|ばしょ} で {見|み}よう と {約束|やくそく} しました。",
+      "choices": [],
+      "translationsFr": [
+        "En descendant les marches vers la grande rue, la foule est si dense qu'elles n'arrivent plus à avancer.",
+        "« Quel monde incroyable… ! »",
+        "Par-dessus les lanternes et les têtes, seul le bruit sourd des feux d'artifice résonne au loin.",
+        "",
+        "Lorsqu'elles atteignent enfin le bord de la rivière, il ne reste dans le ciel qu'un peu de fumée et de faibles étincelles.",
+        "« Ah, on aurait dû rester tout en haut du sanctuaire ! » rient-elles avec un petit regret.",
+        "Elles se promettent de trouver un meilleur endroit pour le prochain festival d'été."
+      ],
+      "translationsEn": [
+        "As soon as they descend the steps to the main street, the crowd is so packed that they can barely move forward.",
+        "\"What a huge crowd...!\"",
+        "Beyond the sea of lanterns and heads, only the muffled booms of the fireworks reach them.",
+        "",
+        "By the time they finally squeeze through to the riverbank, only wisps of smoke and fading sparks remain in the sky.",
+        "\"Oh, we should have stayed up at the shrine!\" they laugh with a bit of regret.",
+        "They promise to find a much better viewing spot at the next summer festival."
+      ]
+    }
+  }
+}
